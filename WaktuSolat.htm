@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ms">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dasar Privasi – Waktu Solat dan Azan</title>
+<style>
+:root{--bg:#f7f8f6;--card:#fff;--fg:#1d2420;--muted:#5d6a63;--accent:#0f7a55;--line:#e2e7e3}
+@media (prefers-color-scheme:dark){:root{--bg:#121614;--card:#1a201d;--fg:#e6ebe8;--muted:#9aa8a1;--accent:#4cc495;--line:#2a332e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",Tahoma,sans-serif}
+main{max-width:780px;margin:0 auto;padding:24px 16px 48px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+nav a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--card)}
+nav a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px}
+.app{color:var(--accent);font-weight:600;margin:0}
+.date{color:var(--muted);font-size:14px;margin:4px 0 24px}
+h2{font-size:19px;margin:32px 0 8px}
+a{color:var(--accent)}
+ul{padding-inline-start:22px}li{margin:6px 0}
+code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:.9em}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+th{background:var(--bg)}
+footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+
+nav button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--fg);font:inherit;font-size:14px;background:var(--card);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+html.js article{display:none} html.js article.on{display:block}
+article+article{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+html.js article+article{border:0;margin:0;padding:0}
+</style><script>
+(function(){
+var codes=['ms','en','id','ar'],map={ms:'ms',en:'en',id:'id',in:'id',ar:'ar'};
+function pick(){
+  var q=(new URLSearchParams(location.search).get('lang')||location.hash.slice(1)||'').toLowerCase();
+  if(map[q])return map[q];
+  var ls=navigator.languages||[navigator.language||''];
+  for(var i=0;i<ls.length;i++){var k=(ls[i]||'').toLowerCase().split('-')[0];if(map[k])return map[k];}
+  return 'ms';
+}
+function show(c){
+  document.querySelectorAll('article').forEach(function(a){a.classList.toggle('on',a.dataset.lang===c);});
+  document.querySelectorAll('nav button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===c);});
+  document.documentElement.lang=c;document.documentElement.dir=c==='ar'?'rtl':'ltr';
+  var t={ms:'Dasar Privasi',en:'Privacy Policy',id:'Kebijakan Privasi',ar:'سياسة الخصوصية'};
+  document.title=t[c]+' – Waktu Solat dan Azan';
+}
+document.documentElement.className='js';
+document.addEventListener('DOMContentLoaded',function(){
+  show(pick());
+  document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.set);history.replaceState(null,'','#'+b.dataset.set);});});
+});
+})();
+</script></head>
+<body><main>
+<nav><button type="button" data-set="ms" lang="ms">Bahasa Melayu</button><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="id" lang="id">Bahasa Indonesia</button><button type="button" data-set="ar" lang="ar">العربية</button></nav>
+<article lang="ms" dir="ltr" data-lang="ms">
+<h1>Dasar Privasi</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Kemas kini terakhir: 1 Disember 2026</p>
+<p>Dasar ini menerangkan maklumat yang digunakan oleh aplikasi Waktu Solat dan Azan (“aplikasi”) untuk iOS dan Android, sebabnya, dan dengan siapa ia dikongsi. Aplikasi tidak memerlukan akaun dan tidak meminta nama, alamat e-mel, nombor telefon atau kenalan anda.</p>
+<h2>1. Lokasi</h2>
+<p>Dengan kebenaran anda, aplikasi menggunakan lokasi peranti untuk mencari zon atau bandar solat anda, mengira waktu solat dan menunjukkan arah Kiblat. Pencarian zon dan pengiraan waktu solat dibuat di dalam peranti anda.</p>
+<ul>
+<li>Untuk memuat turun waktu solat rasmi, aplikasi hanya menghantar kod zon (contohnya <code>SGR01</code>), bukan koordinat anda, kepada perkhidmatan yang menerbitkan jadual JAKIM (Malaysia), MUIS (Singapura), KHEU (Brunei) dan Kemenag (Bimas Islam, Indonesia).</li>
+<li>Untuk memaparkan nama tempat, aplikasi menggunakan perkhidmatan geokod sistem pengendalian (Apple atau Google).</li>
+<li>Jika anda menetapkan lokasi sendiri di luar zon masa peranti, aplikasi mungkin menghantar koordinat tersebut kepada Google Time Zone API untuk mendapatkan zon masa tempatan.</li>
+<li>Jika anda membuka skrin Cuaca, aplikasi menghantar koordinat lokasi atau zon anda kepada OpenWeatherMap untuk mendapatkan ramalan cuaca.</li>
+</ul>
+<p>Anda boleh menolak atau menarik balik kebenaran lokasi pada bila-bila masa dalam tetapan peranti dan memilih zon atau bandar secara manual.</p>
+<h2>2. Kamera</h2>
+<p>Kamera hanya digunakan untuk kompas Kiblat AR (3D), bagi menunjukkan arah Kiblat di atas paparan kamera secara langsung. Imej tidak dirakam, disimpan atau dihantar ke mana-mana.</p>
+<h2>3. Notifikasi</h2>
+<p>Notifikasi azan dan peringatan dijadualkan di dalam peranti anda. Di Android, aplikasi juga menggunakan Firebase Cloud Messaging yang memberikan token push kepada peranti anda supaya kami boleh menghantar pengumuman aplikasi sekali-sekala. Anda boleh mematikan notifikasi pada bila-bila masa dalam aplikasi atau tetapan peranti.</p>
+<h2>4. Analitik, laporan ranap dan tetapan jauh</h2>
+<p>Kami menggunakan Google Firebase untuk memahami cara aplikasi digunakan dan memastikan ia stabil:</p>
+<ul>
+<li><b>Firebase Analytics</b> mengumpul peristiwa penggunaan (contohnya skrin yang dibuka, negara dan zon solat yang dipilih, versi aplikasi, model peranti, sistem pengendalian dan anggaran negara berdasarkan alamat IP) yang dikaitkan dengan ID rawak pemasangan aplikasi.</li>
+<li><b>Soalan maklum balas dalam aplikasi</b>: aplikasi mungkin sekali-sekala bertanya tahap kepuasan anda. Menjawab adalah pilihan. Jawapan anda (skor dan, jika dipilih, sebab seperti “waktu salah” atau “iklan”) direkodkan sebagai peristiwa analitik bersama negara anda. Tiada teks bebas atau butiran peribadi dikumpul.</li>
+<li><b>Firebase Crashlytics</b> mengumpul laporan ranap dan diagnostik (jejak tindanan, model peranti, versi OS, keadaan aplikasi semasa ranap) supaya kami boleh membaiki pepijat.</li>
+<li><b>Firebase Remote Config</b> memuat turun tetapan seperti pelarasan jadual Ramadan dan suis ciri. Ia menggunakan ID pemasangan aplikasi untuk menghantarnya.</li>
+</ul>
+<p>Data ini tidak digunakan untuk mengenal pasti anda secara peribadi. Lihat <a href="https://firebase.google.com/support/privacy">maklumat privasi Firebase</a>.</p>
+<h2>5. Pengiklanan</h2>
+<p>Versi percuma memaparkan iklan melalui <b>Google AdMob</b>. AdMob mungkin mengumpul pengecam pengiklanan peranti (jika ada dan dibenarkan), alamat IP dan anggaran lokasi, serta maklumat interaksi anda dengan iklan, untuk memaparkan dan mengukur iklan serta mencegah penipuan. Di iOS, aplikasi tidak meminta kebenaran untuk menjejaki anda merentas aplikasi syarikat lain, jadi iklan dipaparkan tanpa pengecam pengiklanan Apple (IDFA).</p>
+<p>Anda boleh menetapkan semula atau mengehadkan ID pengiklanan dalam tetapan peranti. Ketahui lebih lanjut di <a href="https://policies.google.com/technologies/partner-sites">Cara Google menggunakan maklumat daripada laman atau aplikasi yang menggunakan perkhidmatannya</a>.</p>
+<h2>6. Pembelian dalam aplikasi</h2>
+<p>Anda boleh membeli pilihan “Buang iklan”. Pembayaran diuruskan sepenuhnya oleh App Store atau Google Play; kami tidak pernah menerima butiran pembayaran anda. Aplikasi hanya menyemak sama ada pembelian aktif pada peranti anda.</p>
+<h2>7. Perkhidmatan pihak ketiga</h2>
+<div class="tbl"><table><thead><tr><th>Perkhidmatan</th><th>Apa yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Kod zon</td><td>Waktu solat rasmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID pemasangan aplikasi, peristiwa penggunaan, diagnostik ranap, token push (Android)</td><td>Analitik, kestabilan, tetapan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID pengiklanan (jika dibenarkan), alamat IP, interaksi iklan</td><td>Pengiklanan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zon masa</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya apabila membuka Cuaca)</td><td>Ramalan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Buang iklan”</td></tr></tbody></table></div>
+<h2>8. Data yang disimpan dalam peranti</h2>
+<p>Tetapan, zon pilihan, waktu solat yang dimuat turun, rekod penjejak solat dan pilihan lain disimpan hanya dalam peranti anda. Ia dipadam apabila anda menyahpasang aplikasi. Kami tidak mempunyai pelayan yang menyimpan data ini.</p>
+<h2>9. Pilihan anda dan pemadaman data</h2>
+<p>Oleh kerana aplikasi tidak mempunyai akaun, kami tidak dapat mengaitkan data analitik atau ranap dengan anda. Anda boleh mematikan kebenaran lokasi, kamera dan notifikasi, menetapkan semula ID pengiklanan, atau menyahpasang aplikasi pada bila-bila masa. Firebase menyimpan data analitik dan ranap untuk tempoh terhad mengikut peraturan penyimpanan Google. Untuk sebarang permintaan berkaitan data anda, hubungi kami di <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
+<h2>10. Kanak-kanak</h2>
+<p>Aplikasi sesuai untuk umum dan tidak ditujukan kepada kanak-kanak di bawah 13 tahun. Kami tidak dengan sengaja mengumpul maklumat peribadi daripada kanak-kanak.</p>
+<h2>11. Keselamatan</h2>
+<p>Semua sambungan rangkaian aplikasi menggunakan HTTPS yang disulitkan.</p>
+<h2>12. Perubahan dasar ini</h2>
+<p>Kami mungkin mengemas kini dasar ini apabila aplikasi berubah. Tarikh di bahagian atas menunjukkan versi terkini. Terus menggunakan aplikasi selepas kemas kini bermakna anda menerima dasar yang dikemas kini.</p>
+<h2>13. Hubungi kami</h2>
+<p>Soalan mengenai dasar ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+</article>
+<article lang="en" dir="ltr" data-lang="en">
+<h1>Privacy Policy</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Last updated: 1 December 2026</p>
+<p>This policy explains what information the Waktu Solat dan Azan app (“the app”) for iOS and Android uses, why, and who it is shared with. The app does not require an account and does not ask for your name, email address, phone number or contacts.</p>
+<h2>1. Location</h2>
+<p>With your permission, the app uses your device location to find your prayer zone or city, calculate prayer times and show the Qibla direction. The zone lookup and the prayer time calculation run on your device.</p>
+<ul>
+<li>To download official prayer times, the app sends only the zone code (for example <code>SGR01</code>), never your coordinates, to the services that publish the schedules of JAKIM (Malaysia), MUIS (Singapore), KHEU (Brunei) and Kemenag (Bimas Islam, Indonesia).</li>
+<li>To show a place name, the app uses the operating system’s geocoding service (Apple or Google).</li>
+<li>If you set a custom location outside your device’s time zone, the app may send those coordinates to the Google Time Zone API to get the local time zone.</li>
+<li>If you open the Weather screen, the app sends the coordinates of your location or zone to OpenWeatherMap to get the forecast.</li>
+</ul>
+<p>You can refuse or withdraw location permission at any time in your device settings and choose your zone or city manually instead.</p>
+<h2>2. Camera</h2>
+<p>The camera is used only for the AR (3D) Qibla compass, to show the Qibla direction over the live camera view. Images are not recorded, stored or sent anywhere.</p>
+<h2>3. Notifications</h2>
+<p>Azan and reminder notifications are scheduled on your device. On Android the app also uses Firebase Cloud Messaging, which assigns your device a push token so we can send occasional app announcements. You can turn notifications off at any time in the app or in your device settings.</p>
+<h2>4. Analytics, crash reports and remote settings</h2>
+<p>We use Google Firebase to understand how the app is used and to keep it stable:</p>
+<ul>
+<li><b>Firebase Analytics</b> collects usage events (for example which screens are opened, the selected country and prayer zone, app version, device model, operating system and approximate country derived from IP address) linked to a random app instance ID.</li>
+<li><b>In-app feedback questions</b>: the app may occasionally ask how satisfied you are. Answering is optional. Your answer (a score and, if you choose one, a reason such as “wrong time” or “ads”) is recorded as an analytics event with your country. No free text or personal details are collected.</li>
+<li><b>Firebase Crashlytics</b> collects crash reports and diagnostics (stack trace, device model, OS version, app state at the time of the crash) so we can fix bugs.</li>
+<li><b>Firebase Remote Config</b> downloads settings such as Ramadan schedule adjustments and feature switches. It uses an app instance ID to deliver them.</li>
+</ul>
+<p>This data is not used to identify you personally. See the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<h2>5. Advertising</h2>
+<p>The free version shows ads through <b>Google AdMob</b>. AdMob may collect your device’s advertising identifier (where available and permitted), IP address and approximate location, and information about your interaction with ads, to show and measure ads and to prevent fraud. On iOS the app does not request permission to track you across other companies’ apps, so ads are shown without the Apple advertising identifier (IDFA).</p>
+<p>You can reset or limit your advertising ID in your device settings. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+<h2>6. In-app purchase</h2>
+<p>You can buy the “Remove ads” option. Payment is handled entirely by the App Store or Google Play; we never receive your payment details. The app only checks whether the purchase is active on your device.</p>
+<h2>7. Third-party services</h2>
+<div class="tbl"><table><thead><tr><th>Service</th><th>What it receives</th><th>Purpose</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Zone code</td><td>Official prayer times</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>App instance ID, usage events, crash diagnostics, push token (Android)</td><td>Analytics, stability, settings, notifications</td></tr><tr><td>Google AdMob</td><td>Advertising ID (if allowed), IP address, ad interactions</td><td>Advertising</td></tr><tr><td>Google Time Zone API</td><td>Coordinates of a custom location</td><td>Time zone</td></tr><tr><td>OpenWeatherMap</td><td>Coordinates (only when you open Weather)</td><td>Weather forecast</td></tr><tr><td>Apple App Store / Google Play</td><td>Purchase status</td><td>“Remove ads” purchase</td></tr></tbody></table></div>
+<h2>8. Data stored on your device</h2>
+<p>Your settings, chosen zone, downloaded prayer times, prayer tracker records and other preferences are stored only on your device. They are deleted when you uninstall the app. We do not have a server that stores this data.</p>
+<h2>9. Your choices and data deletion</h2>
+<p>Because the app has no account, we cannot link analytics or crash data to you. You can turn off location, camera and notification permissions, reset your advertising ID, or uninstall the app at any time. Firebase keeps analytics and crash data for a limited period under Google’s retention rules. For any request about your data, contact us at <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
+<h2>10. Children</h2>
+<p>The app is suitable for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+<h2>11. Security</h2>
+<p>All network connections made by the app use encrypted HTTPS.</p>
+<h2>12. Changes to this policy</h2>
+<p>We may update this policy when the app changes. The date at the top shows the latest version. Continuing to use the app after an update means you accept the updated policy.</p>
+<h2>13. Contact</h2>
+<p>Questions about this policy: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+</article>
+<article lang="id" dir="ltr" data-lang="id">
+<h1>Kebijakan Privasi</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Terakhir diperbarui: 1 Desember 2026</p>
+<p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh aplikasi Waktu Solat dan Azan (“aplikasi”) untuk iOS dan Android, alasannya, dan dengan siapa informasi itu dibagikan. Aplikasi tidak memerlukan akun dan tidak meminta nama, alamat email, nomor telepon, atau kontak Anda.</p>
+<h2>1. Lokasi</h2>
+<p>Dengan izin Anda, aplikasi menggunakan lokasi perangkat untuk menemukan zona atau kota salat Anda, menghitung jadwal salat, dan menunjukkan arah Kiblat. Pencarian zona dan perhitungan jadwal salat dilakukan di perangkat Anda.</p>
+<ul>
+<li>Untuk mengunduh jadwal salat resmi, aplikasi hanya mengirim kode zona (misalnya <code>SGR01</code>), bukan koordinat Anda, ke layanan yang menerbitkan jadwal Kemenag (Bimas Islam, Indonesia), JAKIM (Malaysia), MUIS (Singapura), dan KHEU (Brunei).</li>
+<li>Untuk menampilkan nama tempat, aplikasi menggunakan layanan geocoding sistem operasi (Apple atau Google).</li>
+<li>Jika Anda mengatur lokasi sendiri di luar zona waktu perangkat, aplikasi dapat mengirim koordinat tersebut ke Google Time Zone API untuk mendapatkan zona waktu setempat.</li>
+<li>Jika Anda membuka layar Cuaca, aplikasi mengirim koordinat lokasi atau zona Anda ke OpenWeatherMap untuk mendapatkan prakiraan cuaca.</li>
+</ul>
+<p>Anda dapat menolak atau mencabut izin lokasi kapan saja di pengaturan perangkat dan memilih zona atau kota secara manual.</p>
+<h2>2. Kamera</h2>
+<p>Kamera hanya digunakan untuk kompas Kiblat AR (3D), untuk menampilkan arah Kiblat di atas tampilan kamera langsung. Gambar tidak direkam, disimpan, atau dikirim ke mana pun.</p>
+<h2>3. Notifikasi</h2>
+<p>Notifikasi adzan dan pengingat dijadwalkan di perangkat Anda. Di Android, aplikasi juga menggunakan Firebase Cloud Messaging yang memberikan token push ke perangkat Anda agar kami dapat sesekali mengirim pengumuman aplikasi. Anda dapat mematikan notifikasi kapan saja di aplikasi atau pengaturan perangkat.</p>
+<h2>4. Analitik, laporan error, dan pengaturan jarak jauh</h2>
+<p>Kami menggunakan Google Firebase untuk memahami cara aplikasi digunakan dan menjaga stabilitasnya:</p>
+<ul>
+<li><b>Firebase Analytics</b> mengumpulkan peristiwa penggunaan (misalnya layar yang dibuka, negara dan zona salat yang dipilih, versi aplikasi, model perangkat, sistem operasi, dan perkiraan negara dari alamat IP) yang terhubung dengan ID instalasi aplikasi acak.</li>
+<li><b>Pertanyaan masukan di aplikasi</b>: aplikasi sesekali dapat menanyakan tingkat kepuasan Anda. Menjawab bersifat opsional. Jawaban Anda (skor dan, jika dipilih, alasan seperti “waktu salah” atau “iklan”) dicatat sebagai peristiwa analitik bersama negara Anda. Tidak ada teks bebas atau data pribadi yang dikumpulkan.</li>
+<li><b>Firebase Crashlytics</b> mengumpulkan laporan error dan diagnostik (stack trace, model perangkat, versi OS, kondisi aplikasi saat error) agar kami dapat memperbaiki bug.</li>
+<li><b>Firebase Remote Config</b> mengunduh pengaturan seperti penyesuaian jadwal Ramadan dan sakelar fitur. Layanan ini menggunakan ID instalasi aplikasi untuk mengirimkannya.</li>
+</ul>
+<p>Data ini tidak digunakan untuk mengidentifikasi Anda secara pribadi. Lihat <a href="https://firebase.google.com/support/privacy">informasi privasi Firebase</a>.</p>
+<h2>5. Iklan</h2>
+<p>Versi gratis menampilkan iklan melalui <b>Google AdMob</b>. AdMob dapat mengumpulkan ID iklan perangkat (jika tersedia dan diizinkan), alamat IP dan perkiraan lokasi, serta informasi interaksi Anda dengan iklan, untuk menampilkan dan mengukur iklan serta mencegah penipuan. Di iOS, aplikasi tidak meminta izin untuk melacak Anda di aplikasi perusahaan lain, sehingga iklan ditampilkan tanpa ID iklan Apple (IDFA).</p>
+<p>Anda dapat mereset atau membatasi ID iklan di pengaturan perangkat. Pelajari lebih lanjut di <a href="https://policies.google.com/technologies/partner-sites">Cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanannya</a>.</p>
+<h2>6. Pembelian dalam aplikasi</h2>
+<p>Anda dapat membeli opsi “Hapus iklan”. Pembayaran sepenuhnya ditangani oleh App Store atau Google Play; kami tidak pernah menerima detail pembayaran Anda. Aplikasi hanya memeriksa apakah pembelian aktif di perangkat Anda.</p>
+<h2>7. Layanan pihak ketiga</h2>
+<div class="tbl"><table><thead><tr><th>Layanan</th><th>Yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>Kemenag (Bimas Islam), JAKIM, MUIS, KHEU</td><td>Kode zona</td><td>Jadwal salat resmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID instalasi aplikasi, peristiwa penggunaan, diagnostik error, token push (Android)</td><td>Analitik, stabilitas, pengaturan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID iklan (jika diizinkan), alamat IP, interaksi iklan</td><td>Iklan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zona waktu</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya saat membuka Cuaca)</td><td>Prakiraan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Hapus iklan”</td></tr></tbody></table></div>
+<h2>8. Data yang disimpan di perangkat</h2>
+<p>Pengaturan, zona pilihan, jadwal salat yang diunduh, catatan pelacak salat, dan preferensi lain hanya disimpan di perangkat Anda. Semuanya terhapus saat Anda mencopot aplikasi. Kami tidak memiliki server yang menyimpan data ini.</p>
+<h2>9. Pilihan Anda dan penghapusan data</h2>
+<p>Karena aplikasi tidak memiliki akun, kami tidak dapat menghubungkan data analitik atau error dengan Anda. Anda dapat mematikan izin lokasi, kamera, dan notifikasi, mereset ID iklan, atau mencopot aplikasi kapan saja. Firebase menyimpan data analitik dan error untuk jangka waktu terbatas sesuai aturan retensi Google. Untuk permintaan apa pun terkait data Anda, hubungi kami di <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
+<h2>10. Anak-anak</h2>
+<p>Aplikasi ini cocok untuk umum dan tidak ditujukan untuk anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
+<h2>11. Keamanan</h2>
+<p>Semua koneksi jaringan aplikasi menggunakan HTTPS terenkripsi.</p>
+<h2>12. Perubahan kebijakan</h2>
+<p>Kami dapat memperbarui kebijakan ini saat aplikasi berubah. Tanggal di bagian atas menunjukkan versi terbaru. Tetap menggunakan aplikasi setelah pembaruan berarti Anda menerima kebijakan yang diperbarui.</p>
+<h2>13. Kontak</h2>
+<p>Pertanyaan tentang kebijakan ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+</article>
+<article lang="ar" dir="rtl" data-lang="ar">
+<h1>سياسة الخصوصية</h1><p class="app">Waktu Solat dan Azan</p><p class="date">آخر تحديث: 1 ديسمبر 2026</p>
+<p>توضّح هذه السياسة المعلومات التي يستخدمها تطبيق Waktu Solat dan Azan (”التطبيق“) على iOS وAndroid، وسبب استخدامها، ومع من تتم مشاركتها. لا يتطلب التطبيق إنشاء حساب، ولا يطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك.</p>
+<h2>1. الموقع</h2>
+<p>بإذنك، يستخدم التطبيق موقع جهازك لتحديد منطقة الصلاة أو مدينتك، وحساب أوقات الصلاة، وإظهار اتجاه القبلة. يتم تحديد المنطقة وحساب أوقات الصلاة على جهازك.</p>
+<ul>
+<li>لتنزيل أوقات الصلاة الرسمية، يرسل التطبيق رمز المنطقة فقط (مثل <code>SGR01</code>) وليس إحداثياتك، إلى الخدمات التي تنشر جداول JAKIM (ماليزيا) وMUIS (سنغافورة) وKHEU (بروناي) وKemenag (Bimas Islam، إندونيسيا).</li>
+<li>لعرض اسم المكان، يستخدم التطبيق خدمة تحديد المواقع الجغرافية في نظام التشغيل (Apple أو Google).</li>
+<li>إذا حدّدت موقعًا مخصصًا خارج المنطقة الزمنية لجهازك، فقد يرسل التطبيق إحداثياته إلى Google Time Zone API لمعرفة المنطقة الزمنية المحلية.</li>
+<li>إذا فتحت شاشة الطقس، يرسل التطبيق إحداثيات موقعك أو منطقتك إلى OpenWeatherMap للحصول على توقعات الطقس.</li>
+</ul>
+<p>يمكنك رفض إذن الموقع أو سحبه في أي وقت من إعدادات جهازك، واختيار منطقتك أو مدينتك يدويًا.</p>
+<h2>2. الكاميرا</h2>
+<p>تُستخدم الكاميرا فقط لبوصلة القبلة بالواقع المعزز (3D)، لعرض اتجاه القبلة فوق صورة الكاميرا المباشرة. لا يتم تسجيل الصور أو حفظها أو إرسالها إلى أي مكان.</p>
+<h2>3. الإشعارات</h2>
+<p>تتم جدولة إشعارات الأذان والتذكير على جهازك. على Android يستخدم التطبيق أيضًا Firebase Cloud Messaging الذي يمنح جهازك رمز إشعارات حتى نتمكن من إرسال إعلانات عن التطبيق من حين لآخر. يمكنك إيقاف الإشعارات في أي وقت من التطبيق أو من إعدادات الجهاز.</p>
+<h2>4. التحليلات وتقارير الأعطال والإعدادات عن بُعد</h2>
+<p>نستخدم Google Firebase لفهم طريقة استخدام التطبيق والحفاظ على استقراره:</p>
+<ul>
+<li><b>Firebase Analytics</b> يجمع أحداث الاستخدام (مثل الشاشات التي تُفتح، والدولة ومنطقة الصلاة المختارة، وإصدار التطبيق، وطراز الجهاز، ونظام التشغيل، والدولة التقريبية المستنتجة من عنوان IP) مرتبطة بمعرّف عشوائي لتثبيت التطبيق.</li>
+<li><b>أسئلة الرأي داخل التطبيق</b>: قد يسألك التطبيق أحيانًا عن مدى رضاك. الإجابة اختيارية. تُسجَّل إجابتك (درجة، وسبب إن اخترت واحدًا مثل ”وقت خاطئ“ أو ”الإعلانات“) كحدث تحليلي مع دولتك. لا يتم جمع أي نص حر أو بيانات شخصية.</li>
+<li><b>Firebase Crashlytics</b> يجمع تقارير الأعطال والتشخيص (تتبع الأخطاء، طراز الجهاز، إصدار النظام، حالة التطبيق وقت العطل) لإصلاح المشكلات.</li>
+<li><b>Firebase Remote Config</b> ينزّل إعدادات مثل تعديلات جدول رمضان ومفاتيح الميزات، ويستخدم معرّف تثبيت التطبيق لتسليمها.</li>
+</ul>
+<p>لا تُستخدم هذه البيانات للتعرّف على هويتك الشخصية. راجع <a href="https://firebase.google.com/support/privacy">معلومات الخصوصية في Firebase</a>.</p>
+<h2>5. الإعلانات</h2>
+<p>تعرض النسخة المجانية إعلانات عبر <b>Google AdMob</b>. قد يجمع AdMob معرّف الإعلانات لجهازك (إن كان متاحًا ومسموحًا به)، وعنوان IP والموقع التقريبي، ومعلومات تفاعلك مع الإعلانات، وذلك لعرض الإعلانات وقياسها ومنع الاحتيال. على iOS لا يطلب التطبيق إذن تتبعك عبر تطبيقات الشركات الأخرى، لذا تُعرض الإعلانات دون معرّف الإعلانات من Apple (IDFA).</p>
+<p>يمكنك إعادة تعيين معرّف الإعلانات أو تقييده من إعدادات جهازك. اعرف المزيد في <a href="https://policies.google.com/technologies/partner-sites">كيف تستخدم Google المعلومات من المواقع أو التطبيقات التي تستخدم خدماتها</a>.</p>
+<h2>6. الشراء داخل التطبيق</h2>
+<p>يمكنك شراء خيار ”إزالة الإعلانات“. تتم معالجة الدفع بالكامل عبر App Store أو Google Play، ولا نستلم بيانات الدفع الخاصة بك أبدًا. يتحقق التطبيق فقط مما إذا كان الشراء مفعّلًا على جهازك.</p>
+<h2>7. خدمات الأطراف الثالثة</h2>
+<div class="tbl"><table><thead><tr><th>الخدمة</th><th>ما تستلمه</th><th>الغرض</th></tr></thead><tbody><tr><td>JAKIM، MUIS، KHEU، Kemenag (Bimas Islam)</td><td>رمز المنطقة</td><td>أوقات الصلاة الرسمية</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>معرّف تثبيت التطبيق، أحداث الاستخدام، تشخيص الأعطال، رمز الإشعارات (Android)</td><td>التحليلات، الاستقرار، الإعدادات، الإشعارات</td></tr><tr><td>Google AdMob</td><td>معرّف الإعلانات (إن سُمح)، عنوان IP، التفاعل مع الإعلانات</td><td>الإعلانات</td></tr><tr><td>Google Time Zone API</td><td>إحداثيات الموقع المخصص</td><td>المنطقة الزمنية</td></tr><tr><td>OpenWeatherMap</td><td>الإحداثيات (فقط عند فتح شاشة الطقس)</td><td>توقعات الطقس</td></tr><tr><td>Apple App Store / Google Play</td><td>حالة الشراء</td><td>شراء ”إزالة الإعلانات“</td></tr></tbody></table></div>
+<h2>8. البيانات المحفوظة على جهازك</h2>
+<p>تُحفظ إعداداتك والمنطقة المختارة وأوقات الصلاة المنزّلة وسجلات متابعة الصلاة وتفضيلاتك الأخرى على جهازك فقط، وتُحذف عند إزالة التطبيق. ليس لدينا خادم يخزّن هذه البيانات.</p>
+<h2>9. خياراتك وحذف البيانات</h2>
+<p>بما أن التطبيق لا يحتوي على حسابات، فلا يمكننا ربط بيانات التحليلات أو الأعطال بك. يمكنك إيقاف أذونات الموقع والكاميرا والإشعارات، أو إعادة تعيين معرّف الإعلانات، أو إزالة التطبيق في أي وقت. يحتفظ Firebase ببيانات التحليلات والأعطال لفترة محدودة وفق قواعد الاحتفاظ لدى Google. لأي طلب يخص بياناتك، راسلنا على <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
+<h2>10. الأطفال</h2>
+<p>التطبيق مناسب لعامة الجمهور وليس موجّهًا للأطفال دون 13 عامًا. لا نجمع عن قصد معلومات شخصية من الأطفال.</p>
+<h2>11. الأمان</h2>
+<p>جميع اتصالات الشبكة في التطبيق تستخدم HTTPS المشفّر.</p>
+<h2>12. التغييرات على هذه السياسة</h2>
+<p>قد نحدّث هذه السياسة عند تغيّر التطبيق. يوضح التاريخ في الأعلى أحدث نسخة. استمرارك في استخدام التطبيق بعد التحديث يعني موافقتك على السياسة المحدّثة.</p>
+<h2>13. التواصل</h2>
+<p>للأسئلة حول هذه السياسة: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+</article>
+<footer>© 2026 Waktu Solat dan Azan</footer>
+</main></body></html>
