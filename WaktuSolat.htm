@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ms">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dasar Privasi – Waktu Solat dan Azan</title>
+<title>Dasar Privasi – Waktu Solat Malaysia dan Azan</title>
 <style>
 :root{--bg:#f7f8f6;--card:#fff;--fg:#1d2420;--muted:#5d6a63;--accent:#0f7a55;--line:#e2e7e3}
 @media (prefers-color-scheme:dark){:root{--bg:#121614;--card:#1a201d;--fg:#e6ebe8;--muted:#9aa8a1;--accent:#4cc495;--line:#2a332e}}
@@ -43,8 +43,9 @@ function show(c){
   document.querySelectorAll('article').forEach(function(a){a.classList.toggle('on',a.dataset.lang===c);});
   document.querySelectorAll('nav button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===c);});
   document.documentElement.lang=c;document.documentElement.dir=c==='ar'?'rtl':'ltr';
+  var n={ms:'Waktu Solat Malaysia dan Azan',en:'Waktu Solat - Prayer & Azan',id:'Jadwal Sholat dan Adzan',ar:'مواقيت الصلاة - Waktu Solat'};
   var t={ms:'Dasar Privasi',en:'Privacy Policy',id:'Kebijakan Privasi',ar:'سياسة الخصوصية'};
-  document.title=t[c]+' – Waktu Solat dan Azan';
+  document.title=t[c]+' – '+n[c];
 }
 document.documentElement.className='js';
 document.addEventListener('DOMContentLoaded',function(){
@@ -56,8 +57,8 @@ document.addEventListener('DOMContentLoaded',function(){
 <body><main>
 <nav><button type="button" data-set="ms" lang="ms">Bahasa Melayu</button><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="id" lang="id">Bahasa Indonesia</button><button type="button" data-set="ar" lang="ar">العربية</button></nav>
 <article lang="ms" dir="ltr" data-lang="ms">
-<h1>Dasar Privasi</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Kemas kini terakhir: 1 Disember 2026</p>
-<p>Dasar ini menerangkan maklumat yang digunakan oleh aplikasi Waktu Solat dan Azan (“aplikasi”) untuk iOS dan Android, sebabnya, dan dengan siapa ia dikongsi. Aplikasi tidak memerlukan akaun dan tidak meminta nama, alamat e-mel, nombor telefon atau kenalan anda.</p>
+<h1>Dasar Privasi</h1><p class="app"><bdi>Waktu Solat Malaysia dan Azan</bdi></p><p class="date">Kemas kini terakhir: 1 Disember 2026</p>
+<p>Dasar ini menerangkan maklumat yang digunakan oleh aplikasi <b>Waktu Solat Malaysia dan Azan</b> (“aplikasi”) untuk iOS dan Android, sebabnya, dan dengan siapa ia dikongsi. Aplikasi tidak memerlukan akaun dan tidak meminta nama, alamat e-mel, nombor telefon atau kenalan anda.</p>
 <h2>1. Lokasi</h2>
 <p>Dengan kebenaran anda, aplikasi menggunakan lokasi peranti untuk mencari zon atau bandar solat anda, mengira waktu solat dan menunjukkan arah Kiblat. Pencarian zon dan pengiraan waktu solat dibuat di dalam peranti anda.</p>
 <ul>
@@ -99,10 +100,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <p>Kami mungkin mengemas kini dasar ini apabila aplikasi berubah. Tarikh di bahagian atas menunjukkan versi terkini. Terus menggunakan aplikasi selepas kemas kini bermakna anda menerima dasar yang dikemas kini.</p>
 <h2>13. Hubungi kami</h2>
 <p>Soalan mengenai dasar ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+<footer>© 2026 <bdi>Waktu Solat Malaysia dan Azan</bdi></footer>
 </article>
 <article lang="en" dir="ltr" data-lang="en">
-<h1>Privacy Policy</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Last updated: 1 December 2026</p>
-<p>This policy explains what information the Waktu Solat dan Azan app (“the app”) for iOS and Android uses, why, and who it is shared with. The app does not require an account and does not ask for your name, email address, phone number or contacts.</p>
+<h1>Privacy Policy</h1><p class="app">iOS: <bdi>Waktu Solat - Prayer &amp; Azan</bdi> · Android: <bdi>Prayer Times and Adhan</bdi></p><p class="date">Last updated: 1 December 2026</p>
+<p>This policy explains what information the <b>Waktu Solat - Prayer &amp; Azan</b> app on iOS and the <b>Prayer Times and Adhan</b> app on Android (together, “the app”) uses, why, and who it is shared with. The app does not require an account and does not ask for your name, email address, phone number or contacts.</p>
 <h2>1. Location</h2>
 <p>With your permission, the app uses your device location to find your prayer zone or city, calculate prayer times and show the Qibla direction. The zone lookup and the prayer time calculation run on your device.</p>
 <ul>
@@ -144,10 +146,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <p>We may update this policy when the app changes. The date at the top shows the latest version. Continuing to use the app after an update means you accept the updated policy.</p>
 <h2>13. Contact</h2>
 <p>Questions about this policy: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+<footer>© 2026 iOS: <bdi>Waktu Solat - Prayer &amp; Azan</bdi> · Android: <bdi>Prayer Times and Adhan</bdi></footer>
 </article>
 <article lang="id" dir="ltr" data-lang="id">
-<h1>Kebijakan Privasi</h1><p class="app">Waktu Solat dan Azan</p><p class="date">Terakhir diperbarui: 1 Desember 2026</p>
-<p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh aplikasi Waktu Solat dan Azan (“aplikasi”) untuk iOS dan Android, alasannya, dan dengan siapa informasi itu dibagikan. Aplikasi tidak memerlukan akun dan tidak meminta nama, alamat email, nomor telepon, atau kontak Anda.</p>
+<h1>Kebijakan Privasi</h1><p class="app">iOS: <bdi>Jadwal Sholat dan Adzan</bdi> · Android: <bdi>Jadwal Sholat, Adzan &amp; Kiblat</bdi></p><p class="date">Terakhir diperbarui: 1 Desember 2026</p>
+<p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh aplikasi <b>Jadwal Sholat dan Adzan</b> di iOS dan <b>Jadwal Sholat, Adzan &amp; Kiblat</b> di Android (selanjutnya disebut “aplikasi”), alasannya, dan dengan siapa informasi itu dibagikan. Aplikasi tidak memerlukan akun dan tidak meminta nama, alamat email, nomor telepon, atau kontak Anda.</p>
 <h2>1. Lokasi</h2>
 <p>Dengan izin Anda, aplikasi menggunakan lokasi perangkat untuk menemukan zona atau kota salat Anda, menghitung jadwal salat, dan menunjukkan arah Kiblat. Pencarian zona dan perhitungan jadwal salat dilakukan di perangkat Anda.</p>
 <ul>
@@ -189,10 +192,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <p>Kami dapat memperbarui kebijakan ini saat aplikasi berubah. Tanggal di bagian atas menunjukkan versi terbaru. Tetap menggunakan aplikasi setelah pembaruan berarti Anda menerima kebijakan yang diperbarui.</p>
 <h2>13. Kontak</h2>
 <p>Pertanyaan tentang kebijakan ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+<footer>© 2026 iOS: <bdi>Jadwal Sholat dan Adzan</bdi> · Android: <bdi>Jadwal Sholat, Adzan &amp; Kiblat</bdi></footer>
 </article>
 <article lang="ar" dir="rtl" data-lang="ar">
-<h1>سياسة الخصوصية</h1><p class="app">Waktu Solat dan Azan</p><p class="date">آخر تحديث: 1 ديسمبر 2026</p>
-<p>توضّح هذه السياسة المعلومات التي يستخدمها تطبيق Waktu Solat dan Azan (”التطبيق“) على iOS وAndroid، وسبب استخدامها، ومع من تتم مشاركتها. لا يتطلب التطبيق إنشاء حساب، ولا يطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك.</p>
+<h1>سياسة الخصوصية</h1><p class="app">iOS: <bdi>مواقيت الصلاة - Waktu Solat</bdi> · Android: <bdi>مواقيت الصلاة والأذان</bdi></p><p class="date">آخر تحديث: 1 ديسمبر 2026</p>
+<p>توضّح هذه السياسة المعلومات التي يستخدمها تطبيق <b><bdi>مواقيت الصلاة - Waktu Solat</bdi></b> على iOS وتطبيق <b>مواقيت الصلاة والأذان</b> على Android (ويُشار إليهما معًا بـ”التطبيق“)، وسبب استخدامها، ومع من تتم مشاركتها. لا يتطلب التطبيق إنشاء حساب، ولا يطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك.</p>
 <h2>1. الموقع</h2>
 <p>بإذنك، يستخدم التطبيق موقع جهازك لتحديد منطقة الصلاة أو مدينتك، وحساب أوقات الصلاة، وإظهار اتجاه القبلة. يتم تحديد المنطقة وحساب أوقات الصلاة على جهازك.</p>
 <ul>
@@ -234,6 +238,6 @@ document.addEventListener('DOMContentLoaded',function(){
 <p>قد نحدّث هذه السياسة عند تغيّر التطبيق. يوضح التاريخ في الأعلى أحدث نسخة. استمرارك في استخدام التطبيق بعد التحديث يعني موافقتك على السياسة المحدّثة.</p>
 <h2>13. التواصل</h2>
 <p>للأسئلة حول هذه السياسة: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
+<footer>© 2026 iOS: <bdi>مواقيت الصلاة - Waktu Solat</bdi> · Android: <bdi>مواقيت الصلاة والأذان</bdi></footer>
 </article>
-<footer>© 2026 Waktu Solat dan Azan</footer>
 </main></body></html>
