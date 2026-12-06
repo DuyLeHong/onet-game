@@ -10,3 +10,9 @@
   - others.csv: 5.031 từ loại khác.
 - Nghĩa chỉ có tiếng Anh và tiếng Đức. Nghĩa tiếng Việt lấy từ Russ Dict, ghép theo cột `bare`.
 - README của repo gốc ghi các tệp CSV này đã cũ so với cơ sở dữ liệu trực tuyến.
+
+## frequency/
+- ru_50k.txt: 50.000 dạng từ tiếng Nga thường gặp nhất kèm số lần xuất hiện, tính từ phụ đề phim OpenSubtitles 2018.
+- Nguồn: https://github.com/hermitdave/FrequencyWords, tải ngày 2026-12-06.
+- Giấy phép nội dung: CC BY-SA 4.0.
+- Đây là dạng từ đã biến đổi, chưa quy về từ gốc. Muốn xếp hạng từ gốc thì ghép với các cột biến cách trong openrussian/.
