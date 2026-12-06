@@ -16,3 +16,17 @@
 - Nguồn: https://github.com/hermitdave/FrequencyWords, tải ngày 2026-12-06.
 - Giấy phép nội dung: CC BY-SA 4.0.
 - Đây là dạng từ đã biến đổi, chưa quy về từ gốc. Muốn xếp hạng từ gốc thì ghép với các cột biến cách trong openrussian/.
+
+## comer/
+- comer_5000_annotated_csv.csv: 5.000 từ gốc tiếng Nga thường gặp nhất (theo từ điển tần suất Lyashevskaya và Sharov 2009, Kho ngữ liệu Quốc gia Nga), có từ loại, tần suất, tiền tố, gốc, hậu tố, họ từ, cặp thể, cách chi phối của động từ, động từ chuyển động. readme.txt giải thích 33 cột.
+- Nguồn: William J. Comer, "Data from: Russian's Most Frequent Words and Vocabulary Instruction" (2020), https://doi.org/10.15760/wll-data.01, tải ngày 2026-12-06.
+- Giấy phép: CC0 1.0 (không cần ghi công, nhưng nên trích dẫn).
+- App dùng cột Rank để xếp thứ tự từ cho bài học, thẻ ghi nhớ và trò chơi.
+
+## tatoeba/
+- rus-eng.tsv.gz: 720.057 câu tiếng Nga kèm một bản dịch tiếng Anh (nén gzip, 77 MB khi giải nén).
+- rus-vie.tsv: 410 câu tiếng Nga kèm bản dịch tiếng Việt (Tatoeba có rất ít cặp Nga-Việt).
+- Cột: rus_id, rus, eng_id/vie_id, eng/vie. ID là số câu trên tatoeba.org, dùng để ghi công từng câu.
+- Nguồn: bản xuất hàng tuần https://downloads.tatoeba.org/exports/ (rus/eng/vie_sentences.tsv.bz2 và links.tar.bz2), tải ngày 2026-12-06. Chỉ giữ cặp có liên kết dịch trực tiếp.
+- Giấy phép: CC BY 2.0 FR. Phải ghi công Tatoeba (tatoeba.org) trong app. Một số câu có giấy phép CC0, ghi công chung là đủ.
+- Câu chưa có dấu trọng âm; app đánh dấu bằng bảng dạng từ của openrussian/.
