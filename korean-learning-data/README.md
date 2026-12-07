@@ -8,7 +8,7 @@ Các tệp ở đây là bản đã rút gọn bằng `Tools/prepare_sources.py`
 - Giấy phép: CC BY-SA 2.0 KR. Phải ghi công 국립국어원 trong app.
 
 ## hanviet.tsv
-- 13.140 chữ Hán, mỗi dòng: chữ, các âm Hán Việt cách nhau bằng dấu cách (khi build, app chọn âm khớp nghĩa tiếng Việt trong từ điển hoặc khớp âm Hàn).
+- 15.396 chữ Hán, mỗi dòng: chữ, các âm Hán Việt cách nhau bằng dấu cách (khi build, app chọn âm khớp nghĩa tiếng Việt trong từ điển hoặc khớp âm Hàn).
 - Nguồn: danh sách từ Hán Việt hanviet-pinyin-wordlist của Phong Phan, https://github.com/ph0ngp/hanviet-pinyin-wordlist (giấy phép MIT, xem LICENSE-hanviet-pinyin-wordlist), bổ sung chữ còn thiếu từ trường `kVietnamese` của Unicode Unihan.
 - Giấy phép: MIT (danh sách Hán Việt) và Unicode License v3 (Unihan). Ghi công cả hai trong app.
 
