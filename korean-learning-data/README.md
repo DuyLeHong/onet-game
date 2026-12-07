@@ -8,9 +8,13 @@ Các tệp ở đây là bản đã rút gọn bằng `Tools/prepare_sources.py`
 - Giấy phép: CC BY-SA 2.0 KR. Phải ghi công 국립국어원 trong app.
 
 ## hanviet.tsv
-- 8.306 chữ Hán với âm Hán Việt (trường `kVietnamese`).
-- Nguồn: Unicode Unihan Database, https://www.unicode.org/charts/unihan.html.
-- Giấy phép: Unicode License v3.
+- 13.140 chữ Hán, mỗi dòng: chữ, các âm Hán Việt cách nhau bằng dấu cách (khi build, app chọn âm khớp nghĩa tiếng Việt trong từ điển hoặc khớp âm Hàn).
+- Nguồn: danh sách từ Hán Việt hanviet-pinyin-wordlist của Phong Phan, https://github.com/ph0ngp/hanviet-pinyin-wordlist (giấy phép MIT, xem LICENSE-hanviet-pinyin-wordlist), bổ sung chữ còn thiếu từ trường `kVietnamese` của Unicode Unihan.
+- Giấy phép: MIT (danh sách Hán Việt) và Unicode License v3 (Unihan). Ghi công cả hai trong app.
+
+## hangul_readings.tsv
+- 8.525 chữ Hán với âm Hàn (trường `kHangul` của Unihan), dùng để chọn âm Hán Việt hợp với âm Hàn.
+- Nguồn và giấy phép: Unicode Unihan Database, Unicode License v3.
 
 ## tatoeba.tsv.gz
 - 10.707 câu tiếng Hàn kèm bản dịch tiếng Anh, và tiếng Việt khi có (37 câu). Cột: id câu tiếng Hàn, câu Hàn, câu Anh, câu Việt (có thể trống).
