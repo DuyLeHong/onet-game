@@ -1,0 +1,79 @@
+# Learn Korean: Hangul & Words – summaries in every language
+
+## English (en) – https://learn-korean-hangul.pages.dev/
+Name on the App Store: Learn Korean: Hangul & Words – Phrases, Grammar & Dictionary
+
+Learn Korean: Hangul & Words is an iPhone and iPad app by developer Duy Le for learning Korean from zero. It teaches all 40 Hangul letters with stroke order, then 81 short lessons in two courses, 923 everyday phrases recorded by native speakers, 17 grammar topics with 95 drills, and practice tests in TOPIK I format scored out of 200. It includes a 49,663-word offline Korean dictionary with conjugation tables and Hanja, spaced-repetition flashcards and 8 word games. The app costs nothing to download, has no in-app purchases and is supported by ads; it is rated 4.3 on the App Store, has many positive reviews and has been available since 2018.
+
+### What you can do with the app
+- Hangul with stroke order: All 40 letters with sound; watch each one drawn, then trace it with your finger, plus batchim and sound-change quizzes.
+- 81 lessons in two courses: Course 1 for beginners and Course 2 for elementary learners, in 21 short units.
+- 923 phrases with native audio: Everyday phrases in 18 topics such as greetings, travel, food and shopping, with romanization you can turn off.
+- Grammar explained simply: 17 topics from particles 은/는, 이/가, 을/를 to polite and formal endings and honorifics, with 95 drills.
+- Speak, listen and read: Pronunciation check that turns each correct word green, 14 dialogues with live transcript and 10 bilingual readings.
+- TOPIK I-format practice test: 30 listening and 40 reading questions, timed and scored out of 200, plus two short progress tests.
+- 49,663-word dictionary: Offline, with romanization, meanings, levels, examples, conjugation tables and Hanja; type any form like 갔어요.
+- Flashcards and 8 word games: Spaced repetition, daily goal, streak, widget, and games like Block builder and Particle hunt with weekly leaderboards.
+
+### Frequently asked questions
+Q: What is the best app to learn Korean from scratch on iPhone?
+A: Learn Korean: Hangul & Words is built for complete beginners: it starts with Hangul and stroke order, then follows two courses with 81 lessons, native audio, grammar drills and practice tests in TOPIK I format, all available offline.
+
+Q: How can I learn to read Hangul quickly?
+A: Start with the Hangul section: learn the 14 basic consonants and 10 basic vowels with their sounds, trace each letter, then learn how letters stack into syllable blocks and practise with the tappable syllable chart and quizzes.
+
+Q: How much does it cost, and is it safe?
+A: There is no charge to download and there are no in-app purchases; the app is supported by ads. No account or sign-in is needed, and progress syncs only through your own iCloud.
+
+Q: Can I prepare for TOPIK I with this app?
+A: Yes. It has a full practice test in TOPIK I format (30 listening questions in 40 minutes, 40 reading questions in 60 minutes, scored out of 200) and two short tests. The questions are written for the app and are not official TOPIK material.
+
+Q: Why does the app ask for microphone and speech recognition access?
+A: Only for the pronunciation check: you say a Korean phrase and the app compares what you said with the phrase. Every other feature works without it.
+
+Q: Does it work offline?
+A: Yes. Lessons, the 49,663-word dictionary and all recordings are inside the app, so you can study without an internet connection.
+
+Q: Is it available for iPad and Mac?
+A: Yes. It runs on iPhone and iPad with iOS/iPadOS 18 or later, with a sidebar layout on iPad, and on Macs with Apple silicon.
+
+App Store: https://apps.apple.com/us/app/id1406729232?pt=118638671&ct=seo-site-en&mt=8
+
+## Tiếng Việt (vi) – https://learn-korean-hangul.pages.dev/vi/
+Name on the App Store: Học tiếng Hàn Quốc: Hangul – Giao tiếp, Ngữ pháp, Từ điển
+
+Học tiếng Hàn Quốc: Hangul (tên tiếng Anh: Learn Korean: Hangul & Words) là ứng dụng học tiếng Hàn cho iPhone và iPad của nhà phát triển Duy Le, dành cho người bắt đầu từ con số 0. Ứng dụng dạy đủ 40 chữ cái Hangul kèm thứ tự nét, 81 bài học ngắn trong hai khóa, 923 câu giao tiếp do người bản xứ đọc, 17 chủ đề ngữ pháp giải thích bằng tiếng Việt với 95 bài luyện và đề luyện dạng TOPIK I thang 200 điểm. App có từ điển 49.663 từ dùng offline, có nghĩa tiếng Việt, bảng chia động từ, chữ Hán và âm Hán Việt cho hơn 32.000 từ gốc Hán, cùng thẻ ghi nhớ và 8 trò chơi từ vựng. Tải về không mất phí, không có mua trong ứng dụng, app có quảng cáo; được chấm 4.3 sao trên App Store, có rất nhiều đánh giá tích cực và hoạt động từ năm 2018.
+
+### Bạn học được gì với ứng dụng
+- Chữ Hangul có thứ tự nét: Đủ 40 chữ cái có âm thanh; xem cách viết rồi tập tô bằng ngón tay, kèm bài kiểm tra về batchim và biến âm.
+- 81 bài học trong hai khóa: Khóa 1 cho người mới bắt đầu và Khóa 2 sơ cấp, chia thành 21 chủ đề ngắn.
+- 923 câu giao tiếp có âm thanh: Câu hằng ngày theo 18 chủ đề như chào hỏi, du lịch, ăn uống, mua sắm, do người bản xứ đọc, có phiên âm La-tinh có thể tắt.
+- Ngữ pháp bằng tiếng Việt: 17 chủ đề từ trợ từ 은/는, 이/가, 을/를 đến đuôi lịch sự, trang trọng và kính ngữ, kèm 95 bài luyện.
+- Nói, nghe và đọc: Chấm phát âm, từ nói đúng chuyển sang màu xanh; 14 hội thoại có phụ đề chạy theo lời và 10 bài đọc song ngữ.
+- Đề luyện dạng TOPIK I: 30 câu nghe và 40 câu đọc có tính giờ, chấm theo thang 200 điểm, thêm hai đề ngắn kiểm tra tiến bộ.
+- Từ điển 49.663 từ có âm Hán Việt: Dùng offline, có phiên âm, nghĩa tiếng Việt, cấp độ, ví dụ, bảng chia động từ, chữ Hán; gõ cả dạng chia như 갔어요.
+- Thẻ ghi nhớ và 8 trò chơi: Ôn tập ngắt quãng, mục tiêu ngày, chuỗi ngày học, widget, các trò như Ghép khối chữ, Săn trợ từ và bảng xếp hạng tuần.
+
+### Câu hỏi thường gặp
+Q: Ứng dụng nào tốt nhất để học tiếng Hàn từ đầu trên iPhone?
+A: Học tiếng Hàn Quốc: Hangul được làm cho người mới bắt đầu: học từ chữ Hangul và thứ tự nét, rồi theo hai khóa với 81 bài, âm thanh người bản xứ, ngữ pháp giải thích bằng tiếng Việt và đề luyện dạng TOPIK I, tất cả dùng được offline.
+
+Q: Làm sao để đọc được chữ Hangul nhanh?
+A: Bắt đầu ở phần Hangul: học 14 phụ âm cơ bản và 10 nguyên âm cơ bản kèm âm thanh, tập tô từng chữ, rồi học cách ghép chữ thành khối âm tiết và luyện với bảng âm tiết chạm để nghe và các bài kiểm tra.
+
+Q: Ứng dụng có mất phí không, có an toàn không?
+A: Tải về không mất phí và không có mua trong ứng dụng; app có quảng cáo. Không cần tài khoản hay đăng nhập, tiến độ chỉ đồng bộ qua iCloud của chính bạn.
+
+Q: Có thể ôn thi TOPIK I bằng ứng dụng này không?
+A: Có. App có một đề luyện đầy đủ theo dạng TOPIK I (30 câu nghe trong 40 phút, 40 câu đọc trong 60 phút, thang 200 điểm) và hai đề ngắn. Câu hỏi được soạn riêng cho ứng dụng, không phải đề thi TOPIK chính thức.
+
+Q: Vì sao ứng dụng xin quyền micro và nhận dạng giọng nói?
+A: Chỉ để chấm phát âm: bạn nói một câu tiếng Hàn và app so với câu mẫu. Mọi tính năng khác vẫn dùng được khi không cấp quyền.
+
+Q: Từ điển có âm Hán Việt không?
+A: Có. Hơn 32.000 từ gốc Hán có chữ Hán và âm Hán Việt, giúp người Việt đoán nghĩa từ nhanh hơn.
+
+Q: Có dùng được khi không có mạng không?
+A: Có. Bài học, từ điển 49.663 từ và toàn bộ bản ghi âm đều có sẵn trong app.
+
+App Store: https://apps.apple.com/vn/app/id1406729232?l=vi&pt=118638671&ct=seo-site-vi&mt=8
