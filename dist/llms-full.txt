@@ -1,0 +1,93 @@
+# Learn French: Words & Grammar – all languages
+
+## English (en) – https://learn-french-words-grammar.pages.dev/
+
+### Learn French: Words & Grammar
+
+Learn French step by step, from the first sounds to real conversations
+
+Learn French: Words & Grammar is a French course app for iPhone and iPad by developer Duy Le, on the App Store since 2018. It takes beginners from the French alphabet and sounds to level A2 with 81 short lessons, 928 phrases recorded by a native speaker, 17 grammar topics with 105 drills and a 36,453-word offline dictionary with full conjugation tables. It also checks your pronunciation, has 14 dialogues, 10 bilingual stories, DELF A1 and A2 style practice tests and 8 word games. There is no subscription and no in-app purchase: the app is supported by ads, needs no account, and has many positive reviews (4.0 stars on the App Store).
+
+App Store: https://apps.apple.com/us/app/id1407735045
+
+### Features
+- A course that starts with the sounds: The 26 letters, accents, nasal vowels, silent letters, liaison and élision, then 81 short lessons in 22 units for A1 and A2.
+- 928 everyday phrases: Recorded by a native speaker in 18 topics such as greetings, travel, food, shopping and family, with IPA you can turn off.
+- Grammar explained simply: 17 topics from articles and gender to the passé composé and pronouns, with clear tables and 105 drills.
+- Pronunciation check: Say a phrase and see each word you got right turn green, plus tongue twisters by topic.
+- Dialogues and stories: 14 everyday dialogues with a live transcript you can play with the screen locked, and 10 bilingual stories where you tap any word.
+- DELF A1 and A2 practice tests: Grammar, vocabulary, reading and listening sections in the style of the DELF exams, with a result for each part (not official exam material).
+- 8 word games: Match pairs, Quick listen, Letter scramble, Le ou La?, Falling words, Conjugation hunt, Word search and Sentence builder, with 12 levels and a daily challenge.
+- 36,453-word dictionary: Pronunciation, meanings, all word forms and full conjugation tables, searchable in French, English or Vietnamese, offline.
+
+### Frequently asked questions
+Q: What is the best app to learn French on iPhone for beginners?
+A: Learn French: Words & Grammar is built for beginners: it starts with French sounds and the alphabet, then follows 81 lessons up to level A2, with native audio, grammar drills, a pronunciation check and a 36,453-word dictionary that works offline.
+
+Q: Does Learn French cost anything?
+A: The price on the App Store is $0. There is no subscription and no in-app purchase; the app is supported by ads. Every feature is available to everyone.
+
+Q: Can I learn French offline?
+A: Yes. All lessons, the dictionary and all 928 recorded phrases are inside the app, so they work without an internet connection.
+
+Q: How do I prepare for the DELF A1 or A2 exam?
+A: Follow the A1–A2 course, then use the practice tests in the style of the DELF A1 and A2 exams. They have grammar, vocabulary, reading and listening parts with a result for each part. The questions are written for the app and are not official exam material.
+
+Q: How can I learn French verb conjugation?
+A: Look up any verb in the dictionary to see full tables for the present, passé composé, imparfait, future, conditional, subjunctive and imperative. You can type any form, such as "allons", to reach the base verb, and practise with the Conjugation hunt game.
+
+Q: Why does the app ask for the microphone and speech recognition?
+A: Only for the pronunciation check: you say a French phrase and the app compares it with the model phrase. Speech is turned into text on your device.
+
+Q: Is Learn French safe? Do I need an account?
+A: No account or sign-in is needed. Progress syncs through your own iCloud. The app asks for tracking permission only to show more relevant ads, and every feature works the same whichever you choose. See the privacy policy below.
+
+Q: Does it work on iPad and Mac?
+A: Yes. It runs on iPhone and iPad with iOS / iPadOS 18.0 or later, with a sidebar layout on iPad and Dark Mode, and on Macs with Apple silicon.
+
+
+## Tiếng Việt (vi) – https://learn-french-words-grammar.pages.dev/vi/
+
+### Học tiếng Pháp: Từ & Ngữ pháp
+
+Học tiếng Pháp từng bước, từ những âm đầu tiên đến hội thoại thật
+
+Học tiếng Pháp: Từ & Ngữ pháp là ứng dụng học tiếng Pháp cho iPhone và iPad của nhà phát triển Duy Le, có mặt trên App Store từ năm 2018. Ứng dụng đưa người mới bắt đầu từ bảng chữ cái và các âm tiếng Pháp đến trình độ A2 với 81 bài học ngắn, 928 câu giao tiếp do người bản xứ đọc, 17 chủ đề ngữ pháp kèm 105 bài luyện và từ điển 36.453 từ có bảng chia động từ đầy đủ, dùng không cần mạng. Ứng dụng còn chấm phát âm, có 14 đoạn hội thoại, 10 truyện song ngữ, đề luyện theo dạng DELF A1 và A2 cùng 8 trò chơi từ vựng. Lời giải thích bằng tiếng Việt, không có gói thuê bao hay mua trong ứng dụng (ứng dụng có quảng cáo), không cần tài khoản, và có rất nhiều đánh giá tích cực (3.6 sao trên App Store).
+
+App Store: https://apps.apple.com/vn/app/id1407735045
+
+### Tính năng
+- Bắt đầu từ các âm: 26 chữ cái, các dấu, nguyên âm mũi, chữ câm, nối âm và nuốt âm, rồi 81 bài học ngắn trong 22 chủ đề cho A1 và A2.
+- 928 câu giao tiếp: Do người bản xứ đọc, chia 18 chủ đề như chào hỏi, du lịch, ăn uống, mua sắm, gia đình, có phiên âm IPA bật tắt được.
+- Ngữ pháp dễ hiểu: 17 chủ đề từ mạo từ, giống đến quá khứ kép và đại từ, giải thích bằng tiếng Việt với bảng rõ ràng và 105 bài luyện.
+- Chấm phát âm: Nói một câu và xem từng từ bạn nói đúng chuyển sang màu xanh, kèm câu nói nhịu theo chủ đề.
+- Hội thoại và truyện song ngữ: 14 đoạn hội thoại có phụ đề chạy theo lời, nghe được cả khi khóa màn hình, và 10 truyện ngắn chạm vào từ để xem nghĩa.
+- Đề luyện DELF A1 và A2: Phần ngữ pháp, từ vựng, đọc và nghe theo dạng kỳ thi DELF, có kết quả từng phần (không phải đề thi chính thức).
+- 8 trò chơi từ vựng: Nối cặp, Nghe nhanh, Xếp chữ, Le ou La?, Từ rơi, Săn chia động từ, Tìm từ và Ghép câu nhanh, mỗi trò 12 cấp độ và thử thách mỗi ngày.
+- Từ điển 36.453 từ: Phiên âm, nghĩa, đủ các dạng từ và bảng chia động từ, gần 2.500 từ thông dụng có nghĩa tiếng Việt, tra không cần mạng.
+
+### Câu hỏi thường gặp
+Q: App nào tốt nhất để học tiếng Pháp cho người mới bắt đầu?
+A: Học tiếng Pháp: Từ & Ngữ pháp được làm cho người mới bắt đầu: học từ các âm và bảng chữ cái, rồi theo 81 bài đến trình độ A2, có âm thanh người bản xứ, ngữ pháp giải thích bằng tiếng Việt, chấm phát âm và từ điển 36.453 từ dùng không cần mạng.
+
+Q: Ứng dụng có mất phí không?
+A: Giá trên App Store là 0 đ. Không có gói thuê bao và không có mua trong ứng dụng; ứng dụng có quảng cáo. Mọi tính năng đều dùng được.
+
+Q: Có học tiếng Pháp không cần mạng được không?
+A: Được. Toàn bộ bài học, từ điển và 928 câu có ghi âm đều nằm sẵn trong ứng dụng nên dùng được khi không có Internet.
+
+Q: Làm sao để ôn thi DELF A1 hoặc A2?
+A: Học theo khóa A1–A2, sau đó làm các đề luyện theo dạng kỳ thi DELF A1 và A2, gồm phần ngữ pháp, từ vựng, đọc và nghe, có kết quả từng phần. Câu hỏi được soạn riêng cho ứng dụng, không phải đề thi chính thức.
+
+Q: Làm sao để học chia động từ tiếng Pháp?
+A: Tra bất kỳ động từ nào trong từ điển để xem bảng chia đầy đủ: hiện tại, quá khứ kép, imparfait, tương lai, điều kiện, giả định và mệnh lệnh. Gõ dạng bất kỳ, ví dụ "allons", để tìm ra động từ gốc, và luyện thêm với trò Săn chia động từ.
+
+Q: Vì sao ứng dụng xin quyền micro và nhận dạng giọng nói?
+A: Chỉ để chấm phát âm: bạn nói một câu tiếng Pháp và ứng dụng so với câu mẫu. Giọng nói được chuyển thành chữ ngay trên máy.
+
+Q: Ứng dụng có an toàn không? Có cần tài khoản không?
+A: Không cần tài khoản hay đăng nhập. Tiến độ đồng bộ qua iCloud của chính bạn. Ứng dụng chỉ xin quyền theo dõi để hiển thị quảng cáo phù hợp hơn, mọi tính năng vẫn như nhau dù bạn chọn gì. Xem chính sách riêng tư ở cuối trang.
+
+Q: Có dùng được trên iPad và Mac không?
+A: Có. Ứng dụng chạy trên iPhone và iPad với iOS / iPadOS 18.0 trở lên, có giao diện thanh bên trên iPad và chế độ tối, và chạy trên Mac dùng chip Apple.
+
