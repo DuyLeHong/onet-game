@@ -1,0 +1,83 @@
+# Learn Japanese: Kana, Kanji – summaries in every language
+
+## English (en) – https://learn-japanese-kana-kanji.pages.dev/
+
+**Learn Japanese: Kana, Kanji**
+
+Learn Japanese: Kana, Kanji is an iPhone and iPad app by developer Duy Le that teaches Japanese from the first hiragana up to JLPT N4. It covers hiragana and katakana with stroke order, the 284 kanji and 1,347 words of JLPT N5 and N4, 88 lessons in two courses, 905 phrases with recorded audio, 19 grammar topics with 113 drills, a 31,715-word dictionary and practice tests in JLPT format scored out of 180. It costs nothing to download, is supported by ads, needs no account and works offline. It is rated 5.0 on the App Store, has many positive reviews and has been on the App Store since 2018.
+
+App Store: https://apps.apple.com/us/app/id1407729652
+
+- Hiragana and katakana: The 46 basic kana of each, plus voiced and combined sounds, all with sound, learned row by row with a quiz after each row.
+- Stroke order you can trace: Watch every kana and kanji drawn, then trace it with your finger.
+- Kanji and vocabulary for JLPT N5 and N4: 284 kanji with meanings, on and kun readings and common words, and 1,347 words in sets of twenty, with furigana and romaji you can turn off.
+- A course in two steps: 88 short lessons in 25 units for beginners and elementary learners, plus 905 everyday phrases in 18 topics with recorded audio.
+- Grammar explained simply: 19 topics from です and the particles は, が, を, に to the て form and polite speech, with 113 drills.
+- Speak and listen: Say a phrase and see each word you got right turn green, follow 14 dialogues with a live transcript and tap words in 10 bilingual readings.
+- Practice tests in JLPT format: N5 and N4 tests with language knowledge, reading and listening in three timed sections, scored out of 180 (not official JLPT material).
+- Dictionary, flashcards and games: 31,715 words with conjugation tables, spaced-repetition flashcards, a streak widget and 8 word games with weekly Game Center leaderboards.
+
+Q: What is the best app to learn Japanese from zero on iPhone?
+A: Learn Japanese: Kana, Kanji is built for complete beginners: it starts with hiragana and katakana (with sound and stroke-order tracing), then moves to 88 lessons, 284 kanji and 1,347 words up to JLPT N4. Grammar, a dictionary, speaking practice and JLPT-format tests are in the same app, and it works offline.
+
+Q: How do I learn hiragana and katakana quickly?
+A: Learn one row at a time (a, ka, sa, ta, na…), listen to each sound, trace the strokes with your finger and take the short quiz after each row. The app's kana chart lets you tap any character to hear it, and the Kana speed and Kana scramble games help you read faster.
+
+Q: How much does the app cost, and is it safe?
+A: Downloading costs nothing and there are no in-app purchases or subscriptions; the app is supported by ads. It needs no account or sign-in, your progress syncs through your own iCloud, and the privacy policy is linked below.
+
+Q: Can it help me prepare for the JLPT N5 or N4?
+A: Yes. It covers the kanji and vocabulary of N5 and N4 and has practice tests in JLPT format with language knowledge, reading and listening sections, scored out of 180 with the real pass marks. The questions are written for the app and are not official JLPT material.
+
+Q: Why does the app ask for the microphone and speech recognition?
+A: Only for speaking practice: you say a Japanese phrase and the app turns your speech into text on your device to show which words you said correctly. Every other feature works if you decline.
+
+Q: Does it work offline?
+A: Yes. Every lesson, the dictionary and all recordings are inside the app, so you can study without an internet connection.
+
+Q: Does it show furigana and romaji?
+A: Yes. Furigana shows the reading over every kanji and romaji appears under every phrase. You can turn either off when you are ready.
+
+Q: Which devices and languages are supported?
+A: iPhone with iOS 18.0 or later, iPad with iPadOS 18.0 or later, and Macs with Apple M1 or later. Explanations are in English or Vietnamese, following your device language.
+
+## Tiếng Việt (vi) – https://learn-japanese-kana-kanji.pages.dev/vi/
+
+**Học tiếng Nhật: Kana, Kanji**
+
+Học tiếng Nhật: Kana, Kanji là ứng dụng cho iPhone và iPad của nhà phát triển Duy Le, dạy tiếng Nhật bằng tiếng Việt từ chữ hiragana đầu tiên đến trình độ JLPT N4. App có hiragana và katakana kèm thứ tự nét, 284 chữ kanji có âm Hán Việt và 1.347 từ vựng N5, N4, 88 bài học trong hai khóa, 905 câu giao tiếp có ghi âm, 19 chủ đề ngữ pháp với 113 bài luyện, từ điển 31.715 từ và đề luyện dạng JLPT chấm theo thang 180 điểm. Tải về không mất phí, app có quảng cáo, không cần tài khoản và dùng được khi không có mạng. App đạt 5,0 sao trên App Store, có rất nhiều đánh giá tích cực và hoạt động từ năm 2018.
+
+App Store: https://apps.apple.com/vn/app/id1407729652
+
+- Hiragana và katakana: Mỗi bảng 46 chữ cơ bản cùng âm đục và âm ghép, chữ nào cũng có âm thanh, học theo từng hàng và có bài kiểm tra sau mỗi hàng.
+- Tập viết theo thứ tự nét: Xem từng chữ kana và kanji được viết ra, rồi tập tô bằng ngón tay.
+- Kanji và từ vựng JLPT N5, N4: 284 chữ kanji có nghĩa, âm Hán Việt, âm on, âm kun và từ thường gặp; 1.347 từ chia bộ 20 từ, có furigana và romaji, tắt được khi đã quen.
+- Khóa học hai cấp: 88 bài học ngắn trong 25 chủ đề cho người mới bắt đầu và sơ cấp, cùng 905 câu giao tiếp hằng ngày trong 18 chủ đề, câu nào cũng có ghi âm.
+- Ngữ pháp giải thích dễ hiểu: 19 chủ đề từ です, các trợ từ は, が, を, に đến thể て và kính ngữ, giải thích bằng tiếng Việt, kèm 113 bài luyện.
+- Nói và nghe: Nói một câu và xem từng từ bạn nói đúng chuyển sang màu xanh, nghe 14 đoạn hội thoại có phụ đề chạy theo lời và 10 bài đọc song ngữ.
+- Đề luyện dạng JLPT: Đề N5 và N4 gồm kiến thức ngôn ngữ, đọc hiểu và nghe hiểu trong ba phần có giờ, thang điểm 180 (không phải đề JLPT chính thức).
+- Từ điển, thẻ ghi nhớ và trò chơi: Từ điển 31.715 từ có âm Hán Việt và bảng chia động từ, thẻ ghi nhớ ôn tập ngắt quãng, widget chuỗi ngày học và 8 trò chơi từ vựng có bảng xếp hạng tuần.
+
+Q: App nào tốt nhất để học tiếng Nhật từ con số 0 trên iPhone?
+A: Học tiếng Nhật: Kana, Kanji được làm cho người mới bắt đầu: học hiragana, katakana trước (có âm thanh và tập tô theo nét), rồi đến 88 bài học, 284 kanji có âm Hán Việt và 1.347 từ vựng đến trình độ N4. Ngữ pháp giải thích bằng tiếng Việt, từ điển, luyện nói và đề luyện dạng JLPT đều có trong cùng một app và dùng được khi không có mạng.
+
+Q: Làm sao để thuộc nhanh bảng chữ hiragana và katakana?
+A: Học từng hàng một (a, ka, sa, ta, na…), nghe âm của từng chữ, tập tô theo thứ tự nét bằng ngón tay và làm bài kiểm tra ngắn sau mỗi hàng. Bảng chữ cái trong app cho phép chạm vào chữ bất kỳ để nghe, còn trò Kana tốc độ và Xếp chữ kana giúp bạn đọc nhanh hơn.
+
+Q: App có mất phí không, có an toàn không?
+A: Tải app không mất phí, không có mua trong app hay gói đăng ký; app có quảng cáo. App không cần tài khoản hay đăng nhập, tiến độ đồng bộ qua iCloud của chính bạn, và chính sách riêng tư có ở cuối trang.
+
+Q: App có giúp ôn thi JLPT N5, N4 không?
+A: Có. App có đủ kanji và từ vựng N5, N4 cùng đề luyện dạng JLPT gồm kiến thức ngôn ngữ, đọc hiểu và nghe hiểu, chấm theo thang 180 điểm với điểm đỗ như kỳ thi thật. Câu hỏi được soạn riêng cho app, không phải đề JLPT chính thức.
+
+Q: Vì sao app xin quyền micro và nhận dạng giọng nói?
+A: Chỉ để luyện nói: bạn nói một câu tiếng Nhật, app chuyển giọng nói thành chữ ngay trên máy để cho biết từ nào bạn nói đúng. Nếu bạn không cho phép, mọi tính năng khác vẫn dùng bình thường.
+
+Q: App có âm Hán Việt không?
+A: Có. Mỗi chữ kanji có âm Hán Việt, và từ điển có âm Hán Việt cho gần 24.000 từ có kanji, giúp người Việt đoán nghĩa nhanh hơn.
+
+Q: App có dùng được khi không có mạng không?
+A: Có. Toàn bộ bài học, từ điển và bản ghi âm nằm sẵn trong app, nên bạn học được cả khi không có internet.
+
+Q: App chạy trên thiết bị nào, có tiếng Việt không?
+A: iPhone chạy iOS 18.0 trở lên, iPad chạy iPadOS 18.0 trở lên và máy Mac chip Apple M1 trở lên. Lời giải thích bằng tiếng Việt hoặc tiếng Anh, theo ngôn ngữ của máy.
