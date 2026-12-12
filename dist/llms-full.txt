@@ -5,6 +5,13 @@ Name on the App Store: Learn Korean: Hangul & Words – Phrases, Grammar & Dicti
 
 Learn Korean: Hangul & Words is an iPhone and iPad app by developer Duy Le for learning Korean from zero. It teaches all 40 Hangul letters with stroke order, then 81 short lessons in two courses, 923 everyday phrases recorded by native speakers, 17 grammar topics with 95 drills, and practice tests in TOPIK I format scored out of 200. It includes a 49,663-word offline Korean dictionary with conjugation tables and Hanja, spaced-repetition flashcards and 8 word games. The app costs nothing to download, has no in-app purchases and is supported by ads; it is rated 4.3 on the App Store, has many positive reviews and has been available since 2018.
 
+### Learn Korean online
+- Korean alphabet (Hangul) with audio: https://learn-korean-hangul.pages.dev/hangul/ – Hangul has 14 basic consonants, 10 basic vowels, 5 double consonants and 11 compound vowels. Tap any letter or syllable to hear it, read how it sounds and see an example word.
+- Korean phrases with audio: https://learn-korean-hangul.pages.dev/phrases/ – 923 everyday phrases from the app, grouped in 18 topics. Each phrase has native-speaker audio, romanization and the English meaning.
+- Korean–English dictionary: https://learn-korean-hangul.pages.dev/dictionary/ – Search in Hangul (사랑), romanization (sarang) or English (love). Open a word for its meanings, Hanja, examples and pronunciation.
+- Korean romanization converter: https://learn-korean-hangul.pages.dev/romanization/ – Type or paste Korean text. You get the Revised Romanization, the way it is pronounced in Hangul, and you can listen to it.
+- Korean numbers: Sino-Korean and native Korean: https://learn-korean-hangul.pages.dev/numbers/ – Korean uses two sets of numbers. Type a number to see both, with romanization, and which one to use for money, age, hours, minutes and counting things.
+
 ### What you can do with the app
 - Hangul with stroke order: All 40 letters with sound; watch each one drawn, then trace it with your finger, plus batchim and sound-change quizzes.
 - 81 lessons in two courses: Course 1 for beginners and Course 2 for elementary learners, in 21 short units.
@@ -37,12 +44,55 @@ A: Yes. Lessons, the 49,663-word dictionary and all recordings are inside the ap
 Q: Is it available for iPad and Mac?
 A: Yes. It runs on iPhone and iPad with iOS/iPadOS 18 or later, with a sidebar layout on iPad, and on Macs with Apple silicon.
 
+Q: How many letters are in the Korean alphabet?
+A: Hangul has 40 letters in total: 14 basic consonants, 5 double consonants, 10 basic vowels and 11 compound vowels. Most learners can read them after a few hours of practice.
+
+Q: How long does it take to learn Hangul?
+A: Many learners read simple words after one or two days. Learn the 24 basic letters first, then the double consonants and compound vowels, then the final consonants (batchim).
+
+Q: Why does ㅇ have no sound at the start of a block?
+A: A Korean syllable block always starts with a consonant. When the syllable starts with a vowel sound, a silent ㅇ fills the first place, as in 아 (a). At the end of a block ㅇ is said ng.
+
+Q: Can I search Korean words by English meaning?
+A: Yes. Type an English word such as "love" or "school" and the dictionary lists Korean words with that meaning, most common first.
+
+Q: How do I look up a conjugated verb?
+A: Search the dictionary form, which ends in 다 (for example 먹다 for 먹어요). The search also tries to remove common endings. The app finds any form, such as 갔어요.
+
+Q: Where does the data come from?
+A: From the Korean Basic Dictionary of the National Institute of Korean Language (CC BY-SA 2.0 KR) and example sentences from Tatoeba.
+
+Q: What is the Revised Romanization of Korean?
+A: It is the official system used in South Korea since 2000 for road signs, textbooks and passports. It writes Korean with plain Latin letters, for example 한국어 → hangugeo.
+
+Q: Why is 감사합니다 written gamsahamnida and not gamsahabnida?
+A: Romanization follows the pronunciation. Before ㄴ, the final ㅂ is said ㅁ (nasalization), so 합니다 sounds like 함니다.
+
+Q: Is romanization enough to learn Korean?
+A: It helps at the start, but Hangul can be learned in a few days and shows Korean sounds better. Use romanization as a bridge while you learn the alphabet.
+
+Q: Why does Korean have two number systems?
+A: Sino-Korean numbers come from Chinese and native Korean numbers are original Korean words. Each is used in fixed situations: for example 세 시 삼십 분 (3:30) uses native for the hour and Sino-Korean for the minutes.
+
+Q: How do you say 10,000 in Korean?
+A: 10,000 is 만 (man). Korean groups big numbers by four digits: 만 (10,000), 억 (100,000,000) and 조 (1,000,000,000,000). So 50,000 is 오만 (oman).
+
+Q: How do you say your age in Korean?
+A: Use native Korean numbers with 살: 스무 살 (20 years old), 서른 살 (30). Before a counter, 하나 둘 셋 넷 스물 become 한 두 세 네 스무.
+
 App Store: https://apps.apple.com/us/app/id1406729232?pt=118638671&ct=seo-site-en&mt=8
 
 ## Tiếng Việt (vi) – https://learn-korean-hangul.pages.dev/vi/
 Name on the App Store: Học tiếng Hàn Quốc: Hangul – Giao tiếp, Ngữ pháp, Từ điển
 
 Học tiếng Hàn Quốc: Hangul (tên tiếng Anh: Learn Korean: Hangul & Words) là ứng dụng học tiếng Hàn cho iPhone và iPad của nhà phát triển Duy Le, dành cho người bắt đầu từ con số 0. Ứng dụng dạy đủ 40 chữ cái Hangul kèm thứ tự nét, 81 bài học ngắn trong hai khóa, 923 câu giao tiếp do người bản xứ đọc, 17 chủ đề ngữ pháp giải thích bằng tiếng Việt với 95 bài luyện và đề luyện dạng TOPIK I thang 200 điểm. App có từ điển 49.663 từ dùng offline, có nghĩa tiếng Việt, bảng chia động từ, chữ Hán và âm Hán Việt cho hơn 32.000 từ gốc Hán, cùng thẻ ghi nhớ và 8 trò chơi từ vựng. Tải về không mất phí, không có mua trong ứng dụng, app có quảng cáo; được chấm 4.3 sao trên App Store, có rất nhiều đánh giá tích cực và hoạt động từ năm 2018.
+
+### Học tiếng Hàn trực tuyến
+- Bảng chữ cái tiếng Hàn (Hangul) có phát âm: https://learn-korean-hangul.pages.dev/vi/hangul/ – Hangul có 14 phụ âm cơ bản, 10 nguyên âm cơ bản, 5 phụ âm đôi và 11 nguyên âm ghép. Chạm vào chữ hoặc âm tiết bất kỳ để nghe, đọc cách phát âm và xem từ ví dụ.
+- Câu giao tiếp tiếng Hàn có phát âm: https://learn-korean-hangul.pages.dev/vi/phrases/ – 923 câu giao tiếp hằng ngày từ ứng dụng, chia thành 18 chủ đề. Câu nào cũng có giọng đọc bản xứ, phiên âm La-tinh và nghĩa tiếng Việt.
+- Từ điển Hàn – Việt: https://learn-korean-hangul.pages.dev/vi/dictionary/ – Tra bằng chữ Hàn (사랑), phiên âm (sarang) hoặc tiếng Việt (tình yêu). Mở một từ để xem nghĩa, chữ Hán, âm Hán Việt, ví dụ và nghe phát âm.
+- Chuyển chữ Hàn sang phiên âm La-tinh: https://learn-korean-hangul.pages.dev/vi/romanization/ – Gõ hoặc dán văn bản tiếng Hàn. Bạn nhận được phiên âm La-tinh chuẩn, cách đọc thực tế bằng Hangul và có thể nghe đọc.
+- Số đếm tiếng Hàn: Hán Hàn và thuần Hàn: https://learn-korean-hangul.pages.dev/vi/numbers/ – Tiếng Hàn có hai hệ số. Gõ một số để xem cả hai cách đọc kèm phiên âm, và biết dùng hệ nào cho tiền, tuổi, giờ, phút và đếm đồ vật.
 
 ### Bạn học được gì với ứng dụng
 - Chữ Hangul có thứ tự nét: Đủ 40 chữ cái có âm thanh; xem cách viết rồi tập tô bằng ngón tay, kèm bài kiểm tra về batchim và biến âm.
@@ -75,5 +125,41 @@ A: Có. Hơn 32.000 từ gốc Hán có chữ Hán và âm Hán Việt, giúp ng
 
 Q: Có dùng được khi không có mạng không?
 A: Có. Bài học, từ điển 49.663 từ và toàn bộ bản ghi âm đều có sẵn trong app.
+
+Q: Bảng chữ cái tiếng Hàn có bao nhiêu chữ?
+A: Hangul có tổng cộng 40 chữ: 14 phụ âm cơ bản, 5 phụ âm đôi, 10 nguyên âm cơ bản và 11 nguyên âm ghép. Phần lớn người học đọc được sau vài giờ luyện tập.
+
+Q: Học Hangul mất bao lâu?
+A: Nhiều người đọc được từ đơn giản sau một hai ngày. Hãy học 24 chữ cơ bản trước, rồi đến phụ âm đôi, nguyên âm ghép và cuối cùng là patchim.
+
+Q: Vì sao ㅇ đứng đầu khối chữ lại không đọc?
+A: Khối âm tiết tiếng Hàn luôn bắt đầu bằng phụ âm. Khi âm tiết bắt đầu bằng nguyên âm, ㅇ câm giữ chỗ, như 아 (a). Ở cuối khối, ㅇ đọc là ng.
+
+Q: Có tra từ tiếng Hàn bằng nghĩa tiếng Việt được không?
+A: Được. Gõ một từ tiếng Việt, có dấu hoặc không dấu, như "tình yêu" hay "truong hoc", từ điển sẽ liệt kê các từ tiếng Hàn có nghĩa đó, từ thông dụng nhất lên trước.
+
+Q: Âm Hán Việt giúp gì cho người Việt?
+A: Hơn 32.000 từ gốc Hán có âm Hán Việt, ví dụ 학교 (學校) là "học hiệu" – trường học. Nhờ vậy người Việt đoán nghĩa và nhớ từ nhanh hơn.
+
+Q: Tra động từ đã chia thế nào?
+A: Hãy tra dạng gốc kết thúc bằng 다 (ví dụ 먹다 cho 먹어요). Ô tìm kiếm cũng thử bỏ các đuôi thường gặp. Trong ứng dụng, bạn gõ dạng nào cũng ra, như 갔어요.
+
+Q: Phiên âm La-tinh chuẩn của Hàn Quốc là gì?
+A: Đây là hệ chính thức dùng ở Hàn Quốc từ năm 2000 cho biển báo, sách giáo khoa và hộ chiếu, viết tiếng Hàn bằng chữ La-tinh, ví dụ 한국어 → hangugeo.
+
+Q: Vì sao 감사합니다 viết là gamsahamnida mà không phải gamsahabnida?
+A: Phiên âm ghi theo cách đọc. Trước ㄴ, phụ âm cuối ㅂ đọc thành ㅁ (mũi hóa), nên 합니다 đọc như 함니다.
+
+Q: Chỉ dùng phiên âm có học được tiếng Hàn không?
+A: Phiên âm giúp lúc đầu, nhưng chữ Hangul học được trong vài ngày và thể hiện âm tiếng Hàn tốt hơn. Hãy dùng phiên âm làm cầu nối trong lúc học bảng chữ cái.
+
+Q: Vì sao tiếng Hàn có hai hệ số?
+A: Số Hán Hàn có gốc từ tiếng Hán (giống số Hán Việt: 삼 = tam), còn số thuần Hàn là từ gốc Hàn. Mỗi hệ dùng trong tình huống cố định, ví dụ 세 시 삼십 분 (3 giờ 30) dùng số thuần Hàn cho giờ và Hán Hàn cho phút.
+
+Q: 10.000 trong tiếng Hàn đọc thế nào?
+A: 10.000 là 만 (man, "vạn"). Tiếng Hàn nhóm số lớn theo bốn chữ số: 만 (vạn), 억 (100 triệu, "ức") và 조 (nghìn tỷ, "triệu"). Vì vậy 50.000 là 오만 (oman).
+
+Q: Nói tuổi bằng tiếng Hàn thế nào?
+A: Dùng số thuần Hàn với 살: 스무 살 (20 tuổi), 서른 살 (30 tuổi). Trước lượng từ, 하나 둘 셋 넷 스물 đổi thành 한 두 세 네 스무.
 
 App Store: https://apps.apple.com/vn/app/id1406729232?l=vi&pt=118638671&ct=seo-site-vi&mt=8
