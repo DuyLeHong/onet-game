@@ -99,7 +99,7 @@
       if (attr && n === 20) return '스무';
       return NT[t] + (attr ? NA[o] : NO[o]);
     };
-    var rom = function (k) { return KoRom.romanize(k.replace(/십육/g, '심뉵').replace(/^육/, '육')); };
+    var rom = function (k) { return KoRom.romanize(k.replace(/십육/g, '심뉵').replace(/([열물])([여일])/g, function (m, a, b) { return a + (b === '여' ? '려' : '릴'); })); };
     var row = function (label, ko, note) {
       return '<tr><th>' + esc(label) + '</th><td><span class="ko">' + esc(ko) + '</span> <button class="say" data-say="' + esc(ko) + '" aria-label="' + esc(T.listen) + '">▶</button><br><small>' + esc(rom(ko)) + (note ? ' · ' + esc(note) : '') + '</small></td></tr>';
     };
@@ -157,7 +157,7 @@
       if (!q) { out.innerHTML = ''; return; }
       if (!idx.length) { out.innerHTML = '<p class="muted">' + esc(T.loading) + '</p>'; return; }
       var res = [], fq = fold(q), cq = fq.replace(/[\s-]/g, ''), re = new RegExp('(^|[^a-z0-9])' + fq.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z0-9]|$)');
-      var ko = isKo(q), stem = q.replace(/[.?!]/g, '');
+      var ko = isKo(q), stem = q.replace(/[.?!]/g, ''), ql = q.toLowerCase(), hasMarks = fold(q) !== ql;
       for (var i = 0; i < idx.length; i++) {
         var w = idx[i], s = -1;
         if (ko) {
@@ -166,11 +166,14 @@
           else if (lem.indexOf(stem) === 0) s = 1;
           else if (stem.length > 1 && lem.indexOf(stem) > 0) s = 3;
         } else {
-          if (w[8] === cq) s = 0;
-          else if (re.test(w[7])) s = 0.5;
+          var gl = w[9] || (w[9] = fold(w[5]).split(/\s*[,;]\s*/));
+          if (w[8] === cq || gl[0] === fq) s = 0;
+          else if (gl.indexOf(fq) > 0) s = 0.3;
+          else if (re.test(w[7])) s = 0.6;
           else if (cq.length > 2 && w[8].indexOf(cq) === 0) s = 1.5;
           else if (fq.length > 3 && w[7].indexOf(fq) >= 0) s = 3;
         }
+        if (s >= 0 && !ko && hasMarks && w[5].toLowerCase().indexOf(ql) < 0) s += 1;
         if (s >= 0) res.push([s, i]);
       }
       // Korean conjugated forms: try shorter stems + 다 (갔어요 -> 가다 is not covered; 먹어요 -> 먹다 is)
