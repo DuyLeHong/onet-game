@@ -56,6 +56,16 @@ Q: Does it work on iPad and Mac?
 A: Yes. It runs on iPhone and iPad with iOS / iPadOS 18.0 or later, with a sidebar layout on iPad and Dark Mode, and on Macs with Apple silicon.
 
 
+## Web tools (work in the browser, data from the app)
+- Conjugation: https://learn-french-words-grammar.pages.dev/conjugation/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/chia-dong-tu/)
+- Dictionary: https://learn-french-words-grammar.pages.dev/dictionary/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/tu-dien/)
+- Phrases: https://learn-french-words-grammar.pages.dev/phrases/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/cau-giao-tiep/)
+- Alphabet: https://learn-french-words-grammar.pages.dev/alphabet/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/bang-chu-cai/)
+- Grammar: https://learn-french-words-grammar.pages.dev/grammar/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/ngu-phap/)
+- Le ou La?: https://learn-french-words-grammar.pages.dev/le-ou-la/ (Vietnamese: https://learn-french-words-grammar.pages.dev/vi/le-ou-la/)
+- 5185 French verbs can be conjugated; 150 most common verbs have their own page, e.g. https://learn-french-words-grammar.pages.dev/conjugation/etre/
+- Dictionary: 36453 French words with IPA, gender, English and Vietnamese meaning; search URL https://learn-french-words-grammar.pages.dev/dictionary/?q=WORD
+
 ## Pages
 - [English](https://learn-french-words-grammar.pages.dev/)
 - [Tiếng Việt](https://learn-french-words-grammar.pages.dev/vi/)

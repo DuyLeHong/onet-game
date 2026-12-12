@@ -45,7 +45,2026 @@
 "path": "sitemap.xml"
 },
 {
+"path": "alphabet/index.html"
+},
+{
+"path": "assets/app.js"
+},
+{
+"path": "assets/site.css"
+},
+{
+"path": "audio/alphabet.m4a"
+},
+{
+"path": "audio/p1.m4a"
+},
+{
+"path": "audio/p10.m4a"
+},
+{
+"path": "audio/p11.m4a"
+},
+{
+"path": "audio/p12.m4a"
+},
+{
+"path": "audio/p13.m4a"
+},
+{
+"path": "audio/p14.m4a"
+},
+{
+"path": "audio/p15.m4a"
+},
+{
+"path": "audio/p16.m4a"
+},
+{
+"path": "audio/p17.m4a"
+},
+{
+"path": "audio/p18.m4a"
+},
+{
+"path": "audio/p2.m4a"
+},
+{
+"path": "audio/p3.m4a"
+},
+{
+"path": "audio/p4.m4a"
+},
+{
+"path": "audio/p5.m4a"
+},
+{
+"path": "audio/p6.m4a"
+},
+{
+"path": "audio/p7.m4a"
+},
+{
+"path": "audio/p8.m4a"
+},
+{
+"path": "audio/p9.m4a"
+},
+{
+"path": "conjugation/index.html"
+},
+{
+"path": "conjugation/accepter/index.html"
+},
+{
+"path": "conjugation/acheter/index.html"
+},
+{
+"path": "conjugation/agir/index.html"
+},
+{
+"path": "conjugation/aider/index.html"
+},
+{
+"path": "conjugation/aimer/index.html"
+},
+{
+"path": "conjugation/aller/index.html"
+},
+{
+"path": "conjugation/amener/index.html"
+},
+{
+"path": "conjugation/appeler/index.html"
+},
+{
+"path": "conjugation/apporter/index.html"
+},
+{
+"path": "conjugation/apprendre/index.html"
+},
+{
+"path": "conjugation/approcher/index.html"
+},
+{
+"path": "conjugation/arreter/index.html"
+},
+{
+"path": "conjugation/arriver/index.html"
+},
+{
+"path": "conjugation/asseoir/index.html"
+},
+{
+"path": "conjugation/attendre/index.html"
+},
+{
+"path": "conjugation/avoir/index.html"
+},
+{
+"path": "conjugation/battre/index.html"
+},
+{
+"path": "conjugation/boire/index.html"
+},
+{
+"path": "conjugation/bouger/index.html"
+},
+{
+"path": "conjugation/cacher/index.html"
+},
+{
+"path": "conjugation/changer/index.html"
+},
+{
+"path": "conjugation/chanter/index.html"
+},
+{
+"path": "conjugation/chercher/index.html"
+},
+{
+"path": "conjugation/choisir/index.html"
+},
+{
+"path": "conjugation/commencer/index.html"
+},
+{
+"path": "conjugation/comprendre/index.html"
+},
+{
+"path": "conjugation/compter/index.html"
+},
+{
+"path": "conjugation/conduire/index.html"
+},
+{
+"path": "conjugation/connaitre/index.html"
+},
+{
+"path": "conjugation/continuer/index.html"
+},
+{
+"path": "conjugation/coucher/index.html"
+},
+{
+"path": "conjugation/couper/index.html"
+},
+{
+"path": "conjugation/courir/index.html"
+},
+{
+"path": "conjugation/crier/index.html"
+},
+{
+"path": "conjugation/croire/index.html"
+},
+{
+"path": "conjugation/decider/index.html"
+},
+{
+"path": "conjugation/decouvrir/index.html"
+},
+{
+"path": "conjugation/demander/index.html"
+},
+{
+"path": "conjugation/descendre/index.html"
+},
+{
+"path": "conjugation/desoler/index.html"
+},
+{
+"path": "conjugation/devenir/index.html"
+},
+{
+"path": "conjugation/devoir/index.html"
+},
+{
+"path": "conjugation/dire/index.html"
+},
+{
+"path": "conjugation/disparaitre/index.html"
+},
+{
+"path": "conjugation/donner/index.html"
+},
+{
+"path": "conjugation/dormir/index.html"
+},
+{
+"path": "conjugation/ecouter/index.html"
+},
+{
+"path": "conjugation/ecrire/index.html"
+},
+{
+"path": "conjugation/emmener/index.html"
+},
+{
+"path": "conjugation/entendre/index.html"
+},
+{
+"path": "conjugation/entrer/index.html"
+},
+{
+"path": "conjugation/envoyer/index.html"
+},
+{
+"path": "conjugation/esperer/index.html"
+},
+{
+"path": "conjugation/essayer/index.html"
+},
+{
+"path": "conjugation/etre/index.html"
+},
+{
+"path": "conjugation/excuser/index.html"
+},
+{
+"path": "conjugation/expliquer/index.html"
+},
+{
+"path": "conjugation/faire/index.html"
+},
+{
+"path": "conjugation/falloir/index.html"
+},
+{
+"path": "conjugation/fermer/index.html"
+},
+{
+"path": "conjugation/finir/index.html"
+},
+{
+"path": "conjugation/foutre/index.html"
+},
+{
+"path": "conjugation/frapper/index.html"
+},
+{
+"path": "conjugation/gagner/index.html"
+},
+{
+"path": "conjugation/garder/index.html"
+},
+{
+"path": "conjugation/imaginer/index.html"
+},
+{
+"path": "conjugation/importer/index.html"
+},
+{
+"path": "conjugation/inquieter/index.html"
+},
+{
+"path": "conjugation/jeter/index.html"
+},
+{
+"path": "conjugation/jouer/index.html"
+},
+{
+"path": "conjugation/laisser/index.html"
+},
+{
+"path": "conjugation/lever/index.html"
+},
+{
+"path": "conjugation/lire/index.html"
+},
+{
+"path": "conjugation/manger/index.html"
+},
+{
+"path": "conjugation/manquer/index.html"
+},
+{
+"path": "conjugation/marcher/index.html"
+},
+{
+"path": "conjugation/marier/index.html"
+},
+{
+"path": "conjugation/mettre/index.html"
+},
+{
+"path": "conjugation/monter/index.html"
+},
+{
+"path": "conjugation/montrer/index.html"
+},
+{
+"path": "conjugation/mourir/index.html"
+},
+{
+"path": "conjugation/occuper/index.html"
+},
+{
+"path": "conjugation/offrir/index.html"
+},
+{
+"path": "conjugation/oublier/index.html"
+},
+{
+"path": "conjugation/ouvrir/index.html"
+},
+{
+"path": "conjugation/paraitre/index.html"
+},
+{
+"path": "conjugation/parler/index.html"
+},
+{
+"path": "conjugation/partir/index.html"
+},
+{
+"path": "conjugation/passer/index.html"
+},
+{
+"path": "conjugation/payer/index.html"
+},
+{
+"path": "conjugation/penser/index.html"
+},
+{
+"path": "conjugation/perdre/index.html"
+},
+{
+"path": "conjugation/permettre/index.html"
+},
+{
+"path": "conjugation/plaire/index.html"
+},
+{
+"path": "conjugation/pleurer/index.html"
+},
+{
+"path": "conjugation/porter/index.html"
+},
+{
+"path": "conjugation/poser/index.html"
+},
+{
+"path": "conjugation/pousser/index.html"
+},
+{
+"path": "conjugation/pouvoir/index.html"
+},
+{
+"path": "conjugation/preferer/index.html"
+},
+{
+"path": "conjugation/prendre/index.html"
+},
+{
+"path": "conjugation/preparer/index.html"
+},
+{
+"path": "conjugation/presenter/index.html"
+},
+{
+"path": "conjugation/prier/index.html"
+},
+{
+"path": "conjugation/promettre/index.html"
+},
+{
+"path": "conjugation/quitter/index.html"
+},
+{
+"path": "conjugation/raconter/index.html"
+},
+{
+"path": "conjugation/rappeler/index.html"
+},
+{
+"path": "conjugation/recevoir/index.html"
+},
+{
+"path": "conjugation/reconnaitre/index.html"
+},
+{
+"path": "conjugation/regarder/index.html"
+},
+{
+"path": "conjugation/remettre/index.html"
+},
+{
+"path": "conjugation/rencontrer/index.html"
+},
+{
+"path": "conjugation/rendre/index.html"
+},
+{
+"path": "conjugation/rentrer/index.html"
+},
+{
+"path": "conjugation/repondre/index.html"
+},
+{
+"path": "conjugation/reprendre/index.html"
+},
+{
+"path": "conjugation/ressembler/index.html"
+},
+{
+"path": "conjugation/rester/index.html"
+},
+{
+"path": "conjugation/retourner/index.html"
+},
+{
+"path": "conjugation/retrouver/index.html"
+},
+{
+"path": "conjugation/reveiller/index.html"
+},
+{
+"path": "conjugation/revenir/index.html"
+},
+{
+"path": "conjugation/revoir/index.html"
+},
+{
+"path": "conjugation/rire/index.html"
+},
+{
+"path": "conjugation/sauver/index.html"
+},
+{
+"path": "conjugation/savoir/index.html"
+},
+{
+"path": "conjugation/sembler/index.html"
+},
+{
+"path": "conjugation/sentir/index.html"
+},
+{
+"path": "conjugation/servir/index.html"
+},
+{
+"path": "conjugation/sortir/index.html"
+},
+{
+"path": "conjugation/souvenir/index.html"
+},
+{
+"path": "conjugation/suffire/index.html"
+},
+{
+"path": "conjugation/suivre/index.html"
+},
+{
+"path": "conjugation/taire/index.html"
+},
+{
+"path": "conjugation/tenir/index.html"
+},
+{
+"path": "conjugation/tirer/index.html"
+},
+{
+"path": "conjugation/tomber/index.html"
+},
+{
+"path": "conjugation/toucher/index.html"
+},
+{
+"path": "conjugation/tourner/index.html"
+},
+{
+"path": "conjugation/travailler/index.html"
+},
+{
+"path": "conjugation/trouver/index.html"
+},
+{
+"path": "conjugation/tuer/index.html"
+},
+{
+"path": "conjugation/valoir/index.html"
+},
+{
+"path": "conjugation/vendre/index.html"
+},
+{
+"path": "conjugation/venir/index.html"
+},
+{
+"path": "conjugation/vivre/index.html"
+},
+{
+"path": "conjugation/voir/index.html"
+},
+{
+"path": "conjugation/voler/index.html"
+},
+{
+"path": "conjugation/vouloir/index.html"
+},
+{
+"path": "data/sprites.json"
+},
+{
+"path": "data/top.json"
+},
+{
+"path": "data/d/_.json"
+},
+{
+"path": "data/d/a.json"
+},
+{
+"path": "data/d/aa.json"
+},
+{
+"path": "data/d/ab.json"
+},
+{
+"path": "data/d/ac.json"
+},
+{
+"path": "data/d/ad.json"
+},
+{
+"path": "data/d/ae.json"
+},
+{
+"path": "data/d/af.json"
+},
+{
+"path": "data/d/ag.json"
+},
+{
+"path": "data/d/ah.json"
+},
+{
+"path": "data/d/ai.json"
+},
+{
+"path": "data/d/aj.json"
+},
+{
+"path": "data/d/ak.json"
+},
+{
+"path": "data/d/al.json"
+},
+{
+"path": "data/d/am.json"
+},
+{
+"path": "data/d/an.json"
+},
+{
+"path": "data/d/ao.json"
+},
+{
+"path": "data/d/ap.json"
+},
+{
+"path": "data/d/aq.json"
+},
+{
+"path": "data/d/ar.json"
+},
+{
+"path": "data/d/as.json"
+},
+{
+"path": "data/d/at.json"
+},
+{
+"path": "data/d/au.json"
+},
+{
+"path": "data/d/av.json"
+},
+{
+"path": "data/d/ax.json"
+},
+{
+"path": "data/d/ay.json"
+},
+{
+"path": "data/d/az.json"
+},
+{
+"path": "data/d/ba.json"
+},
+{
+"path": "data/d/be.json"
+},
+{
+"path": "data/d/bi.json"
+},
+{
+"path": "data/d/bl.json"
+},
+{
+"path": "data/d/bo.json"
+},
+{
+"path": "data/d/br.json"
+},
+{
+"path": "data/d/bu.json"
+},
+{
+"path": "data/d/by.json"
+},
+{
+"path": "data/d/ca.json"
+},
+{
+"path": "data/d/ce.json"
+},
+{
+"path": "data/d/ch.json"
+},
+{
+"path": "data/d/ci.json"
+},
+{
+"path": "data/d/cl.json"
+},
+{
+"path": "data/d/co.json"
+},
+{
+"path": "data/d/cr.json"
+},
+{
+"path": "data/d/cu.json"
+},
+{
+"path": "data/d/cy.json"
+},
+{
+"path": "data/d/d.json"
+},
+{
+"path": "data/d/da.json"
+},
+{
+"path": "data/d/de.json"
+},
+{
+"path": "data/d/di.json"
+},
+{
+"path": "data/d/dj.json"
+},
+{
+"path": "data/d/do.json"
+},
+{
+"path": "data/d/dr.json"
+},
+{
+"path": "data/d/du.json"
+},
+{
+"path": "data/d/dy.json"
+},
+{
+"path": "data/d/e.json"
+},
+{
+"path": "data/d/ea.json"
+},
+{
+"path": "data/d/eb.json"
+},
+{
+"path": "data/d/ec.json"
+},
+{
+"path": "data/d/ed.json"
+},
+{
+"path": "data/d/ef.json"
+},
+{
+"path": "data/d/eg.json"
+},
+{
+"path": "data/d/eh.json"
+},
+{
+"path": "data/d/ei.json"
+},
+{
+"path": "data/d/ej.json"
+},
+{
+"path": "data/d/el.json"
+},
+{
+"path": "data/d/em.json"
+},
+{
+"path": "data/d/en.json"
+},
+{
+"path": "data/d/eo.json"
+},
+{
+"path": "data/d/ep.json"
+},
+{
+"path": "data/d/eq.json"
+},
+{
+"path": "data/d/er.json"
+},
+{
+"path": "data/d/es.json"
+},
+{
+"path": "data/d/et.json"
+},
+{
+"path": "data/d/eu.json"
+},
+{
+"path": "data/d/ev.json"
+},
+{
+"path": "data/d/ew.json"
+},
+{
+"path": "data/d/ex.json"
+},
+{
+"path": "data/d/ey.json"
+},
+{
+"path": "data/d/fa.json"
+},
+{
+"path": "data/d/fe.json"
+},
+{
+"path": "data/d/fi.json"
+},
+{
+"path": "data/d/fj.json"
+},
+{
+"path": "data/d/fl.json"
+},
+{
+"path": "data/d/fo.json"
+},
+{
+"path": "data/d/fr.json"
+},
+{
+"path": "data/d/fu.json"
+},
+{
+"path": "data/d/ga.json"
+},
+{
+"path": "data/d/ge.json"
+},
+{
+"path": "data/d/gh.json"
+},
+{
+"path": "data/d/gi.json"
+},
+{
+"path": "data/d/gl.json"
+},
+{
+"path": "data/d/gn.json"
+},
+{
+"path": "data/d/go.json"
+},
+{
+"path": "data/d/gr.json"
+},
+{
+"path": "data/d/gu.json"
+},
+{
+"path": "data/d/gy.json"
+},
+{
+"path": "data/d/ha.json"
+},
+{
+"path": "data/d/he.json"
+},
+{
+"path": "data/d/hi.json"
+},
+{
+"path": "data/d/ho.json"
+},
+{
+"path": "data/d/hu.json"
+},
+{
+"path": "data/d/hy.json"
+},
+{
+"path": "data/d/ib.json"
+},
+{
+"path": "data/d/ic.json"
+},
+{
+"path": "data/d/id.json"
+},
+{
+"path": "data/d/if.json"
+},
+{
+"path": "data/d/ig.json"
+},
+{
+"path": "data/d/ik.json"
+},
+{
+"path": "data/d/il.json"
+},
+{
+"path": "data/d/im.json"
+},
+{
+"path": "data/d/in.json"
+},
+{
+"path": "data/d/io.json"
+},
+{
+"path": "data/d/ip.json"
+},
+{
+"path": "data/d/ir.json"
+},
+{
+"path": "data/d/is.json"
+},
+{
+"path": "data/d/it.json"
+},
+{
+"path": "data/d/iu.json"
+},
+{
+"path": "data/d/iv.json"
+},
+{
+"path": "data/d/ix.json"
+},
+{
+"path": "data/d/ja.json"
+},
+{
+"path": "data/d/je.json"
+},
+{
+"path": "data/d/ji.json"
+},
+{
+"path": "data/d/jo.json"
+},
+{
+"path": "data/d/ju.json"
+},
+{
+"path": "data/d/ka.json"
+},
+{
+"path": "data/d/ke.json"
+},
+{
+"path": "data/d/kh.json"
+},
+{
+"path": "data/d/ki.json"
+},
+{
+"path": "data/d/kl.json"
+},
+{
+"path": "data/d/kn.json"
+},
+{
+"path": "data/d/ko.json"
+},
+{
+"path": "data/d/kr.json"
+},
+{
+"path": "data/d/ks.json"
+},
+{
+"path": "data/d/ku.json"
+},
+{
+"path": "data/d/kv.json"
+},
+{
+"path": "data/d/ky.json"
+},
+{
+"path": "data/d/l.json"
+},
+{
+"path": "data/d/la.json"
+},
+{
+"path": "data/d/le.json"
+},
+{
+"path": "data/d/li.json"
+},
+{
+"path": "data/d/lo.json"
+},
+{
+"path": "data/d/lu.json"
+},
+{
+"path": "data/d/ly.json"
+},
+{
+"path": "data/d/ma.json"
+},
+{
+"path": "data/d/me.json"
+},
+{
+"path": "data/d/mi.json"
+},
+{
+"path": "data/d/mn.json"
+},
+{
+"path": "data/d/mo.json"
+},
+{
+"path": "data/d/mu.json"
+},
+{
+"path": "data/d/my.json"
+},
+{
+"path": "data/d/n.json"
+},
+{
+"path": "data/d/na.json"
+},
+{
+"path": "data/d/ne.json"
+},
+{
+"path": "data/d/ni.json"
+},
+{
+"path": "data/d/no.json"
+},
+{
+"path": "data/d/nu.json"
+},
+{
+"path": "data/d/ny.json"
+},
+{
+"path": "data/d/oa.json"
+},
+{
+"path": "data/d/ob.json"
+},
+{
+"path": "data/d/oc.json"
+},
+{
+"path": "data/d/od.json"
+},
+{
+"path": "data/d/oe.json"
+},
+{
+"path": "data/d/of.json"
+},
+{
+"path": "data/d/og.json"
+},
+{
+"path": "data/d/oh.json"
+},
+{
+"path": "data/d/oi.json"
+},
+{
+"path": "data/d/ok.json"
+},
+{
+"path": "data/d/ol.json"
+},
+{
+"path": "data/d/om.json"
+},
+{
+"path": "data/d/on.json"
+},
+{
+"path": "data/d/op.json"
+},
+{
+"path": "data/d/or.json"
+},
+{
+"path": "data/d/os.json"
+},
+{
+"path": "data/d/ot.json"
+},
+{
+"path": "data/d/ou.json"
+},
+{
+"path": "data/d/ov.json"
+},
+{
+"path": "data/d/ox.json"
+},
+{
+"path": "data/d/oy.json"
+},
+{
+"path": "data/d/oz.json"
+},
+{
+"path": "data/d/pa.json"
+},
+{
+"path": "data/d/pe.json"
+},
+{
+"path": "data/d/pf.json"
+},
+{
+"path": "data/d/ph.json"
+},
+{
+"path": "data/d/pi.json"
+},
+{
+"path": "data/d/pl.json"
+},
+{
+"path": "data/d/pn.json"
+},
+{
+"path": "data/d/po.json"
+},
+{
+"path": "data/d/pr.json"
+},
+{
+"path": "data/d/ps.json"
+},
+{
+"path": "data/d/pt.json"
+},
+{
+"path": "data/d/pu.json"
+},
+{
+"path": "data/d/py.json"
+},
+{
+"path": "data/d/qu.json"
+},
+{
+"path": "data/d/ra.json"
+},
+{
+"path": "data/d/re.json"
+},
+{
+"path": "data/d/rh.json"
+},
+{
+"path": "data/d/ri.json"
+},
+{
+"path": "data/d/ro.json"
+},
+{
+"path": "data/d/ru.json"
+},
+{
+"path": "data/d/ry.json"
+},
+{
+"path": "data/d/s.json"
+},
+{
+"path": "data/d/sa.json"
+},
+{
+"path": "data/d/sc.json"
+},
+{
+"path": "data/d/se.json"
+},
+{
+"path": "data/d/sh.json"
+},
+{
+"path": "data/d/si.json"
+},
+{
+"path": "data/d/sk.json"
+},
+{
+"path": "data/d/sl.json"
+},
+{
+"path": "data/d/sm.json"
+},
+{
+"path": "data/d/sn.json"
+},
+{
+"path": "data/d/so.json"
+},
+{
+"path": "data/d/sp.json"
+},
+{
+"path": "data/d/sq.json"
+},
+{
+"path": "data/d/st.json"
+},
+{
+"path": "data/d/su.json"
+},
+{
+"path": "data/d/sv.json"
+},
+{
+"path": "data/d/sw.json"
+},
+{
+"path": "data/d/sy.json"
+},
+{
+"path": "data/d/t.json"
+},
+{
+"path": "data/d/ta.json"
+},
+{
+"path": "data/d/tc.json"
+},
+{
+"path": "data/d/te.json"
+},
+{
+"path": "data/d/th.json"
+},
+{
+"path": "data/d/ti.json"
+},
+{
+"path": "data/d/to.json"
+},
+{
+"path": "data/d/tr.json"
+},
+{
+"path": "data/d/ts.json"
+},
+{
+"path": "data/d/tu.json"
+},
+{
+"path": "data/d/tw.json"
+},
+{
+"path": "data/d/ty.json"
+},
+{
+"path": "data/d/ub.json"
+},
+{
+"path": "data/d/uf.json"
+},
+{
+"path": "data/d/uk.json"
+},
+{
+"path": "data/d/ul.json"
+},
+{
+"path": "data/d/un.json"
+},
+{
+"path": "data/d/up.json"
+},
+{
+"path": "data/d/ur.json"
+},
+{
+"path": "data/d/us.json"
+},
+{
+"path": "data/d/ut.json"
+},
+{
+"path": "data/d/ux.json"
+},
+{
+"path": "data/d/va.json"
+},
+{
+"path": "data/d/ve.json"
+},
+{
+"path": "data/d/vi.json"
+},
+{
+"path": "data/d/vl.json"
+},
+{
+"path": "data/d/vo.json"
+},
+{
+"path": "data/d/vr.json"
+},
+{
+"path": "data/d/vu.json"
+},
+{
+"path": "data/d/wa.json"
+},
+{
+"path": "data/d/we.json"
+},
+{
+"path": "data/d/wh.json"
+},
+{
+"path": "data/d/wi.json"
+},
+{
+"path": "data/d/wo.json"
+},
+{
+"path": "data/d/xe.json"
+},
+{
+"path": "data/d/xi.json"
+},
+{
+"path": "data/d/xy.json"
+},
+{
+"path": "data/d/y.json"
+},
+{
+"path": "data/d/ya.json"
+},
+{
+"path": "data/d/ye.json"
+},
+{
+"path": "data/d/yi.json"
+},
+{
+"path": "data/d/yo.json"
+},
+{
+"path": "data/d/yp.json"
+},
+{
+"path": "data/d/yu.json"
+},
+{
+"path": "data/d/za.json"
+},
+{
+"path": "data/d/ze.json"
+},
+{
+"path": "data/d/zi.json"
+},
+{
+"path": "data/d/zl.json"
+},
+{
+"path": "data/d/zo.json"
+},
+{
+"path": "data/d/zu.json"
+},
+{
+"path": "data/d/zy.json"
+},
+{
+"path": "dictionary/index.html"
+},
+{
+"path": "grammar/index.html"
+},
+{
+"path": "grammar/adjectives/index.html"
+},
+{
+"path": "grammar/articles/index.html"
+},
+{
+"path": "grammar/er-verbs/index.html"
+},
+{
+"path": "grammar/etre-avoir/index.html"
+},
+{
+"path": "grammar/imparfait/index.html"
+},
+{
+"path": "grammar/near-future/index.html"
+},
+{
+"path": "grammar/negation/index.html"
+},
+{
+"path": "grammar/numbers/index.html"
+},
+{
+"path": "grammar/other-verbs/index.html"
+},
+{
+"path": "grammar/partitive/index.html"
+},
+{
+"path": "grammar/passe-compose/index.html"
+},
+{
+"path": "grammar/plural/index.html"
+},
+{
+"path": "grammar/possessives/index.html"
+},
+{
+"path": "grammar/prepositions/index.html"
+},
+{
+"path": "grammar/pronouns/index.html"
+},
+{
+"path": "grammar/questions/index.html"
+},
+{
+"path": "grammar/reflexive/index.html"
+},
+{
+"path": "le-ou-la/index.html"
+},
+{
+"path": "phrases/index.html"
+},
+{
+"path": "phrases/accommodation/index.html"
+},
+{
+"path": "phrases/colours/index.html"
+},
+{
+"path": "phrases/countries/index.html"
+},
+{
+"path": "phrases/dating/index.html"
+},
+{
+"path": "phrases/directions-and-places/index.html"
+},
+{
+"path": "phrases/eating-out/index.html"
+},
+{
+"path": "phrases/emergency/index.html"
+},
+{
+"path": "phrases/everyday-conversation/index.html"
+},
+{
+"path": "phrases/family/index.html"
+},
+{
+"path": "phrases/feeling-sick/index.html"
+},
+{
+"path": "phrases/getting-around/index.html"
+},
+{
+"path": "phrases/greetings/index.html"
+},
+{
+"path": "phrases/numbers/index.html"
+},
+{
+"path": "phrases/regions-and-towns/index.html"
+},
+{
+"path": "phrases/shopping/index.html"
+},
+{
+"path": "phrases/sights-of-france/index.html"
+},
+{
+"path": "phrases/time-and-date/index.html"
+},
+{
+"path": "phrases/tongue-twisters/index.html"
+},
+{
 "path": "vi/index.html"
+},
+{
+"path": "vi/bang-chu-cai/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/accommodation/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/colours/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/countries/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/dating/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/directions-and-places/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/eating-out/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/emergency/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/everyday-conversation/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/family/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/feeling-sick/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/getting-around/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/greetings/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/numbers/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/regions-and-towns/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/shopping/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/sights-of-france/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/time-and-date/index.html"
+},
+{
+"path": "vi/cau-giao-tiep/tongue-twisters/index.html"
+},
+{
+"path": "vi/chia-dong-tu/index.html"
+},
+{
+"path": "vi/chia-dong-tu/accepter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/acheter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/agir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/aider/index.html"
+},
+{
+"path": "vi/chia-dong-tu/aimer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/aller/index.html"
+},
+{
+"path": "vi/chia-dong-tu/amener/index.html"
+},
+{
+"path": "vi/chia-dong-tu/appeler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/apporter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/apprendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/approcher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/arreter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/arriver/index.html"
+},
+{
+"path": "vi/chia-dong-tu/asseoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/attendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/avoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/battre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/boire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/bouger/index.html"
+},
+{
+"path": "vi/chia-dong-tu/cacher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/changer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/chanter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/chercher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/choisir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/commencer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/comprendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/compter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/conduire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/connaitre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/continuer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/coucher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/couper/index.html"
+},
+{
+"path": "vi/chia-dong-tu/courir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/crier/index.html"
+},
+{
+"path": "vi/chia-dong-tu/croire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/decider/index.html"
+},
+{
+"path": "vi/chia-dong-tu/decouvrir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/demander/index.html"
+},
+{
+"path": "vi/chia-dong-tu/descendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/desoler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/devenir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/devoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/dire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/disparaitre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/donner/index.html"
+},
+{
+"path": "vi/chia-dong-tu/dormir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/ecouter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/ecrire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/emmener/index.html"
+},
+{
+"path": "vi/chia-dong-tu/entendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/entrer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/envoyer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/esperer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/essayer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/etre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/excuser/index.html"
+},
+{
+"path": "vi/chia-dong-tu/expliquer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/faire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/falloir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/fermer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/finir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/foutre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/frapper/index.html"
+},
+{
+"path": "vi/chia-dong-tu/gagner/index.html"
+},
+{
+"path": "vi/chia-dong-tu/garder/index.html"
+},
+{
+"path": "vi/chia-dong-tu/imaginer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/importer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/inquieter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/jeter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/jouer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/laisser/index.html"
+},
+{
+"path": "vi/chia-dong-tu/lever/index.html"
+},
+{
+"path": "vi/chia-dong-tu/lire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/manger/index.html"
+},
+{
+"path": "vi/chia-dong-tu/manquer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/marcher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/marier/index.html"
+},
+{
+"path": "vi/chia-dong-tu/mettre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/monter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/montrer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/mourir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/occuper/index.html"
+},
+{
+"path": "vi/chia-dong-tu/offrir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/oublier/index.html"
+},
+{
+"path": "vi/chia-dong-tu/ouvrir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/paraitre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/parler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/partir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/passer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/payer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/penser/index.html"
+},
+{
+"path": "vi/chia-dong-tu/perdre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/permettre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/plaire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/pleurer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/porter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/poser/index.html"
+},
+{
+"path": "vi/chia-dong-tu/pousser/index.html"
+},
+{
+"path": "vi/chia-dong-tu/pouvoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/preferer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/prendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/preparer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/presenter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/prier/index.html"
+},
+{
+"path": "vi/chia-dong-tu/promettre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/quitter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/raconter/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rappeler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/recevoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/reconnaitre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/regarder/index.html"
+},
+{
+"path": "vi/chia-dong-tu/remettre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rencontrer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rentrer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/repondre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/reprendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/ressembler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rester/index.html"
+},
+{
+"path": "vi/chia-dong-tu/retourner/index.html"
+},
+{
+"path": "vi/chia-dong-tu/retrouver/index.html"
+},
+{
+"path": "vi/chia-dong-tu/reveiller/index.html"
+},
+{
+"path": "vi/chia-dong-tu/revenir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/revoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/rire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/sauver/index.html"
+},
+{
+"path": "vi/chia-dong-tu/savoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/sembler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/sentir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/servir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/sortir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/souvenir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/suffire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/suivre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/taire/index.html"
+},
+{
+"path": "vi/chia-dong-tu/tenir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/tirer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/tomber/index.html"
+},
+{
+"path": "vi/chia-dong-tu/toucher/index.html"
+},
+{
+"path": "vi/chia-dong-tu/tourner/index.html"
+},
+{
+"path": "vi/chia-dong-tu/travailler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/trouver/index.html"
+},
+{
+"path": "vi/chia-dong-tu/tuer/index.html"
+},
+{
+"path": "vi/chia-dong-tu/valoir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/vendre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/venir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/vivre/index.html"
+},
+{
+"path": "vi/chia-dong-tu/voir/index.html"
+},
+{
+"path": "vi/chia-dong-tu/voler/index.html"
+},
+{
+"path": "vi/chia-dong-tu/vouloir/index.html"
+},
+{
+"path": "vi/le-ou-la/index.html"
+},
+{
+"path": "vi/ngu-phap/index.html"
+},
+{
+"path": "vi/ngu-phap/adjectives/index.html"
+},
+{
+"path": "vi/ngu-phap/articles/index.html"
+},
+{
+"path": "vi/ngu-phap/er-verbs/index.html"
+},
+{
+"path": "vi/ngu-phap/etre-avoir/index.html"
+},
+{
+"path": "vi/ngu-phap/imparfait/index.html"
+},
+{
+"path": "vi/ngu-phap/near-future/index.html"
+},
+{
+"path": "vi/ngu-phap/negation/index.html"
+},
+{
+"path": "vi/ngu-phap/numbers/index.html"
+},
+{
+"path": "vi/ngu-phap/other-verbs/index.html"
+},
+{
+"path": "vi/ngu-phap/partitive/index.html"
+},
+{
+"path": "vi/ngu-phap/passe-compose/index.html"
+},
+{
+"path": "vi/ngu-phap/plural/index.html"
+},
+{
+"path": "vi/ngu-phap/possessives/index.html"
+},
+{
+"path": "vi/ngu-phap/prepositions/index.html"
+},
+{
+"path": "vi/ngu-phap/pronouns/index.html"
+},
+{
+"path": "vi/ngu-phap/questions/index.html"
+},
+{
+"path": "vi/ngu-phap/reflexive/index.html"
+},
+{
+"path": "vi/tu-dien/index.html"
 },
 {
 "path": "img/en/1.webp",
