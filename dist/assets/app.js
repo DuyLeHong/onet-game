@@ -78,7 +78,7 @@
     return out;
   }
   const meaning = w => (L === 'vi' && w[6]) ? w[6] + (w[5] ? ' · ' + w[5] : '') : w[5];
-  const article = w => w[3] !== 'noun' || !w[4] ? '' : (/^[aeiouyhàâéèêëîïôûœ]/i.test(w[0]) && w[4] !== 'mf' ? "l'" : w[4] === 'f' ? 'la ' : w[4] === 'm' ? 'le ' : 'le/la ');
+  const article = w => w[3] !== 'noun' || !w[4] ? '' : (/^[aeiouyàâéèêëîïôûœ]/i.test(w[0]) && w[4] !== 'mf' ? "l'" : w[4] === 'f' ? 'la ' : w[4] === 'm' ? 'le ' : 'le/la ');
   function card(w, sv, full) {
     const pos = w[3] === 'noun' ? (w[4] === 'f' ? I.noun_f : w[4] === 'm' ? I.noun_m : (I.noun_mf || I.pos.noun)) : (I.pos[w[3]] || w[3]);
     let extra = '';
@@ -128,7 +128,7 @@
   if (game) {
     const d = game.dataset;
     let round = [], i = 0, score = 0;
-    const vowel = w => /^[aeiouyhàâéèêëîïôûœ]/i.test(w[0]);
+    const vowel = w => /^[aeiouyàâéèêëîïôûœ]/i.test(w[0]);
     async function start() {
       const top = await getJSON('data/top.json');
       const nouns = top.w.slice(0, 3000).filter(w => w[3] === 'noun' && (w[4] === 'm' || w[4] === 'f') && !w[0].includes(' '));
@@ -152,7 +152,7 @@
       b.classList.add(ok ? 'ok' : 'bad');
       $(`button[data-g="${w[4]}"]`, game).classList.add('ok');
       const art = (w[4] === 'f' ? 'la' : 'le');
-      $('#gres').textContent = (ok ? d.right : d.wrong) + ' ' + art + ' ' + w[0] + (vowel(w) ? ` (l'${w[0]})` : '');
+      $('#gres').textContent = (ok ? d.right : d.wrong) + ' ' + (vowel(w) ? `l'${w[0]} (${art})` : art + ' ' + w[0]);
       game.dataset.lock = 1;
       setTimeout(() => { delete game.dataset.lock; i++; show(); }, ok ? 900 : 1800);
     });
