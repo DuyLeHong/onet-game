@@ -7,20 +7,24 @@
   const getJSON = u => cache[u] ||= fetch(B + u).then(r => r.json());
 
   // ---------------------------------------------------------------- audio
-  let sprites, player = new Audio(), stopAt = 0, current;
-  player.preload = 'none';
-  player.addEventListener('timeupdate', () => { if (stopAt && player.currentTime >= stopAt) { player.pause(); } });
-  player.addEventListener('pause', () => current && current.classList.remove('on'));
+  // One AAC file per topic; clips are played from decoded buffers (Web Audio), so no range requests are needed.
+  let sprites, ctx, src, current;
+  const bufs = {};
   document.addEventListener('click', async e => {
     const btn = e.target.closest('.play'); if (!btn) return;
-    sprites ||= await getJSON('data/sprites.json');
-    const s = sprites[btn.dataset.a]; if (!s) return;
-    const src = B + 'audio/' + s[0] + '.m4a';
+    ctx ||= new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state === 'suspended') ctx.resume();
+    if (src) { try { src.stop(); } catch (_) {} }
     if (current) current.classList.remove('on');
     current = btn; btn.classList.add('on');
-    if (!player.src.endsWith(src)) { player.src = src; }
-    const go = () => { player.currentTime = s[1]; stopAt = s[1] + s[2] + 0.05; player.play(); };
-    if (player.readyState >= 1) go(); else player.addEventListener('loadedmetadata', go, {once: true}), player.load();
+    sprites ||= await getJSON('data/sprites.json');
+    const s = sprites[btn.dataset.a]; if (!s) return btn.classList.remove('on');
+    bufs[s[0]] ||= fetch(B + 'audio/' + s[0] + '.m4a').then(r => r.arrayBuffer()).then(d => new Promise((ok, no) => ctx.decodeAudioData(d, ok, no)));
+    const buf = await bufs[s[0]];
+    if (current !== btn) return;
+    src = ctx.createBufferSource(); src.buffer = buf; src.connect(ctx.destination);
+    src.onended = () => btn.classList.remove('on');
+    src.start(0, s[1], s[2] + 0.05);
   });
 
   // ---------------------------------------------------------------- drills
