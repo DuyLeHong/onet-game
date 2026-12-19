@@ -30,16 +30,16 @@
 
 <article id="en" lang="en">
   <h1>Privacy Policy – PIP Camera</h1>
-  <p class="meta">Effective date: December 1, 2026 · Applies to PIP Camera for iPhone and iPad, version 2.0 and later</p>
+  <p class="meta">Effective date: December 19, 2026 · Applies to PIP Camera for iPhone and iPad, version 2.0 and later, and PIP Camera for Android, version 2.2 and later</p>
   <nav class="lang"><a href="#en">English</a> <a href="#vi">Tiếng Việt</a></nav>
 
   <div class="summary">
     <strong>In short</strong>
     <ul>
       <li>Your photos stay on your device. We do not upload, collect or store them on any server.</li>
-      <li>AI Pop-out (subject cut-out) runs entirely on your device using Apple's built-in Vision framework.</li>
+      <li>AI Pop-out (subject cut-out) runs entirely on your device, using Apple's Vision framework on iPhone and iPad and Google ML Kit on Android.</li>
       <li>PIP Camera has no accounts, no sign-in, no in-app purchases and no analytics of its own.</li>
-      <li>The app is free and supported by ads from Google AdMob. Google may collect device data to show and measure ads, as described below. Personalized ads are only shown if you allow tracking.</li>
+      <li>The app is free and supported by ads from Google AdMob. Google may collect device data to show and measure ads, as described below. On iPhone and iPad, personalized ads are only shown if you allow tracking.</li>
     </ul>
   </div>
 
@@ -47,13 +47,19 @@
 
   <h2>1. Photos and camera</h2>
   <ul>
-    <li><strong>Choosing photos:</strong> You pick photos with Apple's system photo picker. The App only receives the photos you select; it does not get access to the rest of your library.</li>
+    <li><strong>Choosing photos:</strong> You pick photos with the photo picker built into iOS or Android. The App only receives the photos you select; it does not get access to the rest of your library.</li>
     <li><strong>Camera:</strong> If you choose to take a photo in the App, we ask for camera permission. The camera image is used only to create your picture on the device.</li>
-    <li><strong>Saving:</strong> When you save, the App asks for "add only" permission to write the finished picture to your Photos library. It cannot read your library with this permission.</li>
+    <li><strong>Saving:</strong> On iPhone and iPad, when you save, the App asks for "add only" permission to write the finished picture to your Photos library. It cannot read your library with this permission. On Android, finished pictures are added to the Pictures folder in your gallery; only Android 9 and earlier asks for storage permission for this.</li>
     <li><strong>Drafts:</strong> To let you "continue editing", the App keeps your unfinished projects (the selected photos and your edit settings) in the App's private storage on your device. Drafts are deleted when you delete them in the App or uninstall the App.</li>
-    <li><strong>AI Pop-out:</strong> Subject and person detection is performed on your device with Apple's Vision framework. No image is sent to us or to any third party for processing.</li>
+    <li><strong>AI Pop-out:</strong> Subject, person and face detection is performed on your device with Apple's Vision framework (iPhone and iPad) or Google ML Kit (Android). No image is sent to us or to any third party for processing.</li>
   </ul>
   <p>We never upload, sell or share your photos.</p>
+
+  <h3>Google ML Kit on Android</h3>
+  <p>On Android, the detection model is downloaded through Google Play services. ML Kit does not send your photos to Google, but it may send Google usage and performance data, such as device and app information and identifiers for the app installation. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit's data disclosure</a>.</p>
+
+  <h3>Notifications on Android</h3>
+  <p>The App asks for notification permission only if you turn on the weekly frame reminder. The reminder is created on your device, and you can turn it off at any time in Settings.</p>
 
   <h2>2. Information stored on your device</h2>
   <p>The App stores a small amount of data locally (for example, which frames you unlocked by watching a rewarded video and when that unlock expires, which lasts 24 hours). This data never leaves your device and is removed when you uninstall the App.</p>
@@ -61,7 +67,7 @@
   <h2>3. Advertising (Google AdMob)</h2>
   <p>The App shows banner, interstitial and rewarded video ads provided by Google AdMob, a service of Google LLC. To deliver, cap, measure and help prevent fraud in ads, the Google Mobile Ads SDK may collect and process:</p>
   <ul>
-    <li>Device identifiers, including the Advertising Identifier (IDFA) <em>only if you allow tracking</em>, and the identifier for vendors (IDFV);</li>
+    <li>Device identifiers: on iPhone and iPad, the Advertising Identifier (IDFA) <em>only if you allow tracking</em>, and the identifier for vendors (IDFV); on Android, the advertising ID and other app or device identifiers;</li>
     <li>IP address and approximate (coarse) location derived from it;</li>
     <li>Device and app information (model, OS version, language, app version);</li>
     <li>Advertising data such as ads shown, clicks and interactions, and diagnostic data such as SDK crash logs and performance information.</li>
@@ -71,8 +77,11 @@
   <h3>App Tracking Transparency</h3>
   <p>On iOS, the App may ask whether it can track you across apps and websites owned by other companies. We ask only after you have created and saved a picture, never at first launch. If you choose "Ask App Not to Track", the IDFA is not shared and you will see non-personalized ads; the App works exactly the same either way. You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking.</p>
 
+  <h3>Advertising ID on Android</h3>
+  <p>You can reset or delete your advertising ID at any time in your device's Settings, under Privacy → Ads (the exact path depends on the device).</p>
+
   <h3>Consent in the EEA, UK, Switzerland and US states</h3>
-  <p>Where required by law (for example under the GDPR or US state privacy laws), the App uses Google's User Messaging Platform to ask for your consent or let you opt out before ads are personalized. You can review or change your choices at any time in the App: <em>Settings → Privacy → Ad privacy choices</em>.</p>
+  <p>Where required by law (for example under the GDPR or US state privacy laws), the App uses Google's User Messaging Platform to ask for your consent or let you opt out before ads are personalized. You can review or change your choices at any time in the App: <em>Settings → Privacy → Ad privacy choices</em> (on Android, <em>Settings → Ad privacy choices</em>).</p>
 
   <h2>4. What we do not do</h2>
   <ul>
@@ -93,7 +102,7 @@
   <p>We do not keep your photos or personal data on our servers. Data held on your device can be removed by deleting drafts or uninstalling the App. Depending on where you live, you may have the right to access, correct, delete or object to the processing of your personal data, and to withdraw consent. For data processed by Google for advertising, you can also use <a href="https://myadcenter.google.com/">Google My Ad Center</a>. To exercise your rights with us, contact us at the address below.</p>
 
   <h2>8. Security</h2>
-  <p>Your photos and drafts are stored in the App's sandboxed storage on your device and are protected by iOS security features. No photo data is transmitted by the App.</p>
+  <p>Your photos and drafts are stored in the App's sandboxed storage on your device and are protected by the security features of iOS or Android. No photo data is transmitted by the App.</p>
 
   <h2>9. Changes to this policy</h2>
   <p>We may update this policy when the App changes. The new version will be posted on this page with a new effective date. Significant changes will be noted in the App's release notes.</p>
@@ -106,15 +115,15 @@
 
 <article id="vi" lang="vi">
   <h1>Chính sách quyền riêng tư – PIP Camera</h1>
-  <p class="meta">Ngày hiệu lực: 01/12/2026 · Áp dụng cho PIP Camera trên iPhone và iPad, phiên bản 2.0 trở lên. Nếu có khác biệt, bản tiếng Anh được ưu tiên.</p>
+  <p class="meta">Ngày hiệu lực: 19/12/2026 · Áp dụng cho PIP Camera trên iPhone và iPad từ phiên bản 2.0 và PIP Camera trên Android từ phiên bản 2.2. Nếu có khác biệt, bản tiếng Anh được ưu tiên.</p>
 
   <div class="summary">
     <strong>Tóm tắt</strong>
     <ul>
       <li>Ảnh của bạn nằm trên thiết bị của bạn. Chúng tôi không tải lên, thu thập hay lưu ảnh trên bất kỳ máy chủ nào.</li>
-      <li>Tính năng AI Pop-out (tách chủ thể) chạy hoàn toàn trên thiết bị bằng Apple Vision.</li>
+      <li>Tính năng AI Pop-out (tách chủ thể) chạy hoàn toàn trên thiết bị, bằng Apple Vision trên iPhone, iPad và Google ML Kit trên Android.</li>
       <li>Ứng dụng không có tài khoản, không đăng nhập, không mua trong ứng dụng và không dùng công cụ phân tích riêng.</li>
-      <li>Ứng dụng miễn phí nhờ quảng cáo Google AdMob. Google có thể thu thập dữ liệu thiết bị để hiển thị và đo lường quảng cáo. Quảng cáo cá nhân hóa chỉ hiển thị khi bạn cho phép theo dõi.</li>
+      <li>Ứng dụng miễn phí nhờ quảng cáo Google AdMob. Google có thể thu thập dữ liệu thiết bị để hiển thị và đo lường quảng cáo. Trên iPhone và iPad, quảng cáo cá nhân hóa chỉ hiển thị khi bạn cho phép theo dõi.</li>
     </ul>
   </div>
 
@@ -122,22 +131,30 @@
 
   <h2>1. Ảnh và camera</h2>
   <ul>
-    <li><strong>Chọn ảnh:</strong> Bạn chọn ảnh qua trình chọn ảnh của hệ thống Apple. Ứng dụng chỉ nhận những ảnh bạn chọn, không truy cập phần còn lại của thư viện.</li>
+    <li><strong>Chọn ảnh:</strong> Bạn chọn ảnh qua trình chọn ảnh có sẵn của iOS hoặc Android. Ứng dụng chỉ nhận những ảnh bạn chọn, không truy cập phần còn lại của thư viện.</li>
     <li><strong>Camera:</strong> Khi bạn chụp ảnh trong Ứng dụng, chúng tôi xin quyền camera. Hình ảnh chỉ được dùng để tạo ảnh của bạn trên thiết bị.</li>
-    <li><strong>Lưu ảnh:</strong> Khi lưu, Ứng dụng xin quyền "chỉ thêm" để ghi ảnh hoàn chỉnh vào thư viện Ảnh. Quyền này không cho phép đọc thư viện.</li>
+    <li><strong>Lưu ảnh:</strong> Trên iPhone và iPad, khi lưu, Ứng dụng xin quyền "chỉ thêm" để ghi ảnh hoàn chỉnh vào thư viện Ảnh. Quyền này không cho phép đọc thư viện. Trên Android, ảnh hoàn chỉnh được thêm vào thư mục Pictures trong thư viện ảnh; chỉ Android 9 trở xuống mới hỏi quyền bộ nhớ cho việc này.</li>
     <li><strong>Bản nháp:</strong> Để bạn "tiếp tục chỉnh sửa", Ứng dụng lưu dự án chưa xong (ảnh đã chọn và thông số chỉnh sửa) trong bộ nhớ riêng của Ứng dụng trên thiết bị. Bản nháp bị xóa khi bạn xóa trong Ứng dụng hoặc gỡ Ứng dụng.</li>
-    <li><strong>AI Pop-out:</strong> Việc nhận diện chủ thể và người được thực hiện trên thiết bị bằng Apple Vision. Không có ảnh nào được gửi cho chúng tôi hay bên thứ ba.</li>
+    <li><strong>AI Pop-out:</strong> Việc nhận diện chủ thể, người và khuôn mặt được thực hiện trên thiết bị bằng Apple Vision (iPhone, iPad) hoặc Google ML Kit (Android). Không có ảnh nào được gửi cho chúng tôi hay bên thứ ba.</li>
   </ul>
+
+  <h3>Google ML Kit trên Android</h3>
+  <p>Trên Android, mô hình nhận diện được tải qua Google Play services. ML Kit không gửi ảnh của bạn cho Google, nhưng có thể gửi dữ liệu sử dụng và hiệu năng, ví dụ thông tin thiết bị, thông tin ứng dụng và mã định danh của lần cài đặt. Xem <a href="https://developers.google.com/ml-kit/android-data-disclosure">công bố dữ liệu của ML Kit</a>.</p>
+
+  <h3>Thông báo trên Android</h3>
+  <p>Ứng dụng chỉ xin quyền thông báo khi bạn bật lời nhắc khung hình hằng tuần. Lời nhắc được tạo ngay trên thiết bị và bạn có thể tắt bất cứ lúc nào trong Cài đặt.</p>
 
   <h2>2. Dữ liệu lưu trên thiết bị</h2>
   <p>Ứng dụng lưu một lượng nhỏ dữ liệu cục bộ (ví dụ khung nào đã mở khóa bằng video thưởng và thời hạn 24 giờ). Dữ liệu này không rời khỏi thiết bị và bị xóa khi gỡ Ứng dụng.</p>
 
   <h2>3. Quảng cáo (Google AdMob)</h2>
-  <p>Ứng dụng hiển thị quảng cáo banner, quảng cáo toàn màn hình và video thưởng của Google AdMob. Để phân phối, đo lường và chống gian lận quảng cáo, Google Mobile Ads SDK có thể thu thập: mã định danh thiết bị (IDFA <em>chỉ khi bạn cho phép theo dõi</em>, IDFV), địa chỉ IP và vị trí gần đúng suy ra từ IP, thông tin thiết bị và ứng dụng, dữ liệu tương tác quảng cáo và dữ liệu chẩn đoán. Việc Google sử dụng dữ liệu tuân theo <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>.</p>
+  <p>Ứng dụng hiển thị quảng cáo banner, quảng cáo toàn màn hình và video thưởng của Google AdMob. Để phân phối, đo lường và chống gian lận quảng cáo, Google Mobile Ads SDK có thể thu thập: mã định danh thiết bị (trên iPhone, iPad: IDFA <em>chỉ khi bạn cho phép theo dõi</em>, IDFV; trên Android: mã quảng cáo và các mã định danh ứng dụng hoặc thiết bị khác), địa chỉ IP và vị trí gần đúng suy ra từ IP, thông tin thiết bị và ứng dụng, dữ liệu tương tác quảng cáo và dữ liệu chẩn đoán. Việc Google sử dụng dữ liệu tuân theo <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>.</p>
   <h3>Minh bạch theo dõi ứng dụng (ATT)</h3>
   <p>Ứng dụng chỉ hỏi quyền theo dõi sau khi bạn đã tạo và lưu một bức ảnh, không hỏi ngay lần mở đầu tiên. Nếu bạn chọn "Yêu cầu ứng dụng không theo dõi", bạn sẽ thấy quảng cáo không cá nhân hóa và Ứng dụng vẫn hoạt động như bình thường. Bạn có thể thay đổi trong Cài đặt iOS → Quyền riêng tư &amp; Bảo mật → Theo dõi.</p>
+  <h3>Mã quảng cáo trên Android</h3>
+  <p>Bạn có thể đặt lại hoặc xóa mã quảng cáo trong Cài đặt của thiết bị, mục Quyền riêng tư → Quảng cáo (đường dẫn có thể khác tùy máy).</p>
   <h3>Đồng ý theo GDPR và luật các bang Hoa Kỳ</h3>
-  <p>Khi pháp luật yêu cầu, Ứng dụng dùng Google User Messaging Platform để xin sự đồng ý của bạn. Bạn có thể xem lại hoặc thay đổi lựa chọn trong Ứng dụng: <em>Cài đặt → Quyền riêng tư → Lựa chọn quyền riêng tư quảng cáo</em>.</p>
+  <p>Khi pháp luật yêu cầu, Ứng dụng dùng Google User Messaging Platform để xin sự đồng ý của bạn. Bạn có thể xem lại hoặc thay đổi lựa chọn trong Ứng dụng: <em>Cài đặt → Quyền riêng tư → Lựa chọn quyền riêng tư quảng cáo</em> (trên Android: <em>Cài đặt → Lựa chọn quyền riêng tư quảng cáo</em>).</p>
 
   <h2>4. Những điều chúng tôi không làm</h2>
   <ul>
