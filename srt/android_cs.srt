@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Odstraňte pozadí z fotky jedním klepnutím
+
+2
+00:00:03,650 --> 00:00:07,400
+Odstranění pozadí AI jedním klepnutím
+Automaticky vyřízne lidi, zvířata, produkty i předměty, přímo v zařízení a i offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Změna pozadí
+Bílé pozadí, barvy, přechody, rozmazané pozadí, šablony nebo vlastní fotka.
+
+4
+00:00:11,650 --> 00:00:14,900
+Uložte nebo změňte pozadí
+Uložte průhledné PNG, nebo za objekt dejte barvu, rozmazání či novou fotku a uložte jako JPG nebo sdílejte.
+
+5
+00:00:15,150 --> 00:00:19,400
+Guma a štětec obnovení
+Opravte ručně jakékoli místo s nastavením velikosti, tvrdosti a krytí.
+
+6
+00:00:19,650 --> 00:00:23,900
+Chytrý štětec, kouzelná hůlka, laso
+Výběr podél okraje, podle barvy nebo obtažením oblasti na obtížných místech.
+
+7
+00:00:24,150 --> 00:00:28,400
+Produktové fotky a nálepky
+Produktové fotky na bílém pozadí pro e-shopy a nálepky s obrysem a stínem.
+
+8
+00:00:28,650 --> 00:00:33,900
+Odstraňte své první pozadí hned teď
+Jedno klepnutí v zařízení a průhledné PNG během pár sekund. Pro iPhone, iPad a Android.

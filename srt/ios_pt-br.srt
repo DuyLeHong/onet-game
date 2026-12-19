@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Remova o fundo de fotos em 1 toque
+
+2
+00:00:03,650 --> 00:00:07,400
+Remoção de fundo com IA em 1 toque
+Recorta pessoas, pets, produtos e objetos automaticamente, no aparelho e até offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Trocar o fundo
+Fundo branco, cores, degradês, fundo desfocado, modelos ou sua própria foto.
+
+4
+00:00:11,650 --> 00:00:14,900
+Salve ou troque o fundo
+Salve um PNG transparente ou coloque uma cor, desfoque ou nova foto atrás e salve em JPG ou compartilhe.
+
+5
+00:00:15,150 --> 00:00:19,400
+Borracha e pincel de restaurar
+Corrija qualquer ponto à mão com tamanho, dureza e opacidade.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pincel inteligente, varinha e laço
+Selecione seguindo a borda, por cor ou contornando uma área nas partes difíceis.
+
+7
+00:00:24,150 --> 00:00:28,400
+Modo em lote e PNG
+Remova o fundo de até 20 fotos de uma vez e salve PNG transparente ou JPG em resolução original.
+
+8
+00:00:28,650 --> 00:00:33,900
+Remova seu primeiro fundo agora
+Um toque no seu aparelho e um PNG transparente em segundos. Para iPhone, iPad e Android.

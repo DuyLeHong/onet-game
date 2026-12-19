@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Fjern baggrunden fra fotos med ét tryk
+
+2
+00:00:03,650 --> 00:00:07,400
+Fritlægning med AI på ét tryk
+Fritlægger personer, kæledyr, produkter og ting automatisk, på enheden og også offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Skift baggrund
+Hvid baggrund, farver, overgange, sløret baggrund, skabeloner eller dit eget foto.
+
+4
+00:00:11,650 --> 00:00:14,900
+Gem eller skift baggrund
+Gem en gennemsigtig PNG, eller læg en farve, sløring eller et nyt foto bagved og gem som JPG eller del.
+
+5
+00:00:15,150 --> 00:00:19,400
+Viskelæder og gendannelsespensel
+Ret ethvert sted i hånden med størrelse, hårdhed og opacitet.
+
+6
+00:00:19,650 --> 00:00:23,900
+Smart pensel, tryllestav, lasso
+Vælg langs kanten, efter farve eller ved at tegne om et område ved svære steder.
+
+7
+00:00:24,150 --> 00:00:28,400
+Batchtilstand og PNG
+Fjern baggrunden fra op til 20 fotos ad gangen og gem gennemsigtig PNG eller JPG i original opløsning.
+
+8
+00:00:28,650 --> 00:00:33,900
+Fritlæg dit første foto nu
+Ét tryk på enheden og en gennemsigtig PNG på få sekunder. Til iPhone, iPad og Android.

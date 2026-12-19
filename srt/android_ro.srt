@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Șterge fundalul pozelor cu o atingere
+
+2
+00:00:03,650 --> 00:00:07,400
+Ștergere fundal cu AI dintr-o atingere
+Decupează automat persoane, animale, produse și obiecte, pe dispozitiv și chiar offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Schimbă fundalul
+Fundal alb, culori, degradeuri, fundal estompat, șabloane sau propria poză.
+
+4
+00:00:11,650 --> 00:00:14,900
+Salvează sau schimbă fundalul
+Salvează un PNG transparent sau pune o culoare, estompare sau o poză nouă în spate și salvează JPG ori distribuie.
+
+5
+00:00:15,150 --> 00:00:19,400
+Radieră și pensulă de restaurare
+Corectează manual orice zonă, cu mărime, duritate și opacitate.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pensulă inteligentă, baghetă, lasou
+Selectează de-a lungul conturului, după culoare sau încercuind o zonă pentru părțile dificile.
+
+7
+00:00:24,150 --> 00:00:28,400
+Poze de produs și stickere
+Poze de produs pe fundal alb pentru eMAG și OLX și stickere cu contur și umbră.
+
+8
+00:00:28,650 --> 00:00:33,900
+Șterge acum primul tău fundal
+O atingere pe dispozitiv și un PNG transparent în câteva secunde. Pentru iPhone, iPad și Android.

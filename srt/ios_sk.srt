@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Odstráňte pozadie z fotky jedným ťuknutím
+
+2
+00:00:03,650 --> 00:00:07,400
+Odstránenie pozadia AI jedným ťuknutím
+Automaticky vyreže ľudí, zvieratá, produkty a predmety, priamo v zariadení aj offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Zmena pozadia
+Biele pozadie, farby, prechody, rozmazané pozadie, šablóny alebo vlastná fotka.
+
+4
+00:00:11,650 --> 00:00:14,900
+Uložte alebo zmeňte pozadie
+Uložte priehľadné PNG, alebo za objekt dajte farbu, rozmazanie či novú fotku a uložte ako JPG alebo zdieľajte.
+
+5
+00:00:15,150 --> 00:00:19,400
+Guma a štetec obnovenia
+Opravte ručne akékoľvek miesto s nastavením veľkosti, tvrdosti a krytia.
+
+6
+00:00:19,650 --> 00:00:23,900
+Inteligentný štetec, čarovná palička, laso
+Výber pozdĺž okraja, podľa farby alebo obtiahnutím oblasti na ťažkých miestach.
+
+7
+00:00:24,150 --> 00:00:28,400
+Hromadný režim a PNG
+Odstráňte pozadie až z 20 fotiek naraz a uložte priehľadné PNG alebo JPG v pôvodnom rozlíšení.
+
+8
+00:00:28,650 --> 00:00:33,900
+Odstráňte svoje prvé pozadie hneď teraz
+Jedno ťuknutie v zariadení a priehľadné PNG za pár sekúnd. Pre iPhone, iPad a Android.

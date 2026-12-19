@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Fotó háttér eltávolítása egy koppintással
+
+2
+00:00:03,650 --> 00:00:07,400
+MI-alapú háttéreltávolítás egy koppintással
+Embereket, háziállatokat, termékeket és tárgyakat vág ki automatikusan, a készüléken és offline is.
+
+3
+00:00:07,650 --> 00:00:11,400
+Háttércsere
+Fehér háttér, színek, színátmenetek, elmosott háttér, sablonok vagy saját fotó.
+
+4
+00:00:11,650 --> 00:00:14,900
+Mentsd vagy cseréld a hátteret
+Ments átlátszó PNG-t, vagy tegyél mögé színt, elmosást vagy új fotót, és mentsd JPG-ként vagy oszd meg.
+
+5
+00:00:15,150 --> 00:00:19,400
+Radír és visszaállító ecset
+Bármely részt kézzel javíthatsz, méret, keménység és átlátszatlanság állításával.
+
+6
+00:00:19,650 --> 00:00:23,900
+Okosecset, varázspálca, lasszó
+Kijelölés a szél mentén, szín szerint vagy terület körberajzolásával a nehéz részeknél.
+
+7
+00:00:24,150 --> 00:00:28,400
+Termékfotók és matricák
+Fehér hátterű termékfotók webshopokhoz, valamint körvonalas, árnyékos matricák.
+
+8
+00:00:28,650 --> 00:00:33,900
+Távolítsd el most az első hátteret
+Egy koppintás a készüléken, és másodpercek alatt kész az átlátszó PNG. iPhone-ra, iPadre és Androidra.

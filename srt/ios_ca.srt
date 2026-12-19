@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Elimina el fons de les fotos amb un toc
+
+2
+00:00:03,650 --> 00:00:07,400
+Eliminació del fons amb IA en un toc
+Retalla persones, mascotes, productes i objectes automàticament, al dispositiu i sense connexió.
+
+3
+00:00:07,650 --> 00:00:11,400
+Canvia el fons
+Fons blanc, colors, degradats, fons desenfocat, plantilles o la teva pròpia foto.
+
+4
+00:00:11,650 --> 00:00:14,900
+Desa o canvia el fons
+Desa un PNG transparent o posa-hi un color, un desenfocament o una foto nova al darrere i desa en JPG o comparteix.
+
+5
+00:00:15,150 --> 00:00:19,400
+Goma i pinzell de restaurar
+Corregeix qualsevol zona a mà amb mida, duresa i opacitat.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pinzell intel·ligent, vareta i llaç
+Selecciona seguint la vora, per color o envoltant una zona a les parts difícils.
+
+7
+00:00:24,150 --> 00:00:28,400
+Mode per lots i PNG
+Elimina el fons de fins a 20 fotos alhora i desa PNG transparent o JPG a la resolució original.
+
+8
+00:00:28,650 --> 00:00:33,900
+Elimina el teu primer fons ara
+Un toc al dispositiu i un PNG transparent en segons. Per a iPhone, iPad i Android.

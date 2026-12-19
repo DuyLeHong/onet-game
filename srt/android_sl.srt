@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Odstranite ozadje fotografije z enim dotikom
+
+2
+00:00:03,650 --> 00:00:07,400
+Odstranitev ozadja z UI z enim dotikom
+Samodejno izreže ljudi, ljubljenčke, izdelke in predmete, v napravi in tudi brez povezave.
+
+3
+00:00:07,650 --> 00:00:11,400
+Zamenjava ozadja
+Belo ozadje, barve, prelivi, zamegljeno ozadje, predloge ali vaša fotografija.
+
+4
+00:00:11,650 --> 00:00:14,900
+Shranite ali zamenjajte ozadje
+Shranite prozoren PNG ali zadaj dodajte barvo, zameglitev ali novo fotografijo in shranite kot JPG ali delite.
+
+5
+00:00:15,150 --> 00:00:19,400
+Radirka in čopič za obnovitev
+Ročno popravite vsako mesto z velikostjo, trdoto in prekrivnostjo.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pametni čopič, čarobna palica, laso
+Izbira ob robu, po barvi ali z obrisom območja na zahtevnih delih.
+
+7
+00:00:24,150 --> 00:00:28,400
+Fotografije izdelkov in nalepke
+Fotografije izdelkov na belem ozadju za spletne trgovine in nalepke z obrobo in senco.
+
+8
+00:00:28,650 --> 00:00:33,900
+Odstranite svoje prvo ozadje zdaj
+En dotik v napravi in prozoren PNG v nekaj sekundah. Za iPhone, iPad in Android.

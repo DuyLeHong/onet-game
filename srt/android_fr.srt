@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Enlevez le fond d'une photo en un geste
+
+2
+00:00:03,650 --> 00:00:07,400
+Détourage IA en un geste
+Personnes, animaux, produits et objets détourés automatiquement, sur l'appareil et même hors ligne.
+
+3
+00:00:07,650 --> 00:00:11,400
+Changer le fond
+Fond blanc, couleurs, dégradés, arrière-plan flou, modèles ou votre propre photo.
+
+4
+00:00:11,650 --> 00:00:14,900
+Enregistrez ou changez le fond
+Enregistrez un PNG transparent, ou ajoutez une couleur, un flou ou une nouvelle photo derrière, puis enregistrez en JPG ou partagez.
+
+5
+00:00:15,150 --> 00:00:19,400
+Gomme et pinceau de restauration
+Corrigez chaque zone à la main avec la taille, la dureté et l'opacité.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pinceau intelligent, baguette, lasso
+Sélectionnez le long des bords, par couleur ou en entourant une zone pour les parties délicates.
+
+7
+00:00:24,150 --> 00:00:28,400
+Photos produit et stickers
+Photos produit sur fond blanc pour la vente en ligne et stickers avec contour et ombre.
+
+8
+00:00:28,650 --> 00:00:33,900
+Détourez votre première photo maintenant
+Un geste sur votre appareil, un PNG transparent en quelques secondes. Pour iPhone, iPad et Android.

@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Remove background from photos in 1 tap
+
+2
+00:00:03,650 --> 00:00:07,400
+One-tap AI background removal
+Cuts out people, pets, products and objects automatically, right on your device and even offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Change the background
+Put your subject on white, solid colours, gradients, a blurred background, templates or your own photo.
+
+4
+00:00:11,650 --> 00:00:14,900
+Save or change the background
+Save a transparent PNG, or add a colour, blur or new photo behind it and save as JPG or share.
+
+5
+00:00:15,150 --> 00:00:19,400
+Erase and restore brushes
+Fix any spot by hand with brush size, hardness and opacity controls.
+
+6
+00:00:19,650 --> 00:00:23,900
+Smart brush, magic wand and lasso
+Select along edges, pick similar colours or draw around an area to clean up tricky parts.
+
+7
+00:00:24,150 --> 00:00:28,400
+Batch mode and transparent PNG
+Remove the background from up to 20 photos at once and save transparent PNG or JPG at full resolution.
+
+8
+00:00:28,650 --> 00:00:33,900
+Remove your first background now
+One tap on your device, a transparent PNG in seconds. Available for iPhone, iPad and Android.

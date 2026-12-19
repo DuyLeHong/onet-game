@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Poista kuvan tausta yhdellä napautuksella
+
+2
+00:00:03,650 --> 00:00:07,400
+Taustan poisto tekoälyllä yhdellä napautuksella
+Rajaa ihmiset, lemmikit, tuotteet ja esineet automaattisesti, laitteessa ja ilman verkkoa.
+
+3
+00:00:07,650 --> 00:00:11,400
+Vaihda tausta
+Valkoinen tausta, värit, liukuvärit, sumea tausta, mallit tai oma kuva.
+
+4
+00:00:11,650 --> 00:00:14,900
+Tallenna tai vaihda tausta
+Tallenna läpinäkyvä PNG tai lisää taakse väri, sumennus tai uusi kuva ja tallenna JPG:nä tai jaa.
+
+5
+00:00:15,150 --> 00:00:19,400
+Pyyhekumi ja palautussivellin
+Korjaa mikä tahansa kohta käsin koon, kovuuden ja peittävyyden säädöillä.
+
+6
+00:00:19,650 --> 00:00:23,900
+Älysivellin, taikasauva, lasso
+Valitse reunaa pitkin, värin mukaan tai piirtämällä alueen ympäri hankalissa kohdissa.
+
+7
+00:00:24,150 --> 00:00:28,400
+Eräkäsittely ja PNG
+Poista tausta jopa 20 kuvasta kerralla ja tallenna läpinäkyvänä PNG:nä tai JPG:nä alkuperäisellä tarkkuudella.
+
+8
+00:00:28,650 --> 00:00:33,900
+Poista ensimmäinen taustasi nyt
+Yksi napautus laitteessa ja läpinäkyvä PNG sekunneissa. iPhonelle, iPadille ja Androidille.

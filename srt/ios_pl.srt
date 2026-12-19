@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Usuń tło ze zdjęcia jednym dotknięciem
+
+2
+00:00:03,650 --> 00:00:07,400
+Usuwanie tła AI jednym dotknięciem
+Automatycznie wycina ludzi, zwierzęta, produkty i przedmioty, na urządzeniu i nawet offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Zmiana tła
+Białe tło, kolory, gradienty, rozmyte tło, szablony lub własne zdjęcie.
+
+4
+00:00:11,650 --> 00:00:14,900
+Zapisz lub zmień tło
+Zapisz przezroczysty PNG albo dodaj kolor, rozmycie lub nowe zdjęcie w tle i zapisz jako JPG lub udostępnij.
+
+5
+00:00:15,150 --> 00:00:19,400
+Gumka i pędzel przywracania
+Popraw ręcznie każde miejsce, ustawiając rozmiar, twardość i krycie.
+
+6
+00:00:19,650 --> 00:00:23,900
+Inteligentny pędzel, różdżka, lasso
+Zaznaczaj wzdłuż krawędzi, według koloru lub obrysowując obszar w trudnych miejscach.
+
+7
+00:00:24,150 --> 00:00:28,400
+Tryb wsadowy i PNG
+Usuń tło z maksymalnie 20 zdjęć naraz i zapisz jako przezroczysty PNG lub JPG w oryginalnej rozdzielczości.
+
+8
+00:00:28,650 --> 00:00:33,900
+Usuń swoje pierwsze tło już teraz
+Jedno dotknięcie na urządzeniu i przezroczysty PNG w kilka sekund. Na iPhone'a, iPada i Androida.

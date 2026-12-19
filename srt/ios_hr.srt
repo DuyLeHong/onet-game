@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Uklonite pozadinu fotografije jednim dodirom
+
+2
+00:00:03,650 --> 00:00:07,400
+Uklanjanje pozadine AI-jem jednim dodirom
+Automatski izrezuje ljude, ljubimce, proizvode i predmete, na uređaju i izvanmrežno.
+
+3
+00:00:07,650 --> 00:00:11,400
+Promjena pozadine
+Bijela pozadina, boje, prijelazi, zamućena pozadina, predlošci ili vaša fotografija.
+
+4
+00:00:11,650 --> 00:00:14,900
+Spremite ili promijenite pozadinu
+Spremite prozirni PNG ili iza stavite boju, zamućenje ili novu fotografiju pa spremite kao JPG ili podijelite.
+
+5
+00:00:15,150 --> 00:00:19,400
+Gumica i kist za vraćanje
+Ručno ispravite svako mjesto uz veličinu, tvrdoću i neprozirnost.
+
+6
+00:00:19,650 --> 00:00:23,900
+Pametni kist, čarobni štapić, laso
+Odabir uz rub, po boji ili obilaskom područja na zahtjevnim dijelovima.
+
+7
+00:00:24,150 --> 00:00:28,400
+Skupna obrada i PNG
+Uklonite pozadinu s do 20 fotografija odjednom i spremite prozirni PNG ili JPG u izvornoj razlučivosti.
+
+8
+00:00:28,650 --> 00:00:33,900
+Uklonite svoju prvu pozadinu odmah
+Jedan dodir na uređaju i prozirni PNG za nekoliko sekundi. Za iPhone, iPad i Android.

@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Xóa phông, tách nền ảnh chỉ với 1 chạm
+
+2
+00:00:03,650 --> 00:00:07,400
+Tách nền tự động bằng AI
+Xóa nền ảnh người, thú cưng, sản phẩm, đồ vật chỉ với 1 chạm, chạy trên máy, không cần mạng.
+
+3
+00:00:07,650 --> 00:00:11,400
+Đổi nền, ghép nền
+Nền trắng, nền màu, chuyển màu, làm mờ phông, mẫu có sẵn hoặc ảnh nền của bạn.
+
+4
+00:00:11,650 --> 00:00:14,900
+Lưu hoặc đổi nền
+Lưu PNG trong suốt, hoặc thêm màu, làm mờ, ảnh nền mới rồi lưu JPG hay chia sẻ.
+
+5
+00:00:15,150 --> 00:00:19,400
+Cọ xóa và cọ khôi phục
+Sửa từng chỗ bằng tay, chỉnh được kích thước, độ cứng và độ mờ của cọ.
+
+6
+00:00:19,650 --> 00:00:23,900
+Cọ thông minh, đũa thần, lasso
+Chọn bám theo viền, chọn vùng cùng màu hoặc khoanh vùng để làm sạch chỗ khó.
+
+7
+00:00:24,150 --> 00:00:28,400
+Ảnh sản phẩm và sticker
+Ảnh sản phẩm nền trắng để bán hàng online và sticker có viền, đổ bóng.
+
+8
+00:00:28,650 --> 00:00:33,900
+Xóa phông bức ảnh đầu tiên ngay
+Một chạm trên máy, có ngay ảnh PNG trong suốt sau vài giây. Có cho iPhone, iPad và Android.

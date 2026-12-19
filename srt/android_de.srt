@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Foto-Hintergrund mit einem Tipp entfernen
+
+2
+00:00:03,650 --> 00:00:07,400
+Freistellen mit einem Tipp
+Personen, Haustiere, Produkte und Objekte automatisch per KI freistellen, direkt auf dem Gerät und offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Hintergrund ändern
+Weiß, Farben, Verläufe, unscharfer Hintergrund, Vorlagen oder ein eigenes Foto.
+
+4
+00:00:11,650 --> 00:00:14,900
+Speichern oder Hintergrund ändern
+Als transparentes PNG speichern oder Farbe, Unschärfe oder ein neues Foto dahinter setzen und als JPG speichern oder teilen.
+
+5
+00:00:15,150 --> 00:00:19,400
+Radierer und Wiederherstellen-Pinsel
+Jede Stelle von Hand korrigieren, mit Größe, Härte und Deckkraft.
+
+6
+00:00:19,650 --> 00:00:23,900
+Smarter Pinsel, Zauberstab, Lasso
+Entlang der Kante, nach Farbe oder per Umrandung auswählen, auch bei schwierigen Stellen.
+
+7
+00:00:24,150 --> 00:00:28,400
+Produktfotos und Sticker
+Produktfotos mit weißem Hintergrund für Online-Shops und Sticker mit Kontur und Schatten.
+
+8
+00:00:28,650 --> 00:00:33,900
+Stell jetzt dein erstes Foto frei
+Ein Tipp auf deinem Gerät, in Sekunden ein transparentes PNG. Für iPhone, iPad und Android.

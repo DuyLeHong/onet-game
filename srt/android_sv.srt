@@ -1,0 +1,38 @@
+1
+00:00:00,150 --> 00:00:03,400
+Ta bort bakgrunden från foton med ett tryck
+
+2
+00:00:03,650 --> 00:00:07,400
+Frilägg med AI på ett tryck
+Frilägger personer, husdjur, produkter och föremål automatiskt, i enheten och även offline.
+
+3
+00:00:07,650 --> 00:00:11,400
+Byt bakgrund
+Vit bakgrund, färger, toningar, suddig bakgrund, mallar eller ditt eget foto.
+
+4
+00:00:11,650 --> 00:00:14,900
+Spara eller byt bakgrund
+Spara en transparent PNG, eller lägg en färg, oskärpa eller ett nytt foto bakom och spara som JPG eller dela.
+
+5
+00:00:15,150 --> 00:00:19,400
+Suddgummi och återställningspensel
+Rätta varje del för hand med storlek, hårdhet och opacitet.
+
+6
+00:00:19,650 --> 00:00:23,900
+Smart pensel, trollstav, lasso
+Markera längs kanten, efter färg eller genom att ringa in ett område i svåra partier.
+
+7
+00:00:24,150 --> 00:00:28,400
+Produktbilder och stickers
+Produktbilder med vit bakgrund för Blocket och webbutiker samt stickers med kontur och skugga.
+
+8
+00:00:28,650 --> 00:00:33,900
+Frilägg ditt första foto nu
+Ett tryck i enheten och en transparent PNG på några sekunder. För iPhone, iPad och Android.
