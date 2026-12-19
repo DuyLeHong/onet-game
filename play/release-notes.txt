@@ -1,0 +1,190 @@
+<en-US>
+The all-new Text Art has landed on Android, rebuilt from the ground up to make every name and quote stand out.
+
+• Curved text, neon glow, gradients and long 3D shadows
+• One-tap styles and name art templates: type a name, pick a design
+• AI Editor with Magic Design, running entirely on your device
+• More fonts to download, plus transparent PNG export for your logos
+
+Update now and turn your words into art.
+</en-US>
+<vi>
+Tạo chữ nghệ thuật bản mới đã có mặt trên Android, với trình chỉnh chữ làm mới hoàn toàn để mỗi cái tên, mỗi câu quote đều nổi bật.
+
+• Chữ cong, neon, tô gradient và bóng 3D dài
+• Kiểu chữ một chạm và mẫu tên nghệ thuật: gõ tên, chọn thiết kế
+• AI Editor với Thiết kế thần tốc, chạy hoàn toàn trên máy của bạn
+• Thêm nhiều font để tải, gói thư pháp và Tết, xuất PNG nền trong suốt cho logo
+
+Cập nhật ngay và biến câu chữ của bạn thành tác phẩm.
+</vi>
+<ja-JP>
+新しいテキストアートがAndroidに登場。名前も言葉もいっそう映える、まったく新しいエディタです。
+
+• カーブ文字、ネオン、グラデーション、ロング3Dシャドウ
+• ワンタップスタイルとネームアートテンプレート：名前を入力してデザインを選ぶだけ
+• マジックデザイン搭載のAIエディタ、すべて端末内で動作
+• ダウンロードできるフォントを追加、ロゴに便利な透過PNG書き出し
+
+今すぐアップデートして、言葉をアートに。
+</ja-JP>
+<ko-KR>
+새로운 텍스트 아트가 Android에 나왔습니다. 이름과 문구가 더 돋보이도록 편집기를 새로 만들었습니다.
+
+• 곡선 글자, 네온, 그라데이션, 긴 3D 그림자
+• 원탭 스타일과 네임 아트 템플릿: 이름을 입력하고 디자인만 고르세요
+• 매직 디자인을 담은 AI 에디터, 모두 기기에서 실행
+• 다운로드할 수 있는 폰트 추가, 로고용 투명 PNG 내보내기
+
+지금 업데이트하고 나만의 글자를 작품으로 만들어 보세요.
+</ko-KR>
+<th>
+เท็กซ์อาร์ตโฉมใหม่มาถึง Android แล้ว ตัวแก้ไขใหม่ทั้งหมดที่ทำให้ทุกชื่อและทุกคำคมโดดเด่นยิ่งขึ้น
+
+• ข้อความโค้ง นีออน ไล่เฉดสี และเงา 3D แบบยาว
+• สไตล์แตะเดียวและเทมเพลตเนมอาร์ต พิมพ์ชื่อแล้วเลือกแบบได้เลย
+• AI Editor พร้อมออกแบบอัตโนมัติ ทำงานบนเครื่องของคุณทั้งหมด
+• ฟอนต์ให้ดาวน์โหลดเพิ่ม และส่งออก PNG พื้นโปร่งใสสำหรับโลโก้
+
+อัปเดตเลย แล้วเปลี่ยนถ้อยคำของคุณให้เป็นงานศิลป์
+</th>
+<hi-IN>
+नया टेक्स्ट आर्ट अब Android पर आ गया है: पूरी तरह नया एडिटर, जो हर नाम और हर कोट को ख़ास बनाता है।
+
+• कर्व टेक्स्ट, नियॉन, ग्रेडिएंट और लंबी 3D शैडो
+• एक टैप स्टाइल और नेम आर्ट टेम्पलेट: नाम लिखें, डिज़ाइन चुनें
+• मैजिक डिज़ाइन वाला AI एडिटर, जो पूरी तरह आपके डिवाइस पर चलता है
+• डाउनलोड के लिए और फ़ॉन्ट, और लोगो के लिए पारदर्शी PNG एक्सपोर्ट
+
+अभी अपडेट करें और अपने शब्दों को कला में बदलें।
+</hi-IN>
+<zh-CN>
+全新文字艺术登陆Android：全新打造的编辑器，让每个名字、每句语录都更出彩。
+
+• 弯曲文字、霓虹、渐变和长3D阴影
+• 一键样式和名字设计模板：输入名字，选个设计即可
+• 带智能设计的AI编辑器，完全在设备上运行
+• 更多可下载的字体，还能导出透明PNG制作徽标
+
+立即更新，把你的文字变成作品。
+</zh-CN>
+<zh-TW>
+全新文字藝術登上Android：全新打造的編輯器，讓每個名字、每句語錄都更出色。
+
+• 彎曲文字、霓虹、漸層和長3D陰影
+• 一鍵樣式和名字設計範本：輸入名字，選個設計即可
+• 搭載智慧設計的AI編輯器，完全在裝置上執行
+• 更多可下載的字型，還能輸出透明PNG製作標誌
+
+立即更新，把你的文字變成作品。
+</zh-TW>
+<de-DE>
+Das neue Text Art ist auf Android da: ein komplett neuer Editor, der jeden Namen und jedes Zitat zum Blickfang macht.
+
+• Gebogener Text, Neon, Farbverläufe und lange 3D-Schatten
+• Stile mit einem Tipp und Vorlagen für Namenskunst: Namen eintippen, Design wählen
+• AI Editor mit Magic Design, läuft vollständig auf deinem Gerät
+• Mehr Schriftarten zum Laden und PNG-Export mit transparentem Hintergrund für Logos
+
+Jetzt aktualisieren und aus deinen Worten Kunst machen.
+</de-DE>
+<fr-FR>
+Le nouveau Text Art arrive sur Android : un éditeur entièrement repensé pour mettre en valeur chaque prénom et chaque citation.
+
+• Texte courbé, néon, dégradés et longues ombres 3D
+• Styles en un geste et modèles d'art du nom : saisissez un prénom, choisissez un design
+• AI Editor avec Magic Design, qui fonctionne entièrement sur votre appareil
+• Plus de polices à télécharger et export PNG transparent pour vos logos
+
+Mettez à jour et transformez vos mots en art.
+</fr-FR>
+<es-ES>
+Llega el nuevo Text Art a Android: un editor totalmente nuevo para que cada nombre y cada frase destaquen.
+
+• Texto curvo, neón, degradados y sombras 3D largas
+• Estilos con un toque y plantillas de arte con nombres: escribe un nombre y elige un diseño
+• AI Editor con Magic Design, que funciona por completo en tu dispositivo
+• Más fuentes para descargar y exportación PNG transparente para tus logos
+
+Actualiza y convierte tus palabras en arte.
+</es-ES>
+<es-419>
+Llega el nuevo Text Art a Android: un editor totalmente nuevo para que cada nombre y cada frase destaquen.
+
+• Texto curvo, neón, degradados y sombras 3D largas
+• Estilos con un toque y plantillas de arte con nombres: escribe un nombre y elige un diseño
+• AI Editor con Magic Design, que funciona por completo en tu dispositivo
+• Más fuentes para descargar y exportación PNG transparente para tus logos
+
+Actualiza y convierte tus palabras en arte.
+</es-419>
+<it-IT>
+Il nuovo Text Art è arrivato su Android: un editor completamente nuovo per far risaltare ogni nome e ogni citazione.
+
+• Testo curvo, neon, sfumature e lunghe ombre 3D
+• Stili con un tocco e modelli per nomi artistici: scrivi un nome, scegli un design
+• AI Editor con Magic Design, che funziona interamente sul tuo dispositivo
+• Più font da scaricare ed esportazione PNG trasparente per i tuoi loghi
+
+Aggiorna e trasforma le tue parole in arte.
+</it-IT>
+<pt-BR>
+Chegou o novo Text Art para Android: um editor totalmente novo para destacar cada nome e cada frase.
+
+• Texto curvo, neon, degradês e sombras 3D longas
+• Estilos com um toque e modelos de arte com nomes: digite um nome, escolha um design
+• AI Editor com Magic Design, que funciona inteiramente no seu aparelho
+• Mais fontes para baixar e exportação em PNG transparente para seus logos
+
+Atualize e transforme suas palavras em arte.
+</pt-BR>
+<tr-TR>
+Yeni Text Art Android'de: her ismi ve her sözü öne çıkaran, baştan yazılmış bir düzenleyici.
+
+• Kavisli yazı, neon, gradyanlar ve uzun 3D gölgeler
+• Tek dokunuşla stiller ve isim sanatı şablonları: ismi yazın, tasarımı seçin
+• Tamamen cihazınızda çalışan Magic Design özellikli AI Editor
+• İndirilebilir yeni yazı tipleri ve logolarınız için şeffaf PNG dışa aktarma
+
+Güncelleyin ve kelimelerinizi sanata dönüştürün.
+</tr-TR>
+<id>
+Text Art baru telah hadir di Android: editor yang dibangun ulang agar setiap nama dan kutipan tampil menonjol.
+
+• Teks melengkung, neon, gradasi, dan bayangan 3D panjang
+• Gaya sekali ketuk dan templat seni nama: ketik nama, pilih desain
+• AI Editor dengan Magic Design yang sepenuhnya berjalan di perangkat Anda
+• Lebih banyak font untuk diunduh dan ekspor PNG transparan untuk logo Anda
+
+Perbarui sekarang dan ubah kata-kata Anda menjadi karya seni.
+</id>
+<ms>
+Text Art baharu sudah tiba di Android: editor yang dibina semula supaya setiap nama dan petikan lebih menyerlah.
+
+• Teks melengkung, neon, gradien dan bayang 3D panjang
+• Gaya satu ketikan dan templat seni nama: taip nama, pilih reka bentuk
+• AI Editor dengan Magic Design yang berjalan sepenuhnya pada peranti anda
+• Lebih banyak fon untuk dimuat turun dan eksport PNG lutsinar untuk logo anda
+
+Kemas kini sekarang dan jadikan kata-kata anda sebuah seni.
+</ms>
+<ru-RU>
+Встречайте новый Text Art на Android: полностью новый редактор, в котором каждое имя и каждая цитата выглядят эффектно.
+
+• Изогнутый текст, неон, градиенты и длинные 3D-тени
+• Стили в одно касание и шаблоны арта из имени: введите имя и выберите дизайн
+• AI Editor с Magic Design, который работает полностью на вашем устройстве
+• Новые шрифты для загрузки и экспорт PNG с прозрачным фоном для логотипов
+
+Обновите приложение и превратите свои слова в искусство.
+</ru-RU>
+<ar>
+وصل الإصدار الجديد إلى أندرويد: محرر جديد كليًا يجعل كل اسم وكل اقتباس أكثر تميزًا.
+
+• نص منحنٍ ونيون وتدرجات لونية وظلال ثلاثية الأبعاد طويلة
+• أنماط بلمسة واحدة وقوالب زخرفة الأسماء: اكتب الاسم واختر التصميم
+• AI Editor مع التصميم السحري، يعمل بالكامل على جهازك
+• خطوط إضافية للتنزيل وتصدير PNG بخلفية شفافة لشعاراتك
+
+حدّث الآن وحوّل كلماتك إلى فن.
+</ar>
