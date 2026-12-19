@@ -67,6 +67,7 @@ window.__blog = async (C) => {
       const sty = doc.createElement('style'); sty.textContent = CSS; doc.head.appendChild(sty);
       // header / footer links that point to the template page
       for (const el of doc.querySelectorAll('a[href],option[value]')) {
+        if (el.closest('nav.main')) continue;
         const at = el.tagName === 'A' ? 'href' : 'value', v = el.getAttribute(at);
         if (v === '/romanization/') el.setAttribute(at, pth('en', pg.key)); else if (v === '/vi/romanization/') el.setAttribute(at, pth('vi', pg.key));
       }
