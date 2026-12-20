@@ -46,7 +46,7 @@ def flat2(rows):
 pack("tet", {}, ["vi"], flat2([
  ("story", I("lacquer"), couplet("Tân Niên Hạnh Phúc Bình An Đến", "Xuân Nhật Vinh Hoa Phú Quý Về", 350, h=1440, size=78), T("Xuân\nĐinh Mùi", "gold_3d", 120, -130, 0, 400), T("2027", "metal_gold", 110, 90, 0, 360), A("goat", 360, 420), N("neon_gold", 64, 690, 0, 420)),
  ("portrait", I("silk_red"), A("diamond", 900, -60), T("Phúc", "gold_3d", 300, -60, 0, 470), T("Đinh Mùi 2027", "royal", 80, 430, 0, 800), N("neon_gold", 76, 560)),
- ("portrait", M("paper"), A("peach", 640, -330, 210), A("goat", 470, 130, -190), T("Chúc Mừng\nNăm Mới", "red_seal", 150, 60, 240, 480), T("Xuân Đinh Mùi 2027", "ink_brush", 72, 450, 0, 800), N("red_seal", 76, 560)),
+ ("portrait", M("paper"), A("peach", 640, -330, 210), A("goat", 470, 130, -190), T("Chúc Mừng\nNăm Mới", "red_seal", 150, 60, 240, 480), T("Xuân Đinh Mùi 2027", "ink_brush", 72, 425, 0, 800), N("red_seal", 76, 570)),
  ("portrait", M("tetRed"), A("lantern", 300, -420, -340), A("lantern", 300, -420, 340), T("Vạn Sự\nNhư Ý", "gold_3d", 190, -60, 0, 800), T("Tết Đinh Mùi", "neon_gold", 76, 260), N("royal", 90, 420)),
  ("square", I("lacquer"), corners(380, 380, 300), T("Lộc", "metal_gold", 330, -40, 0, 700, font="UTM-Trajan-Pro-Bold"), T("Đầu Năm 2027", "royal", 70, 200), N("neon_gold", 66, 330)),
  ("story", I("fireworks"), T("2027", "neon_gold", 300, -60, 0, 860), T("Chúc Mừng Năm Mới", "royal", 90, 170, 0, 900), A("goat", 400, 480), N("neon_gold", 90, 770)),
@@ -63,7 +63,7 @@ pack("tet", {}, ["vi"], flat2([
  ("portrait", M("paper"), D("ring", "C62828", 860, -60, op=.85), T("Tâm An\nVạn Sự An", "ink_brush", 170, -60, 0, 640), D("plumBlossom", "E53935", 150, -470, -330), D("plumBlossom", "E53935", 110, 360, 350), N("red_seal", 84, 520)),
  ("story", Gr("7A0A10", "C4161C", "F0641E"), A("lantern", 440, -640, -270), A("lantern", 320, -700, 250), T("Tấn Tài\nTấn Lộc\nTấn Bình An", "gold_3d", 170, 0, 0, 900), A("coin", 220, 690, -260), A("coin", 160, 720, 260), N("neon_gold", 110, 470, 0, 800)),
  ("portrait", I("kraft"), A("banhchung", 480, 240, -230), A("envelope", 440, 240, 260), T("Tết Sum Vầy", "fx_stone", 170, -380, 0, 920, effect="carved"), T("Bánh chưng xanh, câu đối đỏ", "ink_brush", 64, -190, 0, 880), N("red_seal", 84, 535)),
- ("square", Gr("FFE9EE", "FFC7D3"), A("peach", 660, -190, 200), T("Xuân Về", "candy", 180, 150, -60, 760), N("red_seal", 90, 350)),
+ ("square", Gr("FFE9EE", "FFC7D3"), A("peach", 660, -190, 200), T("Xuân Về", "candy", 180, 110, -60, 760), N("red_seal", 86, 370)),
  ("story", I("night_moon"), A("apricot", 640, 680, -220, rot=20), T("Giao Thừa\nBình An", "metal_gold", 190, -120, 0, 900), T("Đinh Mùi 2027", "neon_gold", 76, 150), N("royal", 96, 290)),
  ("portrait", I("wood_dark"), A("scroll", 1080, 0, -330), A("scroll", 1080, 0, 330), words_down("Mùi Về Phúc Đến", -330, -300, 205, "gold_3d", 72, 178), words_down("Xuân Sang Lộc Vào", 330, -300, 205, "gold_3d", 72, 178), A("goat", 420, 110), T("2027", "metal_gold", 120, -260, 0, 380), N("neon_gold", 64, 480, 0, 420)),
  ("square", S("FFF8EA"), A("flowerframe", 1040), T("Năm Mới", "classic_red", 110, -130, 0, 520), T("An Yên", "classic_red", 110, 20, 0, 520), N("ink_brush", 80, 180, 0, 460)),
