@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <body><main>
 <nav><button type="button" data-set="ms" lang="ms">Bahasa Melayu</button><button type="button" data-set="en" lang="en">English</button><button type="button" data-set="id" lang="id">Bahasa Indonesia</button><button type="button" data-set="ar" lang="ar">العربية</button></nav>
 <article lang="ms" dir="ltr" data-lang="ms">
-<h1>Dasar Privasi</h1><p class="app"><bdi>Waktu Solat Malaysia dan Azan</bdi></p><p class="date">Kemas kini terakhir: 1 Disember 2026</p>
+<h1>Dasar Privasi</h1><p class="app"><bdi>Waktu Solat Malaysia dan Azan</bdi></p><p class="date">Kemas kini terakhir: 20 Disember 2026</p>
 <p>Dasar ini menerangkan maklumat yang digunakan oleh aplikasi <b>Waktu Solat Malaysia dan Azan</b> (“aplikasi”) untuk iOS dan Android, sebabnya, dan dengan siapa ia dikongsi. Aplikasi tidak memerlukan akaun dan tidak meminta nama, alamat e-mel, nombor telefon atau kenalan anda.</p>
 <h2>1. Lokasi</h2>
 <p>Dengan kebenaran anda, aplikasi menggunakan lokasi peranti untuk mencari zon atau bandar solat anda, mengira waktu solat dan menunjukkan arah Kiblat. Pencarian zon dan pengiraan waktu solat dibuat di dalam peranti anda.</p>
@@ -87,23 +87,25 @@ document.addEventListener('DOMContentLoaded',function(){
 <h2>6. Pembelian dalam aplikasi</h2>
 <p>Anda boleh membeli pilihan “Buang iklan”. Pembayaran diuruskan sepenuhnya oleh App Store atau Google Play; kami tidak pernah menerima butiran pembayaran anda. Aplikasi hanya menyemak sama ada pembelian aktif pada peranti anda.</p>
 <h2>7. Perkhidmatan pihak ketiga</h2>
-<div class="tbl"><table><thead><tr><th>Perkhidmatan</th><th>Apa yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Kod zon</td><td>Waktu solat rasmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID pemasangan aplikasi, peristiwa penggunaan, diagnostik ranap, token push (Android)</td><td>Analitik, kestabilan, tetapan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID pengiklanan (jika dibenarkan), alamat IP, interaksi iklan</td><td>Pengiklanan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zon masa</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya apabila membuka Cuaca)</td><td>Ramalan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Buang iklan”</td></tr></tbody></table></div>
-<h2>8. Data yang disimpan dalam peranti</h2>
+<div class="tbl"><table><thead><tr><th>Perkhidmatan</th><th>Apa yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Kod zon</td><td>Waktu solat rasmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID pemasangan aplikasi, peristiwa penggunaan, diagnostik ranap, token push (Android)</td><td>Analitik, kestabilan, tetapan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID pengiklanan (jika dibenarkan), alamat IP, interaksi iklan</td><td>Pengiklanan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zon masa</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya apabila membuka Cuaca)</td><td>Ramalan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Buang iklan”</td></tr><tr><td>Cloudflare (Workers, D1, Workers AI)</td><td>Kod rawak, topik, negeri, nota, doa (hanya Doa Bersama)</td><td>Doa Bersama dan semakan nota</td></tr></tbody></table></div>
+<h2>8. Doa Bersama (Android)</h2>
+<p>Doa Bersama membolehkan anda memohon doa atau mendoakan orang lain tanpa nama. Jika anda menggunakannya, aplikasi menghantar ke pelayan kami (Cloudflare): kod rawak yang dijana dalam peranti (bukan ID iklan atau ID peranti; pelayan hanya menyimpan nilai cincangnya), topik hajat, negara, negeri atau wilayah jika anda memilih untuk menunjukkannya, nota ringkas jika anda menulisnya, dan hajat yang anda doakan, laporkan atau sembunyikan. Tiada nama, foto, profil atau lokasi tepat dikumpulkan. Nota disemak secara automatik oleh model AI Cloudflare Workers AI sebelum dipaparkan dan tidak digunakan untuk melatih model. Hajat dipaparkan kepada pengguna lain selama 7 hari. Teks nota dipadam selepas 30 hari dan data lain selepas 90 hari. Anda boleh memadam hajat anda, atau semua data Doa Bersama anda, dalam skrin Doa Bersama pada bila-bila masa. Alamat IP digunakan hanya untuk mengehadkan penyalahgunaan dan disimpan sebagai nilai cincang selama 2 hari.</p>
+<h2>9. Data yang disimpan dalam peranti</h2>
 <p>Tetapan, zon pilihan, waktu solat yang dimuat turun, rekod penjejak solat dan pilihan lain disimpan hanya dalam peranti anda. Ia dipadam apabila anda menyahpasang aplikasi. Kami tidak mempunyai pelayan yang menyimpan data ini.</p>
-<h2>9. Pilihan anda dan pemadaman data</h2>
+<h2>10. Pilihan anda dan pemadaman data</h2>
 <p>Oleh kerana aplikasi tidak mempunyai akaun, kami tidak dapat mengaitkan data analitik atau ranap dengan anda. Anda boleh mematikan kebenaran lokasi, kamera dan notifikasi, menetapkan semula ID pengiklanan, atau menyahpasang aplikasi pada bila-bila masa. Firebase menyimpan data analitik dan ranap untuk tempoh terhad mengikut peraturan penyimpanan Google. Untuk sebarang permintaan berkaitan data anda, hubungi kami di <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
-<h2>10. Kanak-kanak</h2>
+<h2>11. Kanak-kanak</h2>
 <p>Aplikasi sesuai untuk umum dan tidak ditujukan kepada kanak-kanak di bawah 13 tahun. Kami tidak dengan sengaja mengumpul maklumat peribadi daripada kanak-kanak.</p>
-<h2>11. Keselamatan</h2>
+<h2>12. Keselamatan</h2>
 <p>Semua sambungan rangkaian aplikasi menggunakan HTTPS yang disulitkan.</p>
-<h2>12. Perubahan dasar ini</h2>
+<h2>13. Perubahan dasar ini</h2>
 <p>Kami mungkin mengemas kini dasar ini apabila aplikasi berubah. Tarikh di bahagian atas menunjukkan versi terkini. Terus menggunakan aplikasi selepas kemas kini bermakna anda menerima dasar yang dikemas kini.</p>
-<h2>13. Hubungi kami</h2>
+<h2>14. Hubungi kami</h2>
 <p>Soalan mengenai dasar ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
 <footer>© 2026 <bdi>Waktu Solat Malaysia dan Azan</bdi></footer>
 </article>
 <article lang="en" dir="ltr" data-lang="en">
-<h1>Privacy Policy</h1><p class="app">iOS: <bdi>Waktu Solat - Prayer &amp; Azan</bdi> · Android: <bdi>Prayer Times and Adhan</bdi></p><p class="date">Last updated: 1 December 2026</p>
+<h1>Privacy Policy</h1><p class="app">iOS: <bdi>Waktu Solat - Prayer &amp; Azan</bdi> · Android: <bdi>Prayer Times and Adhan</bdi></p><p class="date">Last updated: 20 December 2026</p>
 <p>This policy explains what information the <b>Waktu Solat - Prayer &amp; Azan</b> app on iOS and the <b>Prayer Times and Adhan</b> app on Android (together, “the app”) uses, why, and who it is shared with. The app does not require an account and does not ask for your name, email address, phone number or contacts.</p>
 <h2>1. Location</h2>
 <p>With your permission, the app uses your device location to find your prayer zone or city, calculate prayer times and show the Qibla direction. The zone lookup and the prayer time calculation run on your device.</p>
@@ -133,23 +135,25 @@ document.addEventListener('DOMContentLoaded',function(){
 <h2>6. In-app purchase</h2>
 <p>You can buy the “Remove ads” option. Payment is handled entirely by the App Store or Google Play; we never receive your payment details. The app only checks whether the purchase is active on your device.</p>
 <h2>7. Third-party services</h2>
-<div class="tbl"><table><thead><tr><th>Service</th><th>What it receives</th><th>Purpose</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Zone code</td><td>Official prayer times</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>App instance ID, usage events, crash diagnostics, push token (Android)</td><td>Analytics, stability, settings, notifications</td></tr><tr><td>Google AdMob</td><td>Advertising ID (if allowed), IP address, ad interactions</td><td>Advertising</td></tr><tr><td>Google Time Zone API</td><td>Coordinates of a custom location</td><td>Time zone</td></tr><tr><td>OpenWeatherMap</td><td>Coordinates (only when you open Weather)</td><td>Weather forecast</td></tr><tr><td>Apple App Store / Google Play</td><td>Purchase status</td><td>“Remove ads” purchase</td></tr></tbody></table></div>
-<h2>8. Data stored on your device</h2>
+<div class="tbl"><table><thead><tr><th>Service</th><th>What it receives</th><th>Purpose</th></tr></thead><tbody><tr><td>JAKIM, MUIS, KHEU, Kemenag (Bimas Islam)</td><td>Zone code</td><td>Official prayer times</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>App instance ID, usage events, crash diagnostics, push token (Android)</td><td>Analytics, stability, settings, notifications</td></tr><tr><td>Google AdMob</td><td>Advertising ID (if allowed), IP address, ad interactions</td><td>Advertising</td></tr><tr><td>Google Time Zone API</td><td>Coordinates of a custom location</td><td>Time zone</td></tr><tr><td>OpenWeatherMap</td><td>Coordinates (only when you open Weather)</td><td>Weather forecast</td></tr><tr><td>Apple App Store / Google Play</td><td>Purchase status</td><td>“Remove ads” purchase</td></tr><tr><td>Cloudflare (Workers, D1, Workers AI)</td><td>Random code, topic, state, note, prayers (Pray Together only)</td><td>Pray Together and note checks</td></tr></tbody></table></div>
+<h2>8. Pray Together (Doa Bersama, Android)</h2>
+<p>Pray Together lets you ask for prayers or pray for others anonymously. If you use it, the app sends to our server (Cloudflare): a random code created on your device (not an advertising or device ID; the server keeps only a hash of it), the request topic, your country, your state or province if you choose to show it, a short note if you write one, and the requests you pray for, report or hide. No names, photos, profiles or precise location are collected. Notes are checked automatically by Cloudflare Workers AI models before they are shown and are not used to train models. Requests are shown to other users for 7 days. Note text is deleted after 30 days and other data after 90 days. You can delete your requests, or all your Pray Together data, in the Pray Together screen at any time. IP addresses are used only to limit abuse and kept as a hash for 2 days.</p>
+<h2>9. Data stored on your device</h2>
 <p>Your settings, chosen zone, downloaded prayer times, prayer tracker records and other preferences are stored only on your device. They are deleted when you uninstall the app. We do not have a server that stores this data.</p>
-<h2>9. Your choices and data deletion</h2>
+<h2>10. Your choices and data deletion</h2>
 <p>Because the app has no account, we cannot link analytics or crash data to you. You can turn off location, camera and notification permissions, reset your advertising ID, or uninstall the app at any time. Firebase keeps analytics and crash data for a limited period under Google’s retention rules. For any request about your data, contact us at <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>The app is suitable for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
-<h2>11. Security</h2>
+<h2>12. Security</h2>
 <p>All network connections made by the app use encrypted HTTPS.</p>
-<h2>12. Changes to this policy</h2>
+<h2>13. Changes to this policy</h2>
 <p>We may update this policy when the app changes. The date at the top shows the latest version. Continuing to use the app after an update means you accept the updated policy.</p>
-<h2>13. Contact</h2>
+<h2>14. Contact</h2>
 <p>Questions about this policy: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
 <footer>© 2026 iOS: <bdi>Waktu Solat - Prayer &amp; Azan</bdi> · Android: <bdi>Prayer Times and Adhan</bdi></footer>
 </article>
 <article lang="id" dir="ltr" data-lang="id">
-<h1>Kebijakan Privasi</h1><p class="app">iOS: <bdi>Jadwal Sholat dan Adzan</bdi> · Android: <bdi>Jadwal Sholat, Adzan &amp; Kiblat</bdi></p><p class="date">Terakhir diperbarui: 1 Desember 2026</p>
+<h1>Kebijakan Privasi</h1><p class="app">iOS: <bdi>Jadwal Sholat dan Adzan</bdi> · Android: <bdi>Jadwal Sholat, Adzan &amp; Kiblat</bdi></p><p class="date">Terakhir diperbarui: 20 Desember 2026</p>
 <p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh aplikasi <b>Jadwal Sholat dan Adzan</b> di iOS dan <b>Jadwal Sholat, Adzan &amp; Kiblat</b> di Android (selanjutnya disebut “aplikasi”), alasannya, dan dengan siapa informasi itu dibagikan. Aplikasi tidak memerlukan akun dan tidak meminta nama, alamat email, nomor telepon, atau kontak Anda.</p>
 <h2>1. Lokasi</h2>
 <p>Dengan izin Anda, aplikasi menggunakan lokasi perangkat untuk menemukan zona atau kota salat Anda, menghitung jadwal salat, dan menunjukkan arah Kiblat. Pencarian zona dan perhitungan jadwal salat dilakukan di perangkat Anda.</p>
@@ -179,23 +183,25 @@ document.addEventListener('DOMContentLoaded',function(){
 <h2>6. Pembelian dalam aplikasi</h2>
 <p>Anda dapat membeli opsi “Hapus iklan”. Pembayaran sepenuhnya ditangani oleh App Store atau Google Play; kami tidak pernah menerima detail pembayaran Anda. Aplikasi hanya memeriksa apakah pembelian aktif di perangkat Anda.</p>
 <h2>7. Layanan pihak ketiga</h2>
-<div class="tbl"><table><thead><tr><th>Layanan</th><th>Yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>Kemenag (Bimas Islam), JAKIM, MUIS, KHEU</td><td>Kode zona</td><td>Jadwal salat resmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID instalasi aplikasi, peristiwa penggunaan, diagnostik error, token push (Android)</td><td>Analitik, stabilitas, pengaturan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID iklan (jika diizinkan), alamat IP, interaksi iklan</td><td>Iklan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zona waktu</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya saat membuka Cuaca)</td><td>Prakiraan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Hapus iklan”</td></tr></tbody></table></div>
-<h2>8. Data yang disimpan di perangkat</h2>
+<div class="tbl"><table><thead><tr><th>Layanan</th><th>Yang diterima</th><th>Tujuan</th></tr></thead><tbody><tr><td>Kemenag (Bimas Islam), JAKIM, MUIS, KHEU</td><td>Kode zona</td><td>Jadwal salat resmi</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>ID instalasi aplikasi, peristiwa penggunaan, diagnostik error, token push (Android)</td><td>Analitik, stabilitas, pengaturan, notifikasi</td></tr><tr><td>Google AdMob</td><td>ID iklan (jika diizinkan), alamat IP, interaksi iklan</td><td>Iklan</td></tr><tr><td>Google Time Zone API</td><td>Koordinat lokasi sendiri</td><td>Zona waktu</td></tr><tr><td>OpenWeatherMap</td><td>Koordinat (hanya saat membuka Cuaca)</td><td>Prakiraan cuaca</td></tr><tr><td>Apple App Store / Google Play</td><td>Status pembelian</td><td>Pembelian “Hapus iklan”</td></tr><tr><td>Cloudflare (Workers, D1, Workers AI)</td><td>Kode acak, topik, provinsi, catatan, doa (hanya Doa Bersama)</td><td>Doa Bersama dan pemeriksaan catatan</td></tr></tbody></table></div>
+<h2>8. Doa Bersama (Android)</h2>
+<p>Doa Bersama memungkinkan Anda meminta doa atau mendoakan orang lain tanpa nama. Jika Anda menggunakannya, aplikasi mengirim ke server kami (Cloudflare): kode acak yang dibuat di perangkat (bukan ID iklan atau ID perangkat; server hanya menyimpan nilai hash-nya), topik hajat, negara, provinsi jika Anda memilih untuk menampilkannya, catatan singkat jika Anda menulisnya, serta hajat yang Anda doakan, laporkan, atau sembunyikan. Tidak ada nama, foto, profil, atau lokasi persis yang dikumpulkan. Catatan diperiksa otomatis oleh model AI Cloudflare Workers AI sebelum ditampilkan dan tidak digunakan untuk melatih model. Hajat ditampilkan kepada pengguna lain selama 7 hari. Teks catatan dihapus setelah 30 hari dan data lain setelah 90 hari. Anda dapat menghapus hajat Anda, atau semua data Doa Bersama Anda, di layar Doa Bersama kapan saja. Alamat IP hanya digunakan untuk membatasi penyalahgunaan dan disimpan sebagai nilai hash selama 2 hari.</p>
+<h2>9. Data yang disimpan di perangkat</h2>
 <p>Pengaturan, zona pilihan, jadwal salat yang diunduh, catatan pelacak salat, dan preferensi lain hanya disimpan di perangkat Anda. Semuanya terhapus saat Anda mencopot aplikasi. Kami tidak memiliki server yang menyimpan data ini.</p>
-<h2>9. Pilihan Anda dan penghapusan data</h2>
+<h2>10. Pilihan Anda dan penghapusan data</h2>
 <p>Karena aplikasi tidak memiliki akun, kami tidak dapat menghubungkan data analitik atau error dengan Anda. Anda dapat mematikan izin lokasi, kamera, dan notifikasi, mereset ID iklan, atau mencopot aplikasi kapan saja. Firebase menyimpan data analitik dan error untuk jangka waktu terbatas sesuai aturan retensi Google. Untuk permintaan apa pun terkait data Anda, hubungi kami di <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
-<h2>10. Anak-anak</h2>
+<h2>11. Anak-anak</h2>
 <p>Aplikasi ini cocok untuk umum dan tidak ditujukan untuk anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
-<h2>11. Keamanan</h2>
+<h2>12. Keamanan</h2>
 <p>Semua koneksi jaringan aplikasi menggunakan HTTPS terenkripsi.</p>
-<h2>12. Perubahan kebijakan</h2>
+<h2>13. Perubahan kebijakan</h2>
 <p>Kami dapat memperbarui kebijakan ini saat aplikasi berubah. Tanggal di bagian atas menunjukkan versi terbaru. Tetap menggunakan aplikasi setelah pembaruan berarti Anda menerima kebijakan yang diperbarui.</p>
-<h2>13. Kontak</h2>
+<h2>14. Kontak</h2>
 <p>Pertanyaan tentang kebijakan ini: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
 <footer>© 2026 iOS: <bdi>Jadwal Sholat dan Adzan</bdi> · Android: <bdi>Jadwal Sholat, Adzan &amp; Kiblat</bdi></footer>
 </article>
 <article lang="ar" dir="rtl" data-lang="ar">
-<h1>سياسة الخصوصية</h1><p class="app">iOS: <bdi>مواقيت الصلاة - Waktu Solat</bdi> · Android: <bdi>مواقيت الصلاة والأذان</bdi></p><p class="date">آخر تحديث: 1 ديسمبر 2026</p>
+<h1>سياسة الخصوصية</h1><p class="app">iOS: <bdi>مواقيت الصلاة - Waktu Solat</bdi> · Android: <bdi>مواقيت الصلاة والأذان</bdi></p><p class="date">آخر تحديث: 20 ديسمبر 2026</p>
 <p>توضّح هذه السياسة المعلومات التي يستخدمها تطبيق <b><bdi>مواقيت الصلاة - Waktu Solat</bdi></b> على iOS وتطبيق <b>مواقيت الصلاة والأذان</b> على Android (ويُشار إليهما معًا بـ”التطبيق“)، وسبب استخدامها، ومع من تتم مشاركتها. لا يتطلب التطبيق إنشاء حساب، ولا يطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك.</p>
 <h2>1. الموقع</h2>
 <p>بإذنك، يستخدم التطبيق موقع جهازك لتحديد منطقة الصلاة أو مدينتك، وحساب أوقات الصلاة، وإظهار اتجاه القبلة. يتم تحديد المنطقة وحساب أوقات الصلاة على جهازك.</p>
@@ -225,18 +231,20 @@ document.addEventListener('DOMContentLoaded',function(){
 <h2>6. الشراء داخل التطبيق</h2>
 <p>يمكنك شراء خيار ”إزالة الإعلانات“. تتم معالجة الدفع بالكامل عبر App Store أو Google Play، ولا نستلم بيانات الدفع الخاصة بك أبدًا. يتحقق التطبيق فقط مما إذا كان الشراء مفعّلًا على جهازك.</p>
 <h2>7. خدمات الأطراف الثالثة</h2>
-<div class="tbl"><table><thead><tr><th>الخدمة</th><th>ما تستلمه</th><th>الغرض</th></tr></thead><tbody><tr><td>JAKIM، MUIS، KHEU، Kemenag (Bimas Islam)</td><td>رمز المنطقة</td><td>أوقات الصلاة الرسمية</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>معرّف تثبيت التطبيق، أحداث الاستخدام، تشخيص الأعطال، رمز الإشعارات (Android)</td><td>التحليلات، الاستقرار، الإعدادات، الإشعارات</td></tr><tr><td>Google AdMob</td><td>معرّف الإعلانات (إن سُمح)، عنوان IP، التفاعل مع الإعلانات</td><td>الإعلانات</td></tr><tr><td>Google Time Zone API</td><td>إحداثيات الموقع المخصص</td><td>المنطقة الزمنية</td></tr><tr><td>OpenWeatherMap</td><td>الإحداثيات (فقط عند فتح شاشة الطقس)</td><td>توقعات الطقس</td></tr><tr><td>Apple App Store / Google Play</td><td>حالة الشراء</td><td>شراء ”إزالة الإعلانات“</td></tr></tbody></table></div>
-<h2>8. البيانات المحفوظة على جهازك</h2>
+<div class="tbl"><table><thead><tr><th>الخدمة</th><th>ما تستلمه</th><th>الغرض</th></tr></thead><tbody><tr><td>JAKIM، MUIS، KHEU، Kemenag (Bimas Islam)</td><td>رمز المنطقة</td><td>أوقات الصلاة الرسمية</td></tr><tr><td>Google Firebase (Analytics, Crashlytics, Remote Config, Cloud Messaging)</td><td>معرّف تثبيت التطبيق، أحداث الاستخدام، تشخيص الأعطال، رمز الإشعارات (Android)</td><td>التحليلات، الاستقرار، الإعدادات، الإشعارات</td></tr><tr><td>Google AdMob</td><td>معرّف الإعلانات (إن سُمح)، عنوان IP، التفاعل مع الإعلانات</td><td>الإعلانات</td></tr><tr><td>Google Time Zone API</td><td>إحداثيات الموقع المخصص</td><td>المنطقة الزمنية</td></tr><tr><td>OpenWeatherMap</td><td>الإحداثيات (فقط عند فتح شاشة الطقس)</td><td>توقعات الطقس</td></tr><tr><td>Apple App Store / Google Play</td><td>حالة الشراء</td><td>شراء ”إزالة الإعلانات“</td></tr><tr><td>Cloudflare (Workers, D1, Workers AI)</td><td>رمز عشوائي، الموضوع، الولاية، الملاحظة، الدعاء (الدعاء الجماعي فقط)</td><td>الدعاء الجماعي ومراجعة الملاحظات</td></tr></tbody></table></div>
+<h2>8. الدعاء الجماعي (Doa Bersama، أندرويد)</h2>
+<p>تتيح ميزة الدعاء الجماعي طلب الدعاء أو الدعاء للآخرين دون ذكر الأسماء. عند استخدامها يرسل التطبيق إلى خادمنا (Cloudflare): رمزًا عشوائيًا يُنشأ على جهازك (ليس معرّف الإعلانات ولا معرّف الجهاز، ويحتفظ الخادم بقيمته المجزّأة فقط)، وموضوع الطلب، والبلد، والولاية أو المقاطعة إن اخترت إظهارها، وملاحظة قصيرة إن كتبتها، والطلبات التي دعوت لها أو أبلغت عنها أو أخفيتها. لا تُجمع أسماء أو صور أو ملفات شخصية أو موقع دقيق. تُراجع الملاحظات آليًا بنماذج Cloudflare Workers AI قبل عرضها ولا تُستخدم لتدريب النماذج. تُعرض الطلبات للمستخدمين الآخرين مدة 7 أيام. يُحذف نص الملاحظة بعد 30 يومًا وبقية البيانات بعد 90 يومًا. يمكنك حذف طلباتك أو جميع بيانات الدعاء الجماعي من شاشة الميزة في أي وقت. يُستخدم عنوان IP للحد من إساءة الاستخدام فقط، ويُحفظ بقيمة مجزّأة مدة يومين.</p>
+<h2>9. البيانات المحفوظة على جهازك</h2>
 <p>تُحفظ إعداداتك والمنطقة المختارة وأوقات الصلاة المنزّلة وسجلات متابعة الصلاة وتفضيلاتك الأخرى على جهازك فقط، وتُحذف عند إزالة التطبيق. ليس لدينا خادم يخزّن هذه البيانات.</p>
-<h2>9. خياراتك وحذف البيانات</h2>
+<h2>10. خياراتك وحذف البيانات</h2>
 <p>بما أن التطبيق لا يحتوي على حسابات، فلا يمكننا ربط بيانات التحليلات أو الأعطال بك. يمكنك إيقاف أذونات الموقع والكاميرا والإشعارات، أو إعادة تعيين معرّف الإعلانات، أو إزالة التطبيق في أي وقت. يحتفظ Firebase ببيانات التحليلات والأعطال لفترة محدودة وفق قواعد الاحتفاظ لدى Google. لأي طلب يخص بياناتك، راسلنا على <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a>.</p>
-<h2>10. الأطفال</h2>
+<h2>11. الأطفال</h2>
 <p>التطبيق مناسب لعامة الجمهور وليس موجّهًا للأطفال دون 13 عامًا. لا نجمع عن قصد معلومات شخصية من الأطفال.</p>
-<h2>11. الأمان</h2>
+<h2>12. الأمان</h2>
 <p>جميع اتصالات الشبكة في التطبيق تستخدم HTTPS المشفّر.</p>
-<h2>12. التغييرات على هذه السياسة</h2>
+<h2>13. التغييرات على هذه السياسة</h2>
 <p>قد نحدّث هذه السياسة عند تغيّر التطبيق. يوضح التاريخ في الأعلى أحدث نسخة. استمرارك في استخدام التطبيق بعد التحديث يعني موافقتك على السياسة المحدّثة.</p>
-<h2>13. التواصل</h2>
+<h2>14. التواصل</h2>
 <p>للأسئلة حول هذه السياسة: <a href="mailto:support@hdpsolutions.com">support@hdpsolutions.com</a></p>
 <footer>© 2026 iOS: <bdi>مواقيت الصلاة - Waktu Solat</bdi> · Android: <bdi>مواقيت الصلاة والأذان</bdi></footer>
 </article>
