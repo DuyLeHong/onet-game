@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "events": [
+  {
+   "id": "christmas-2026",
+   "start": "2026-12-18",
+   "end": "2026-12-27",
+   "emoji": "🎄",
+   "colors": [
+    "#C62828",
+    "#2E7D32"
+   ],
+   "titleEn": "Christmas in Korean",
+   "titleVi": "Giáng sinh bằng tiếng Hàn",
+   "subtitleEn": "Build five festive phrases and light up the tree",
+   "subtitleVi": "Ghép 5 câu Giáng sinh để thắp sáng cây thông",
+   "phrases": [
+    {
+     "ko": "메리 크리스마스",
+     "rom": "meri keuriseumaseu",
+     "en": "Merry Christmas",
+     "vi": "Giáng sinh vui vẻ"
+    },
+    {
+     "ko": "즐거운 성탄절 보내세요",
+     "rom": "jeulgeoun seongtanjeol bonaeseyo",
+     "en": "Have a happy Christmas",
+     "vi": "Chúc bạn Giáng sinh vui vẻ"
+    },
+    {
+     "ko": "산타 할아버지",
+     "rom": "santa harabeoji",
+     "en": "Santa Claus",
+     "vi": "Ông già Noel"
+    },
+    {
+     "ko": "눈사람",
+     "rom": "nunsaram",
+     "en": "snowman",
+     "vi": "người tuyết"
+    },
+    {
+     "ko": "선물",
+     "rom": "seonmul",
+     "en": "gift",
+     "vi": "quà tặng"
+    }
+   ]
+  },
+  {
+   "id": "newyear-2027",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "emoji": "🎆",
+   "colors": [
+    "#283593",
+    "#F9A825"
+   ],
+   "titleEn": "Happy New Year 2027",
+   "titleVi": "Chúc mừng năm mới 2027",
+   "subtitleEn": "New Year wishes the way Koreans say them",
+   "subtitleVi": "Lời chúc năm mới như người Hàn vẫn nói",
+   "phrases": [
+    {
+     "ko": "새해 복 많이 받으세요",
+     "rom": "saehae bok mani badeuseyo",
+     "en": "Happy New Year (receive lots of luck)",
+     "vi": "Chúc mừng năm mới (nhận thật nhiều phúc)"
+    },
+    {
+     "ko": "새해",
+     "rom": "saehae",
+     "en": "new year",
+     "vi": "năm mới"
+    },
+    {
+     "ko": "해돋이",
+     "rom": "haedoji",
+     "en": "sunrise",
+     "vi": "bình minh, mặt trời mọc"
+    },
+    {
+     "ko": "소원을 빌어요",
+     "rom": "sowoneul bireoyo",
+     "en": "I make a wish",
+     "vi": "Mình ước một điều"
+    },
+    {
+     "ko": "올해도 잘 부탁해요",
+     "rom": "olhaedo jal butakaeyo",
+     "en": "Let's get on well this year too",
+     "vi": "Năm nay cũng mong được giúp đỡ nhé"
+    }
+   ]
+  },
+  {
+   "id": "seollal-2027",
+   "start": "2027-02-03",
+   "end": "2027-02-11",
+   "emoji": "🧧",
+   "colors": [
+    "#B71C1C",
+    "#FFB300"
+   ],
+   "titleEn": "Seollal: Korean New Year",
+   "titleVi": "Seollal: Tết Hàn Quốc",
+   "subtitleEn": "Rice cake soup, bows and lucky money",
+   "subtitleVi": "Canh bánh gạo, lạy chúc Tết và tiền mừng tuổi",
+   "phrases": [
+    {
+     "ko": "설날",
+     "rom": "seollal",
+     "en": "Lunar New Year",
+     "vi": "Tết Nguyên đán"
+    },
+    {
+     "ko": "새해 복 많이 받으세요",
+     "rom": "saehae bok mani badeuseyo",
+     "en": "Happy New Year (receive lots of luck)",
+     "vi": "Chúc mừng năm mới (nhận thật nhiều phúc)"
+    },
+    {
+     "ko": "떡국",
+     "rom": "tteokguk",
+     "en": "rice cake soup",
+     "vi": "canh bánh gạo"
+    },
+    {
+     "ko": "세배",
+     "rom": "sebae",
+     "en": "New Year's bow",
+     "vi": "lạy chúc Tết"
+    },
+    {
+     "ko": "세뱃돈",
+     "rom": "sebaetdon",
+     "en": "New Year's money",
+     "vi": "tiền mừng tuổi"
+    }
+   ]
+  },
+  {
+   "id": "valentine-2027",
+   "start": "2027-02-12",
+   "end": "2027-02-15",
+   "emoji": "💝",
+   "colors": [
+    "#AD1457",
+    "#F06292"
+   ],
+   "titleEn": "Valentine's Day",
+   "titleVi": "Ngày Valentine",
+   "subtitleEn": "Sweet words in Korean",
+   "subtitleVi": "Những lời ngọt ngào bằng tiếng Hàn",
+   "phrases": [
+    {
+     "ko": "사랑해요",
+     "rom": "saranghaeyo",
+     "en": "I love you",
+     "vi": "Anh yêu em / Em yêu anh"
+    },
+    {
+     "ko": "보고 싶어요",
+     "rom": "bogo sipeoyo",
+     "en": "I miss you",
+     "vi": "Nhớ bạn"
+    },
+    {
+     "ko": "초콜릿",
+     "rom": "chokollit",
+     "en": "chocolate",
+     "vi": "sô-cô-la"
+    },
+    {
+     "ko": "내 마음",
+     "rom": "nae maeum",
+     "en": "my heart",
+     "vi": "trái tim tôi"
+    },
+    {
+     "ko": "항상 고마워요",
+     "rom": "hangsang gomawoyo",
+     "en": "Thank you, always",
+     "vi": "Luôn cảm ơn bạn"
+    }
+   ]
+  },
+  {
+   "id": "chuseok-2027",
+   "start": "2027-09-12",
+   "end": "2027-09-18",
+   "emoji": "🌕",
+   "colors": [
+    "#E65100",
+    "#FFCA28"
+   ],
+   "titleEn": "Chuseok: Korean Thanksgiving",
+   "titleVi": "Chuseok: Trung thu Hàn Quốc",
+   "subtitleEn": "Full moon, songpyeon and family",
+   "subtitleVi": "Trăng rằm, bánh songpyeon và gia đình",
+   "phrases": [
+    {
+     "ko": "추석",
+     "rom": "chuseok",
+     "en": "Chuseok",
+     "vi": "Tết Trung thu Hàn Quốc"
+    },
+    {
+     "ko": "즐거운 추석 보내세요",
+     "rom": "jeulgeoun chuseok bonaeseyo",
+     "en": "Have a happy Chuseok",
+     "vi": "Chúc bạn Chuseok vui vẻ"
+    },
+    {
+     "ko": "송편",
+     "rom": "songpyeon",
+     "en": "half-moon rice cake",
+     "vi": "bánh songpyeon"
+    },
+    {
+     "ko": "보름달",
+     "rom": "boreumdal",
+     "en": "full moon",
+     "vi": "trăng rằm"
+    },
+    {
+     "ko": "가족",
+     "rom": "gajok",
+     "en": "family",
+     "vi": "gia đình"
+    }
+   ]
+  },
+  {
+   "id": "hangulday-2027",
+   "start": "2027-10-07",
+   "end": "2027-10-11",
+   "emoji": "📜",
+   "colors": [
+    "#1565C0",
+    "#26A69A"
+   ],
+   "titleEn": "Hangul Day",
+   "titleVi": "Ngày Hangul",
+   "subtitleEn": "Celebrate the Korean alphabet",
+   "subtitleVi": "Mừng ngày bảng chữ cái tiếng Hàn",
+   "phrases": [
+    {
+     "ko": "한글날",
+     "rom": "hangeullal",
+     "en": "Hangul Day",
+     "vi": "Ngày Hangul"
+    },
+    {
+     "ko": "세종대왕",
+     "rom": "sejongdaewang",
+     "en": "King Sejong the Great",
+     "vi": "Vua Sejong Đại đế"
+    },
+    {
+     "ko": "훈민정음",
+     "rom": "hunminjeongeum",
+     "en": "the original name of Hangul",
+     "vi": "Huấn dân chính âm"
+    },
+    {
+     "ko": "한글",
+     "rom": "hangeul",
+     "en": "Hangul",
+     "vi": "chữ Hangul"
+    },
+    {
+     "ko": "자음과 모음",
+     "rom": "jaeumgwa moeum",
+     "en": "consonants and vowels",
+     "vi": "phụ âm và nguyên âm"
+    }
+   ]
+  }
+ ]
+}
