@@ -1,0 +1,95 @@
+<en-US>
+A smoother, more enjoyable Text Art. This update makes creating your name and word art feel better from start to finish.
+
+Update now and make something beautiful today.
+</en-US>
+<vi>
+Trải nghiệm mượt mà và dễ chịu hơn cùng Chữ nghệ thuật. Bản cập nhật này giúp bạn tạo chữ và tên nghệ thuật thoải mái hơn từ đầu đến cuối.
+
+Cập nhật ngay và tạo một tác phẩm thật đẹp hôm nay.
+</vi>
+<ja-JP>
+より快適になったテキストアート。名前や言葉のアートづくりを、最初から最後まで心地よく楽しめるアップデートです。
+
+今すぐ更新して、素敵な作品を作りましょう。
+</ja-JP>
+<ko-KR>
+더 부드럽고 즐거워진 텍스트 아트. 이름과 글자 아트를 처음부터 끝까지 더욱 편하게 만들 수 있는 업데이트입니다.
+
+지금 업데이트하고 멋진 작품을 만들어 보세요.
+</ko-KR>
+<th>
+Text Art ที่ลื่นไหลและน่าใช้ยิ่งขึ้น อัปเดตนี้ช่วยให้คุณสร้างชื่อและข้อความศิลปะได้อย่างเพลิดเพลินตั้งแต่ต้นจนจบ
+
+อัปเดตเลย แล้วสร้างผลงานสวย ๆ ในวันนี้
+</th>
+<hi-IN>
+Text Art अब और भी सहज और मज़ेदार। इस अपडेट के साथ नाम और शब्दों की कला बनाना शुरू से अंत तक बेहतर अनुभव देता है।
+
+अभी अपडेट करें और आज ही कुछ सुंदर बनाएं।
+</hi-IN>
+<zh-CN>
+更流畅、更愉悦的文字艺术。本次更新让您从头到尾都能更舒心地创作名字和文字作品。
+
+立即更新，今天就创作一幅美丽的作品吧。
+</zh-CN>
+<zh-TW>
+更流暢、更愉悅的文字藝術。這次更新讓您從頭到尾都能更舒心地創作名字和文字作品。
+
+立即更新，今天就創作一幅美麗的作品吧。
+</zh-TW>
+<de-DE>
+Text Art, noch flüssiger und angenehmer. Mit diesem Update macht das Gestalten von Namen und Worten von Anfang bis Ende mehr Freude.
+
+Jetzt aktualisieren und heute etwas Schönes gestalten.
+</de-DE>
+<fr-FR>
+Text Art, plus fluide et plus agréable. Cette mise à jour rend la création de vos noms et textes artistiques encore plus plaisante, du début à la fin.
+
+Mettez à jour et créez quelque chose de beau dès aujourd'hui.
+</fr-FR>
+<es-ES>
+Text Art, más fluida y agradable. Con esta actualización, crear arte con tus nombres y palabras es una experiencia mejor de principio a fin.
+
+Actualiza ya y crea algo bonito hoy mismo.
+</es-ES>
+<es-419>
+Text Art, más fluida y agradable. Con esta actualización, crear arte con tus nombres y palabras es una experiencia mejor de principio a fin.
+
+Actualiza ahora y crea algo bonito hoy mismo.
+</es-419>
+<it-IT>
+Text Art, più fluida e piacevole. Con questo aggiornamento creare nomi e parole artistiche è un'esperienza migliore dall'inizio alla fine.
+
+Aggiorna ora e crea qualcosa di bello oggi stesso.
+</it-IT>
+<pt-BR>
+Text Art, mais fluido e agradável. Com esta atualização, criar arte com nomes e palavras ficou ainda melhor do começo ao fim.
+
+Atualize agora e crie algo lindo hoje mesmo.
+</pt-BR>
+<tr-TR>
+Daha akıcı ve daha keyifli bir Text Art. Bu güncellemeyle isim ve yazı sanatı oluşturmak baştan sona daha güzel bir deneyim.
+
+Hemen güncelle, bugün güzel bir şey yarat.
+</tr-TR>
+<id>
+Text Art yang lebih mulus dan menyenangkan. Pembaruan ini membuat pengalaman berkarya dengan nama dan kata lebih nyaman dari awal sampai akhir.
+
+Perbarui sekarang dan buat karya indah hari ini.
+</id>
+<ms>
+Text Art yang lebih lancar dan menyeronokkan. Kemas kini ini menjadikan pengalaman mencipta seni nama dan kata lebih selesa dari mula hingga akhir.
+
+Kemas kini sekarang dan cipta sesuatu yang indah hari ini.
+</ms>
+<ru-RU>
+Text Art стал ещё удобнее и приятнее. С этим обновлением создавать красивые имена и надписи комфортнее от начала до конца.
+
+Обновите приложение и создайте что-нибудь красивое уже сегодня.
+</ru-RU>
+<ar>
+تجربة أكثر سلاسة ومتعة مع Text Art. يجعل هذا التحديث تصميم الأسماء والكلمات أجمل من البداية إلى النهاية.
+
+حدّث الآن واصنع شيئًا جميلًا اليوم.
+</ar>
