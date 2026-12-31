@@ -1,8 +1,6 @@
 {
   "baseURL" : "https://duylehong.github.io/onet-game/ipic-music/",
-  "templates" : [
-
-  ],
+  "templates" : [],
   "tracks" : [
     {
       "artist" : "Kevin MacLeod",
@@ -21,8 +19,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
-      "bpm" : 89.099999999999994,
+      "beatOffset" : 0.209,
+      "bpm" : 89.1,
       "duration" : 140,
       "file" : "tracks/inc-adeste-fideles-waltz.m4a",
       "id" : "inc-adeste-fideles-waltz",
@@ -36,7 +34,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.39500000000000002,
+      "beatOffset" : 0.395,
       "bpm" : 100,
       "duration" : 142,
       "file" : "tracks/inc-aerosol-of-my-love.m4a",
@@ -51,8 +49,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
-      "bpm" : 89.099999999999994,
+      "beatOffset" : 0.209,
+      "bpm" : 89.1,
       "duration" : 172,
       "file" : "tracks/inc-ahdah.m4a",
       "id" : "inc-ahdah",
@@ -67,7 +65,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.34799999999999998,
+      "beatOffset" : 0.348,
       "bpm" : 123,
       "duration" : 248,
       "file" : "tracks/inc-ascending-the-vale.m4a",
@@ -82,7 +80,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.48799999999999999,
+      "beatOffset" : 0.488,
       "bpm" : 57,
       "duration" : 207,
       "file" : "tracks/inc-at-rest.m4a",
@@ -98,8 +96,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.55700000000000005,
-      "bpm" : 83.400000000000006,
+      "beatOffset" : 0.557,
+      "bpm" : 83.4,
       "duration" : 185,
       "file" : "tracks/inc-autumn-day.m4a",
       "id" : "inc-autumn-day",
@@ -131,7 +129,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.46400000000000002,
+      "beatOffset" : 0.464,
       "bpm" : 125,
       "duration" : 244,
       "file" : "tracks/inc-batty-mcfaddin-slower.m4a",
@@ -146,7 +144,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 161.5,
       "duration" : 187,
       "file" : "tracks/inc-beachfront-celebration.m4a",
@@ -177,8 +175,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
-      "bpm" : 143.59999999999999,
+      "beatOffset" : 0.07,
+      "bpm" : 143.6,
       "duration" : 146,
       "file" : "tracks/inc-blue-ska.m4a",
       "id" : "inc-blue-ska",
@@ -192,8 +190,27 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.30199999999999999,
-      "bpm" : 143.59999999999999,
+      "beatOffset" : 0.209,
+      "bpm" : 103.4,
+      "duration" : 167,
+      "file" : "tracks/inc-bossabossa.m4a",
+      "id" : "inc-bossabossa",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "gentle",
+        "romantic"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "BossaBossa"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.302,
+      "bpm" : 143.6,
       "duration" : 204,
       "file" : "tracks/inc-bushwick-tarantella.m4a",
       "id" : "inc-bushwick-tarantella",
@@ -208,8 +225,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
-      "bpm" : 89.099999999999994,
+      "beatOffset" : 0.07,
+      "bpm" : 89.1,
       "duration" : 204,
       "file" : "tracks/inc-calmant.m4a",
       "id" : "inc-calmant",
@@ -223,7 +240,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.045999999999999999,
+      "beatOffset" : 0.046,
       "bpm" : 80,
       "duration" : 356,
       "file" : "tracks/inc-canon-in-d-major.m4a",
@@ -239,7 +256,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.23200000000000001,
+      "beatOffset" : 0.232,
       "bpm" : 96,
       "duration" : 205,
       "file" : "tracks/inc-carefree.m4a",
@@ -256,7 +273,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.11600000000000001,
+      "beatOffset" : 0.116,
       "bpm" : 117.5,
       "duration" : 189,
       "file" : "tracks/inc-chipper-doodle.m4a",
@@ -271,8 +288,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.16300000000000001,
-      "bpm" : 129.19999999999999,
+      "beatOffset" : 0.163,
+      "bpm" : 129.2,
       "duration" : 172,
       "file" : "tracks/inc-chipper-doodle-v2.m4a",
       "id" : "inc-chipper-doodle-v2",
@@ -286,7 +303,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.55700000000000005,
+      "beatOffset" : 0.557,
       "bpm" : 90,
       "duration" : 187,
       "file" : "tracks/inc-christmas-rap.m4a",
@@ -362,8 +379,27 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.46400000000000002,
-      "bpm" : 92.299999999999997,
+      "beatOffset" : 0.163,
+      "bpm" : 107.7,
+      "duration" : 195,
+      "file" : "tracks/inc-cuban-sandwich.m4a",
+      "id" : "inc-cuban-sandwich",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "happy",
+        "gentle"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Cuban Sandwich"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.464,
+      "bpm" : 92.3,
       "duration" : 247,
       "file" : "tracks/inc-deck-the-halls-a.m4a",
       "id" : "inc-deck-the-halls-a",
@@ -377,7 +413,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.51100000000000001,
+      "beatOffset" : 0.511,
       "bpm" : 180,
       "duration" : 265,
       "file" : "tracks/inc-deck-the-halls-b.m4a",
@@ -392,7 +428,47 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.34799999999999998,
+      "beatOffset" : 0.139,
+      "bpm" : 112.3,
+      "duration" : 89,
+      "file" : "tracks/inc-desert-city.m4a",
+      "id" : "inc-desert-city",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "calm"
+      ],
+      "regions" : [
+        "ar",
+        "tr",
+        "pk"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Desert City"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.07,
+      "bpm" : 103.4,
+      "duration" : 248,
+      "file" : "tracks/inc-dhaka.m4a",
+      "id" : "inc-dhaka",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "calm",
+        "nostalgic"
+      ],
+      "regions" : [
+        "in",
+        "pk"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Dhaka"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.348,
       "bpm" : 115,
       "duration" : 236,
       "file" : "tracks/inc-disco-con-tutti.m4a",
@@ -407,7 +483,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.51100000000000001,
+      "beatOffset" : 0.511,
       "bpm" : 70,
       "duration" : 214,
       "file" : "tracks/inc-dream-culture.m4a",
@@ -423,7 +499,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.11600000000000001,
+      "beatOffset" : 0.116,
       "bpm" : 100,
       "duration" : 204,
       "file" : "tracks/inc-dreamer.m4a",
@@ -439,7 +515,29 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.23200000000000001,
+      "beatOffset" : 0.163,
+      "bpm" : 98,
+      "duration" : 262,
+      "file" : "tracks/inc-eastern-thought.m4a",
+      "id" : "inc-eastern-thought",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "calm"
+      ],
+      "regions" : [
+        "jp",
+        "cn",
+        "vn",
+        "th",
+        "kr"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Eastern Thought"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.232,
       "bpm" : 82,
       "duration" : 126,
       "file" : "tracks/inc-easy-lemon.m4a",
@@ -470,8 +568,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.045999999999999999,
-      "bpm" : 80.700000000000003,
+      "beatOffset" : 0.046,
+      "bpm" : 80.7,
       "duration" : 166,
       "file" : "tracks/inc-electrodoodle.m4a",
       "id" : "inc-electrodoodle",
@@ -485,7 +583,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.30199999999999999,
+      "beatOffset" : 0.302,
       "bpm" : 161.5,
       "duration" : 188,
       "file" : "tracks/inc-enter-the-party.m4a",
@@ -500,7 +598,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.045999999999999999,
+      "beatOffset" : 0.046,
       "bpm" : 120,
       "duration" : 176,
       "file" : "tracks/inc-ether-disco.m4a",
@@ -515,7 +613,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 131,
       "duration" : 225,
       "file" : "tracks/inc-feelin-good.m4a",
@@ -531,7 +629,26 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
+      "beatOffset" : 0.232,
+      "bpm" : 70,
+      "duration" : 116,
+      "file" : "tracks/inc-finding-movement.m4a",
+      "id" : "inc-finding-movement",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "gentle",
+        "romantic"
+      ],
+      "regions" : [
+        "jp"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Finding Movement"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.07,
       "bpm" : 122,
       "duration" : 67,
       "file" : "tracks/inc-fluffing-a-duck.m4a",
@@ -547,7 +664,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.34799999999999998,
+      "beatOffset" : 0.348,
       "bpm" : 144,
       "duration" : 250,
       "file" : "tracks/inc-flying-kerfuffle.m4a",
@@ -562,8 +679,27 @@
     },
     {
       "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.302,
+      "bpm" : 124,
+      "duration" : 147,
+      "file" : "tracks/inc-four-beers-polka.m4a",
+      "id" : "inc-four-beers-polka",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "upbeat",
+        "birthday"
+      ],
+      "regions" : [
+        "de"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Four Beers' Polka"
+    },
+    {
+      "artist" : "Kevin MacLeod",
       "beatOffset" : 0,
-      "bpm" : 86.099999999999994,
+      "bpm" : 86.1,
       "duration" : 210,
       "file" : "tracks/inc-friday-morning.m4a",
       "id" : "inc-friday-morning",
@@ -577,7 +713,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.092999999999999999,
+      "beatOffset" : 0.093,
       "bpm" : 101,
       "duration" : 201,
       "file" : "tracks/inc-funkorama.m4a",
@@ -592,7 +728,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.11600000000000001,
+      "beatOffset" : 0.116,
       "bpm" : 82,
       "duration" : 149,
       "file" : "tracks/inc-gaslamp-funworks.m4a",
@@ -607,7 +743,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.39500000000000002,
+      "beatOffset" : 0.395,
       "bpm" : 124,
       "duration" : 195,
       "file" : "tracks/inc-grand-dark-waltz-trio-allegro.m4a",
@@ -637,7 +773,27 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.60399999999999998,
+      "beatOffset" : 0.65,
+      "bpm" : 89.1,
+      "duration" : 114,
+      "file" : "tracks/inc-guzheng-city.m4a",
+      "id" : "inc-guzheng-city",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "happy",
+        "festive"
+      ],
+      "regions" : [
+        "cn",
+        "vn"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Guzheng City"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.604,
       "bpm" : 77,
       "duration" : 187,
       "file" : "tracks/inc-gymnopedie-no-1.m4a",
@@ -652,7 +808,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.69699999999999995,
+      "beatOffset" : 0.697,
       "bpm" : 77,
       "duration" : 159,
       "file" : "tracks/inc-gymnopedie-no-2.m4a",
@@ -669,8 +825,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.48799999999999999,
-      "bpm" : 73.799999999999997,
+      "beatOffset" : 0.488,
+      "bpm" : 73.8,
       "duration" : 80,
       "file" : "tracks/inc-happy-alley.m4a",
       "id" : "inc-happy-alley",
@@ -684,8 +840,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.41799999999999998,
-      "bpm" : 80.700000000000003,
+      "beatOffset" : 0.418,
+      "bpm" : 80.7,
       "duration" : 302,
       "file" : "tracks/inc-happy-bee.m4a",
       "id" : "inc-happy-bee",
@@ -700,7 +856,7 @@
     {
       "artist" : "Kevin MacLeod",
       "beatOffset" : 0.372,
-      "bpm" : 129.19999999999999,
+      "bpm" : 129.2,
       "duration" : 172,
       "file" : "tracks/inc-heart-of-nowhere.m4a",
       "id" : "inc-heart-of-nowhere",
@@ -730,7 +886,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.39500000000000002,
+      "beatOffset" : 0.395,
       "bpm" : 96,
       "duration" : 190,
       "file" : "tracks/inc-how-it-begins.m4a",
@@ -745,7 +901,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.48799999999999999,
+      "beatOffset" : 0.488,
       "bpm" : 120,
       "duration" : 286,
       "file" : "tracks/inc-inspired.m4a",
@@ -761,7 +917,45 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.30199999999999999,
+      "beatOffset" : 0.232,
+      "bpm" : 82,
+      "duration" : 164,
+      "file" : "tracks/inc-ishikari-lore.m4a",
+      "id" : "inc-ishikari-lore",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "nostalgic",
+        "calm"
+      ],
+      "regions" : [
+        "jp"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Ishikari Lore"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.534,
+      "bpm" : 107.7,
+      "duration" : 249,
+      "file" : "tracks/inc-jalandhar.m4a",
+      "id" : "inc-jalandhar",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "upbeat"
+      ],
+      "regions" : [
+        "in",
+        "pk"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Jalandhar"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.302,
       "bpm" : 146,
       "duration" : 118,
       "file" : "tracks/inc-jaunty-gumption.m4a",
@@ -776,7 +970,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.57999999999999996,
+      "beatOffset" : 0.58,
       "bpm" : 90,
       "duration" : 142,
       "file" : "tracks/inc-jingle-bells.m4a",
@@ -807,7 +1001,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.27900000000000003,
+      "beatOffset" : 0.279,
       "bpm" : 128,
       "duration" : 193,
       "file" : "tracks/inc-lobby-time.m4a",
@@ -822,7 +1016,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.41799999999999998,
+      "beatOffset" : 0.418,
       "bpm" : 123,
       "duration" : 165,
       "file" : "tracks/inc-local-forecast.m4a",
@@ -838,7 +1032,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 123,
       "duration" : 146,
       "file" : "tracks/inc-long-road-ahead.m4a",
@@ -853,7 +1047,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 123,
       "duration" : 104,
       "file" : "tracks/inc-long-road-ahead-b.m4a",
@@ -868,8 +1062,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.32500000000000001,
-      "bpm" : 99.400000000000006,
+      "beatOffset" : 0.325,
+      "bpm" : 99.4,
       "duration" : 192,
       "file" : "tracks/inc-mana-two-part-3.m4a",
       "id" : "inc-mana-two-part-3",
@@ -883,7 +1077,26 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.27900000000000003,
+      "beatOffset" : 0.023,
+      "bpm" : 191,
+      "duration" : 215,
+      "file" : "tracks/inc-meanwhile-in-bavaria.m4a",
+      "id" : "inc-meanwhile-in-bavaria",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "playful",
+        "festive"
+      ],
+      "regions" : [
+        "de"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Meanwhile in Bavaria"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.279,
       "bpm" : 132,
       "duration" : 120,
       "file" : "tracks/inc-merry-go.m4a",
@@ -898,7 +1111,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.32500000000000001,
+      "beatOffset" : 0.325,
       "bpm" : 119,
       "duration" : 131,
       "file" : "tracks/inc-merry-go-slower.m4a",
@@ -913,7 +1126,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 160,
       "duration" : 204,
       "file" : "tracks/inc-mining-by-moonlight.m4a",
@@ -944,7 +1157,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.13900000000000001,
+      "beatOffset" : 0.139,
       "bpm" : 136,
       "duration" : 150,
       "file" : "tracks/inc-monster-promenade.m4a",
@@ -957,6 +1170,26 @@
       ],
       "sourceURL" : "https://incompetech.com",
       "title" : "Monster Promenade"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.163,
+      "bpm" : 107.7,
+      "duration" : 211,
+      "file" : "tracks/inc-naraina.m4a",
+      "id" : "inc-naraina",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "upbeat",
+        "festive"
+      ],
+      "regions" : [
+        "in",
+        "pk"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Naraina"
     },
     {
       "artist" : "Kevin MacLeod",
@@ -976,7 +1209,45 @@
     {
       "artist" : "Kevin MacLeod",
       "beatOffset" : 0,
-      "bpm" : 129.19999999999999,
+      "bpm" : 95.7,
+      "duration" : 167,
+      "file" : "tracks/inc-no-frills-salsa.m4a",
+      "id" : "inc-no-frills-salsa",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "upbeat",
+        "happy"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "No Frills Salsa"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.093,
+      "bpm" : 120,
+      "duration" : 181,
+      "file" : "tracks/inc-notanico-merengue.m4a",
+      "id" : "inc-notanico-merengue",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "upbeat",
+        "birthday"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Notanico Merengue"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0,
+      "bpm" : 129.2,
       "duration" : 101,
       "file" : "tracks/inc-on-the-shore.m4a",
       "id" : "inc-on-the-shore",
@@ -1006,7 +1277,26 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.32500000000000001,
+      "beatOffset" : 0.302,
+      "bpm" : 124,
+      "duration" : 159,
+      "file" : "tracks/inc-peppy-pepe.m4a",
+      "id" : "inc-peppy-pepe",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "happy",
+        "birthday"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Peppy Pepe"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.325,
       "bpm" : 86,
       "duration" : 161,
       "file" : "tracks/inc-petulant-march.m4a",
@@ -1021,7 +1311,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
+      "beatOffset" : 0.07,
       "bpm" : 116,
       "duration" : 236,
       "file" : "tracks/inc-pinball-spring.m4a",
@@ -1036,7 +1326,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.34799999999999998,
+      "beatOffset" : 0.348,
       "bpm" : 124,
       "duration" : 248,
       "file" : "tracks/inc-pookatori-and-friends.m4a",
@@ -1051,7 +1341,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.41799999999999998,
+      "beatOffset" : 0.418,
       "bpm" : 117.5,
       "duration" : 149,
       "file" : "tracks/inc-quirky-dog.m4a",
@@ -1081,7 +1371,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.092999999999999999,
+      "beatOffset" : 0.093,
       "bpm" : 85,
       "duration" : 222,
       "file" : "tracks/inc-rains-will-fall.m4a",
@@ -1096,7 +1386,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
+      "beatOffset" : 0.209,
       "bpm" : 122,
       "duration" : 268,
       "file" : "tracks/inc-raving-energy.m4a",
@@ -1111,7 +1401,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.045999999999999999,
+      "beatOffset" : 0.046,
       "bpm" : 134,
       "duration" : 244,
       "file" : "tracks/inc-raving-energy-faster.m4a",
@@ -1126,7 +1416,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.11600000000000001,
+      "beatOffset" : 0.116,
       "bpm" : 57,
       "duration" : 205,
       "file" : "tracks/inc-ripples.m4a",
@@ -1136,13 +1426,16 @@
       "moods" : [
         "festive"
       ],
+      "regions" : [
+        "jp"
+      ],
       "sourceURL" : "https://incompetech.com",
       "title" : "Ripples"
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.34799999999999998,
-      "bpm" : 99.400000000000006,
+      "beatOffset" : 0.348,
+      "bpm" : 99.4,
       "duration" : 172,
       "file" : "tracks/inc-rumination.m4a",
       "id" : "inc-rumination",
@@ -1156,7 +1449,25 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.41799999999999998,
+      "beatOffset" : 0.07,
+      "bpm" : 95,
+      "duration" : 250,
+      "file" : "tracks/inc-samba-isobel.m4a",
+      "id" : "inc-samba-isobel",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "happy"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Samba Isobel"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.418,
       "bpm" : 117.5,
       "duration" : 132,
       "file" : "tracks/inc-second-coming-no-percussion.m4a",
@@ -1171,8 +1482,47 @@
     },
     {
       "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.348,
+      "bpm" : 83.4,
+      "duration" : 94,
+      "file" : "tracks/inc-senbazuru.m4a",
+      "id" : "inc-senbazuru",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "calm",
+        "gentle"
+      ],
+      "regions" : [
+        "jp"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Senbazuru"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.372,
+      "bpm" : 130,
+      "duration" : 151,
+      "file" : "tracks/inc-shenyang.m4a",
+      "id" : "inc-shenyang",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "happy",
+        "festive"
+      ],
+      "regions" : [
+        "cn",
+        "vn"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Shenyang"
+    },
+    {
+      "artist" : "Kevin MacLeod",
       "beatOffset" : 0.255,
-      "bpm" : 172.30000000000001,
+      "bpm" : 172.3,
       "duration" : 131,
       "file" : "tracks/inc-silent-night.m4a",
       "id" : "inc-silent-night",
@@ -1187,8 +1537,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
-      "bpm" : 80.700000000000003,
+      "beatOffset" : 0.209,
+      "bpm" : 80.7,
       "duration" : 75,
       "file" : "tracks/inc-silly-fun.m4a",
       "id" : "inc-silly-fun",
@@ -1202,8 +1552,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
-      "bpm" : 143.59999999999999,
+      "beatOffset" : 0.07,
+      "bpm" : 143.6,
       "duration" : 134,
       "file" : "tracks/inc-super-friendly.m4a",
       "id" : "inc-super-friendly",
@@ -1217,7 +1567,46 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
+      "beatOffset" : 0.139,
+      "bpm" : 129.2,
+      "duration" : 159,
+      "file" : "tracks/inc-tabuk.m4a",
+      "id" : "inc-tabuk",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "epic",
+        "festive"
+      ],
+      "regions" : [
+        "ar",
+        "tr",
+        "pk"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Tabuk"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.046,
+      "bpm" : 127,
+      "duration" : 182,
+      "file" : "tracks/inc-tango-de-manzana.m4a",
+      "id" : "inc-tango-de-manzana",
+      "license" : "CC BY 4.0",
+      "licenseURL" : "https://creativecommons.org/licenses/by/4.0/",
+      "moods" : [
+        "romantic"
+      ],
+      "regions" : [
+        "latam"
+      ],
+      "sourceURL" : "https://incompetech.com",
+      "title" : "Tango de Manzana"
+    },
+    {
+      "artist" : "Kevin MacLeod",
+      "beatOffset" : 0.209,
       "bpm" : 107.7,
       "duration" : 184,
       "file" : "tracks/inc-the-parting.m4a",
@@ -1232,7 +1621,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.16300000000000001,
+      "beatOffset" : 0.163,
       "bpm" : 93,
       "duration" : 198,
       "file" : "tracks/inc-there-is-romance.m4a",
@@ -1248,7 +1637,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.070000000000000007,
+      "beatOffset" : 0.07,
       "bpm" : 123,
       "duration" : 109,
       "file" : "tracks/inc-touching-moments-four-melody.m4a",
@@ -1263,8 +1652,8 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.20899999999999999,
-      "bpm" : 103.40000000000001,
+      "beatOffset" : 0.209,
+      "bpm" : 103.4,
       "duration" : 174,
       "file" : "tracks/inc-touching-moments-two-higher.m4a",
       "id" : "inc-touching-moments-two-higher",
@@ -1278,7 +1667,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.23200000000000001,
+      "beatOffset" : 0.232,
       "bpm" : 120,
       "duration" : 192,
       "file" : "tracks/inc-two-finger-johnny.m4a",
@@ -1293,7 +1682,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.27900000000000003,
+      "beatOffset" : 0.279,
       "bpm" : 92,
       "duration" : 220,
       "file" : "tracks/inc-wallpaper.m4a",
@@ -1309,7 +1698,7 @@
     },
     {
       "artist" : "Kevin MacLeod",
-      "beatOffset" : 0.23200000000000001,
+      "beatOffset" : 0.232,
       "bpm" : 161.5,
       "duration" : 138,
       "file" : "tracks/inc-we-wish-you-a-merry-christmas.m4a",
