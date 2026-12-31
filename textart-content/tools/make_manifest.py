@@ -9,7 +9,7 @@ def add(kind, id, file, **k):
     v = 1 if not o else o["version"] + (o["sha256"] != sha)
     items.append(dict(id=id, kind=kind, file=file, bytes=len(b), sha256=sha, version=v, **k))
 names = lambda d: sorted(f for f in os.listdir(f"{root}/{d}") if not f.startswith("."))
-order = "tet love lunar_hans lunar_hant seollal scene birthday christmas eid diwali".split()
+order = "tet love lunar_hans lunar_hant seollal scene birthday christmas eid diwali ramadan eid_fitr songkran".split()
 for p in order:
     d = json.load(open(f"{root}/packs/{p}.json")); add("templates", "pack_" + p, f"packs/{p}.json", occasion=p, locales=d["locales"], count=len(d["templates"]))
 for f in names("words"): add("words", "words_" + f[:-5], "words/" + f, locales=[f[:-5]])

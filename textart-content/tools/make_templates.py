@@ -181,6 +181,64 @@ pack("scene", {}, [], flat2([
  pic("silk_gold", "red_seal", 240, 0), pic("kraft", "ink_brush", 250, 0, "portrait"), pic("chalkboard", "ink_brush", 250, 0, "square", D("frame", "FFFFFF", 960, op=.8), fill=["FFFFFF"]), pic("grass", "fx_carved", 250, 0, fill=["1E3A0E"]),
  pic("bokeh_blue", "metal_silver", 230, 0, "story"), pic("wood_dark", "fx_fire", 230, 60, "portrait"),
 ]), premium=(5, 12, 14, 17, 21, 30))
+# The packs of app version 2.4. "eid" stays as it is for the versions before.
+RAMADAN = {"ram": EID["ram"],
+ "mub": w("Ramadan Mubarak", "Ramadan Mubarak", "Ramadan Mubarak", "Καλό Ραμαζάνι", "Ramadán Mubarak", "Ramadan Moubarak", "רמדאן מובארכ", "रमज़ान मुबारक", "Selamat Berpuasa", "Ramadan Mubarak", "ラマダン・ムバラク", "라마단 무바라크", "Selamat Berpuasa", "Ramadan Mubarak", "Рамадан мубарак", "รอมฎอนมุบาร็อก", "Hoş Geldin Ramazan", "斋月快乐", "齋月快樂", "رمضان مبارك"),
+ "iftar": w("You're Invited to Iftar", "Mời Bạn Dự Tiệc Iftar", "Einladung zum Iftar", "Πρόσκληση για ιφτάρ", "Te Invitamos al Iftar", "Invitation à l'iftar", "הזמנה לאיפטאר", "इफ़्तार की दावत", "Undangan Buka Puasa Bersama", "Invito all'iftar", "イフタールへのご招待", "이프타르에 초대합니다", "Jemputan Berbuka Puasa", "Convite para o Iftar", "Приглашение на ифтар", "ขอเชิญร่วมละศีลอด", "İftara Davetlisiniz", "诚邀共进开斋饭", "誠邀共進開齋飯", "دعوة إفطار"),
+ "wish": w("A Blessed and Peaceful Month", "Một Tháng An Lành", "Einen gesegneten Monat", "Ευλογημένος μήνας", "Un mes de paz y bendiciones", "Un mois béni", "חודש מבורך", "बरकतों का महीना", "Bulan Penuh Berkah", "Un mese di pace", "祝福に満ちたひと月を", "축복 가득한 한 달", "Bulan Penuh Keberkatan", "Um mês de paz e bênçãos", "Благословенного месяца", "เดือนแห่งความเมตตา", "Bereketli Bir Ay", "平安吉祥的一个月", "平安吉祥的一個月", "كل عام وأنتم بخير"),
+}
+pack("ramadan", RAMADAN, ["ar", "id", "ms", "tr"], flat2([
+ ("story", I("girih_navy"), A("eidgarland", 1080, -720), T("$ram", "gold_3d", 180, -130, 0, 920), N("neon_gold", 96, 110), A("mosque", 960, 610)),
+ ("square", I("girih_emerald"), A("medallion", 1040), T("$ram", "gold_3d", 140, -40, 0, 640), N("neon_gold", 72, 130, 0, 560)),
+ ("portrait", Gr("0B2536", "1D4E63"), A("arch", 1240, 10), A("fanous", 330, -170), T("$mub", "metal_gold", 130, 160, 0, 640), N("royal", 76, 330, 0, 620)),
+ ("story", Gr("120B2E", "3A1F63", "C0567A"), A("eidgarland", 1080, -720), A("crescent", 430, -250), T("$mub", "gold_3d", 170, 130, 0, 920), N("neon_gold", 96, 330), A("mosque", 900, 680, op=.95)),
+ ("square", I("night_moon"), A("fanous", 420, 170, -300), T("$ram", "metal_gold", 150, -260, 0, 920), T("$wish", "ink_brush", 58, 130, 190, 540, fill=["FFF3D0"]), N("neon_gold", 80, 290, 190, 540)),
+ ("portrait", I("silk_white"), corners(390, 525, 260), A("dates", 620, 340), T("$iftar", "metal_gold", 120, -230, 0, 820), N("rose_gold", 84, 10, 0, 760)),
+ ("story", I("girih_emerald"), A("arch", 1500, 0), A("crescent", 330, -330), T("$ram", "gold_3d", 150, -20, 0, 760), T("$wish", "ink_brush", 58, 210, 0, 720, fill=["FFE9A8"]), N("neon_gold", 84, 400, 0, 720)),
+ ("square", Gr("FFF6E3", "F3D7A0"), A("eidgarland", 1060, -330), T("$mub", "ocean", 140, 20, 0, 940, fill=["176B53", "0B3B2D"]), N("red_seal", 80, 190, 0, 800, fill=["B07C1B"]), A("dates", 360, 390)),
+ ("portrait", I("marble_black"), A("medallion", 860, -190), A("fanous", 380, -190), T("$ram", "metal_gold", 150, 360, 0, 940), N("neon_gold", 80, 520)),
+ ("wallpaper", I("galaxy"), A("eidgarland", 1290, -1090), A("crescent", 720, -430), T("$ram", "gold_3d", 200, 220, 0, 1100), N("neon_gold", 110, 500), A("mosque", 1240, 1020)),
+ ("square", I("bokeh_gold"), A("crescent", 600, -180), T("$mub", "gold_3d", 130, 260, 0, 920), N("neon_gold", 80, 420)),
+ ("story", I("wood_dark"), A("fanous", 540, 430, -230), A("fanous", 380, 540, 260), T("$ram", "fx_carved", 190, -480, 0, 940, effect="gold"), N("neon_gold", 104, -230)),
+]), premium=(7, 10))
+FITR = {"eid": EID["eid"],
+ "fitr": w("Happy Eid al-Fitr", "Chúc Mừng Eid al-Fitr", "Frohes Zuckerfest", "Καλό Μπαϊράμι", "Feliz Eid al-Fitr", "Bonne fête de l'Aïd", "עיד אל-פיטר שמח", "ईद-उल-फ़ित्र मुबारक", "Selamat Hari Raya Idulfitri", "Buon Eid al-Fitr", "イード・アル＝フィトルおめでとう", "즐거운 이드 알피트르", "Selamat Hari Raya Aidilfitri", "Feliz Eid al-Fitr", "С праздником Ураза-байрам", "สุขสันต์วันอีดิลฟิฏริ", "Ramazan Bayramınız Kutlu Olsun", "开斋节快乐", "開齋節快樂", "عيد فطر سعيد"),
+ "wish": w("Joy and Peace to You and Yours", "An Vui Cho Cả Gia Đình", "Freude und Frieden für alle", "Χαρά και ειρήνη σε όλους", "Paz y alegría para todos", "Joie et paix à tous", "שמחה ושלום לכולם", "सबको ख़ुशियाँ मिलें", "Mohon Maaf Lahir dan Batin", "Gioia e pace a tutti", "皆さまに喜びと平和を", "모두에게 기쁨과 평화를", "Maaf Zahir dan Batin", "Alegria e paz para todos", "Радости и мира вашему дому", "ขอให้ทุกคนมีความสุข", "Nice Bayramlara", "阖家幸福平安", "闔家幸福平安", "كل عام وأنتم بخير"),
+}
+pack("eid_fitr", FITR, ["ar", "id", "ms", "tr"], flat2([
+ ("square", I("girih_navy"), A("medallion", 1040), T("$eid", "gold_3d", 150, -40, 0, 640), N("neon_gold", 74, 140, 0, 560)),
+ ("story", I("girih_emerald"), A("eidgarland", 1080, -720), A("crescent", 400, -270), T("$eid", "gold_3d", 180, 40, 0, 920), T("$wish", "neon_gold", 60, 200, 0, 900), N("sticker_white", 92, 330), A("mosque", 900, 720)),
+ ("portrait", Gr("E9F7D8", "B7DE8C"), A("ketupat", 640, -270), T("$fitr", "sticker_white", 120, 210, 0, 920, fill=["1B8A48", "0E5A30"]), T("$wish", "ink_brush", 58, 370, 0, 880, fill=["2F6A22"]), N("red_seal", 84, 510)),
+ ("square", Gr("0F5A50", "17907A"), A("ketupat", 420, -260, -330), A("ketupat", 360, 300, 350, flip=True), T("$eid", "gold_3d", 150, 20, 0, 940), N("royal", 84, 200, 0, 640)),
+ ("story", Gr("2A1454", "6B2E8C", "E0637A"), A("eidgarland", 1080, -720), A("fanous", 400, -260), T("$fitr", "gold_3d", 160, 130, 0, 940), N("neon_gold", 96, 320), A("mosque", 900, 720, op=.95)),
+ ("portrait", I("silk_white"), corners(390, 525, 280), A("crescent", 360, -270), T("$eid", "metal_gold", 170, 60, 0, 840), T("$wish", "ink_brush", 58, 230, 0, 780, fill=["7A5A1E"]), N("rose_gold", 88, 380, 0, 760)),
+ ("square", I("bokeh_gold"), A("arch", 1040, 0), T("$eid", "metal_gold", 120, 10, 0, 520), N("neon_gold", 66, 190, 0, 500), A("crescent", 220, -210)),
+ ("portrait", I("silk_gold"), A("medallion", 1000, -120), A("mosque", 440, -250), T("$eid", "gold_3d", 110, 20, 0, 540), N("neon_gold", 66, 145, 0, 440), T("$wish", "red_seal", 64, 540, 0, 900)),
+ ("story", I("night_moon"), A("mosque", 1060, 640), T("$fitr", "metal_silver", 170, -160, 0, 940), N("neon_blue", 100, 60)),
+ ("square", I("fireworks"), T("$eid", "neon_gold", 190, -40, 0, 940), N("royal", 100, 180), T("$wish", "neon_gold", 54, 350, 0, 900)),
+ ("wallpaper", I("girih_navy"), A("eidgarland", 1290, -1090), A("arch", 1900, 130), A("crescent", 460, -260), T("$eid", "metal_gold", 200, 140, 0, 960), N("neon_gold", 110, 420, 0, 900), A("mosque", 760, 790)),
+ ("square", Gr("FFE3EC", "FFC9A8"), A("bunting", 1060, -430), A("gift", 340, 330, -320), A("gift_blue", 300, 350, 330), T("$eid", "candy", 180, -110, 0, 940), N("sticker_white", 110, 90)),
+]), premium=(8, 11))
+SONGKRAN = {
+ "s": w("Happy Songkran", "Chúc Mừng Songkran", "Frohes Songkran", "Καλό Σονγκράν", "Feliz Songkran", "Joyeux Songkran", "סונגקראן שמח", "हैप्पी सोंगक्रान", "Selamat Songkran", "Buon Songkran", "ハッピー・ソンクラーン", "해피 송끄란", "Selamat Songkran", "Feliz Songkran", "С праздником Сонгкран", "สุขสันต์วันสงกรานต์", "Mutlu Songkran", "泼水节快乐", "潑水節快樂", "سونغكران سعيد"),
+ "ny": w("Happy Thai New Year", "Chúc Mừng Năm Mới Thái Lan", "Frohes thailändisches Neujahr", "Καλή ταϊλανδική χρονιά", "Feliz Año Nuevo Tailandés", "Bonne année thaïlandaise", "שנה תאילנדית טובה", "थाई नव वर्ष मुबारक", "Selamat Tahun Baru Thailand", "Buon Capodanno thailandese", "タイのお正月おめでとう", "태국 새해 복 많이 받으세요", "Selamat Tahun Baru Thai", "Feliz Ano Novo Tailandês", "С тайским Новым годом", "สวัสดีปีใหม่ไทย", "Tayland Yeni Yılı Kutlu Olsun", "泰国新年快乐", "泰國新年快樂", "سنة تايلاندية سعيدة"),
+ "wet": w("Stay Cool, Get Wet!", "Té Nước Thật Vui!", "Nass und glücklich!", "Μπουγέλο και χαρά!", "¡Agua y alegría!", "Place aux éclaboussures !", "נרטבים ונהנים!", "भीगो और मस्ती करो!", "Basah-basahan Seru!", "Acqua e allegria!", "水かけを楽しもう！", "시원하게 물놀이!", "Basah dan Ceria!", "Água e alegria!", "Обливайся и радуйся!", "สาดน้ำให้ชุ่มฉ่ำ", "Islan ve Eğlen!", "尽情泼水！", "盡情潑水！", "ماء ومرح!"),
+ "wish": w("Health, Joy and Good Fortune", "Sức Khỏe, Niềm Vui, May Mắn", "Gesundheit, Freude und Glück", "Υγεία, χαρά και τύχη", "Salud, alegría y fortuna", "Santé, joie et bonheur", "בריאות, שמחה ומזל", "सेहत, ख़ुशी और सौभाग्य", "Sehat, Bahagia, dan Beruntung", "Salute, gioia e fortuna", "健康と幸せと幸運を", "건강과 기쁨과 행운을", "Sihat, Gembira dan Bertuah", "Saúde, alegria e sorte", "Здоровья, радости и удачи", "สุขกายสบายใจ ร่ำรวยตลอดปี", "Sağlık, Neşe ve Şans", "健康 喜乐 好运", "健康 喜樂 好運", "صحة وفرح وحظ سعيد"),
+}
+pack("songkran", SONGKRAN, ["th"], flat2([
+ ("square", I("splash_blue"), A("splash", 1060, -20), T("$s", "sticker_white", 150, -70, 0, 560, fill=["FF5F8F", "F4511E"]), N("ocean", 84, 90, 0, 460), A("elephant", 330, 360, 340)),
+ ("story", I("splash_blue"), A("elephant", 780, 420), T("$s", "retro_yellow", 180, -430, 0, 940), T("$wet", "sticker_white", 80, -210, 0, 860, fill=["1565C0", "0D47A1"]), N("candy", 110, -50)),
+ ("portrait", I("thai_gold"), corners(0, 0, 1) if False else [A("kanok", 420, -465, -330), A("kanok", 420, -465, 330, rot=90), A("kanok", 420, 465, 330, rot=180), A("kanok", 420, 465, -330, rot=270)], A("bowl", 480, -210), T("$ny", "retro_yellow", 130, 160, 0, 820), N("sticker_white", 90, 330, 0, 640)),
+ ("square", Gr("FFF3B0", "FFC857"), A("malai", 560, -90, -280), T("$s", "classic_red", 130, -120, 230, 560), N("candy", 88, 90, 230, 520), T("$wish", "ink_brush", 58, 420, 0, 940, fill=["8E1016"])),
+ ("story", Gr("FF8A3D", "FF5F8F", "7C4DFF"), A("splash", 1060, -180), T("$wet", "blue_block", 140, -190, 0, 600), A("watergun", 640, 500), N("sticker_white", 120, 270)),
+ ("portrait", Gr("BDF1FF", "FFF3C9"), A("chedi", 700, 260), T("$s", "orange_slab", 160, -440, 0, 940), N("ocean", 100, -260)),
+ ("square", I("pool"), T("$s", "retro_yellow", 170, -290, 0, 940), A("watergun", 460, 200, -260), A("watergun", 460, 200, 260, flip=True), N("sticker_white", 110, -90)),
+ ("story", I("thai_gold"), A("malai", 780, -360), T("$ny", "retro_yellow", 160, 270, 0, 920), T("$wish", "neon_gold", 66, 450, 0, 900), N("sticker_white", 110, 630)),
+ ("portrait", I("sand_wave"), T("$s", "retro_yellow", 170, -440, 0, 940), N("sticker_white", 110, -260), A("elephant", 560, 170)),
+ ("square", I("silk_gold"), A("bowl", 560, 190), T("$ny", "classic_red", 130, -350, 0, 900), N("sticker_white", 96, -190, 0, 760)),
+ ("wallpaper", I("splash_blue"), A("splash", 1240, -420), T("$s", "sticker_white", 180, -480, 0, 680, fill=["FF5F8F", "F4511E"]), N("ocean", 100, -260, 0, 560), A("elephant", 960, 640)),
+ ("story", Gr("E3F9FF", "7FD6F5"), A("malai", 420, -640, -270), A("malai", 420, -640, 270), T("$s", "rainbow", 180, -190, 0, 940), T("$wish", "ink_brush", 68, 10, 0, 900, fill=["0D47A1"]), N("candy", 120, 170), A("bowl", 640, 560)),
+]), premium=(8, 11))
 n = 0
 for k, p in packs.items(): json.dump(p, open(f"{OUT}/{k}.json", "w"), ensure_ascii=False, separators=(",", ":")); n += len(p["templates"]); print(k, len(p["templates"]), end="; ")
 print("total", n)

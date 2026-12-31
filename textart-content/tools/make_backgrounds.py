@@ -260,7 +260,42 @@ def lacquer():
     h = noise(321, 2.0) * 10; img = ramp(noise(322, 3) * .7 + .15 + .2 * (1 - Y / H), ["6E0A0C", "9E1214", "C21E1B", "D8322A"]) * np.clip(light(h, .3, -2.2, .9), .7, 1.25)[..., None]
     fl = ss(.72, .78, noise(323, 1.5, lo=12)); g = ramp(noise(324, 1.4), ["8F5F12", "E7B742", "FFEDB0"]); edge = ss(.22, .5, np.hypot((U - .5) / 1.0, (V - .89) / 1.6)); return grain(mix(img, g, (fl * edge * .95)[..., None]) * vignette(.38)[..., None], .008)
 
-ALL = dict(sand_ripples=sand_ripples, sand_wave=sand_wave, wood_dark=wood_dark, wood_light=wood_light, sky_blue=sky_blue, sky_sunset=sky_sunset, night_moon=night_moon, galaxy=galaxy, bokeh_gold=bokeh_gold, bokeh_pink=bokeh_pink, bokeh_blue=bokeh_blue, bokeh_xmas=bokeh_xmas, candles=candles, pool=pool, sea=sea, marble_white=marble_white, marble_black=marble_black, slate=slate, concrete=concrete, brick=brick, snow=snow, glass_rain=glass_rain, silk_red=silk_red, silk_gold=silk_gold, silk_white=silk_white, kraft=kraft, chalkboard=chalkboard, leaves_green=leaves_green, leaves_autumn=leaves_autumn, petals_rose=petals_rose, petals_sakura=petals_sakura, grass=grass, fireworks=fireworks, lacquer=lacquer)
+def girih(ground, metal, seed, cells=3.0):
+    """Eight-pointed stars and crosses in raised metal over a dark ground, lit from above."""
+    s = W / cells; x = (X / s) % 1 - .5; y = ((Y - H / 2) / s) % 1 - .5; x2 = ((X / s) + .5) % 1 - .5; y2 = (((Y - H / 2) / s) + .5) % 1 - .5
+    def star(a, b, r): return np.minimum(np.maximum(np.abs(a), np.abs(b)), (np.abs(a) + np.abs(b)) / 2 ** .5) - r
+    d = np.minimum(np.abs(star(x, y, .3535)), np.minimum(np.abs(star(x, y, .20)), np.abs(star(x2, y2, .105)))) * s
+    line = ss(5.5, 3.5, d); h = blur(np.sqrt(np.clip(1 - (d / 7) ** 2, 0, 1)), 1.0) * 6
+    l, spec = light(h, .55, -2.2, .7, .55, 24)
+    base = ramp(norm(noise(seed, 2.4)) * .5 + .25, ground) * (1 - .22 * ss(16, 0, d))[..., None] * (1 + .16 * (star(x, y, .20) < 0))[..., None]
+    gold = ramp(np.clip(noise(seed + 1, 1.8) * .7 + .15, 0, 1), metal) * np.clip(l, .45, 1.5)[..., None] + spec[..., None] * col("FFF3C8")
+    glow = np.exp(-((U - .5) ** 2 / .16 + (V - .42) ** 2 / .09))[..., None]
+    out = mix(base * (.72 + .75 * glow), gold * (.62 + .38 * glow), line[..., None] * .85); return grain(out * vignette(.42)[..., None], .008)
+def girih_emerald(): return girih(["06281F", "0B4333", "125C45"], ["8F5F12", "D9A83C", "F7DF9A"], 401)
+def girih_navy(): return girih(["081427", "10254A", "1B3A68"], ["8F5F12", "D9A83C", "F7DF9A"], 411)
+def splash_blue():
+    """Clear water with light nets, drops and spray along the edges."""
+    c = np.abs(blur(noise(421, 2.6, lo=2, hi=16), 5) - .5) * 2; net = ss(.16, .0, c) ** 2 * .55 + ss(.12, 0, np.abs(blur(noise(422, 2.0, lo=3, hi=22), 4) - .5) * 2) ** 2 * .3
+    out = ramp(np.clip(V * .85 + (noise(423, 3) - .5) * .3, 0, 1), ["BDF1FF", "62D2F3", "2BB1E6", "1689CF"]) + (net * (.35 + .65 * V))[..., None] * .5
+    r = rng(424); h = np.zeros((H, W), np.float32); im = Image.new("L", (W, H)); d = ImageDraw.Draw(im)
+    for _ in range(330):
+        e = r.random(); x = r.random() * W; y = r.random() * H; edge = min(x, W - x) / W
+        if edge > .2 and .16 < y / H < .84 and e > .1: continue
+        q = r.uniform(4, 30) * (1.25 if edge < .12 else .8); d.ellipse([x - q, y - q * r.uniform(1, 1.25), x + q, y + q], fill=255)
+    m = np.asarray(im, np.float32) / 255; dist = nd.distance_transform_edt(m > .5); h = np.sqrt(np.clip(dist, 0, 26)) * 4.2; h = blur(h, 1.2)
+    l, spec = light(h, .35, -2.2, .7, 1.0, 50); inside = blur(m, 1.0); sh = np.roll(blur(m, 5), (7, 5), (0, 1)) * (1 - inside)
+    out = out * (1 - .3 * sh)[..., None]; out = mix(out, np.clip(out * np.clip(l, .6, 1.4)[..., None] + .10, 0, 1) + spec[..., None], inside[..., None]); return grain(out, .006)
+def thai_gold():
+    """Rows of four-petalled flowers in lozenges, like gilded temple walls."""
+    s = W / 6; a = ((X / s + Y / s) / 2) % 1 - .5; b = ((X / s - Y / s) / 2) % 1 - .5
+    r = np.hypot(a, b); t = np.arctan2(b, a); petal = r - (.17 + .13 * np.abs(np.cos(2 * t)) ** .7); core = r - .075; edge = .5 - np.maximum(np.abs(a), np.abs(b))
+    k = s * 1.41; f = np.maximum(ss(1.5, -1.5, petal * k), ss(5, 3, edge * k)); cut = ss(3, 1, np.abs(core) * k) + ss(2.5, 1, np.minimum(np.abs(a), np.abs(b)) * k) * (r < .24) * (r > .1)
+    h = blur(np.clip(-petal * k, 0, 9), 1.2) * f + ss(5, 0, edge * k) * 5; l, spec = light(h, .5, -2.2, .7, .5, 26)
+    base = ramp(norm(noise(431, 2.2)) * .5 + .25, ["4E0509", "7E0D12", "A3161A"]); gold = ramp(np.clip(noise(432, 1.6) * .8 + .1, 0, 1), ["8F5F12", "D9A83C", "F9E3A0"]) * np.clip(l, .4, 1.5)[..., None] + spec[..., None] * col("FFF3C8")
+    glow = np.exp(-((U - .5) ** 2 / .14 + (V - .45) ** 2 / .08))[..., None]; m = np.clip(f - np.clip(cut, 0, 1) * .75, 0, 1)[..., None]
+    out = mix(base * (.8 + .5 * glow), gold, m * (.62 - .34 * glow)); return grain(out * vignette(.4)[..., None], .008)
+
+ALL = dict(sand_ripples=sand_ripples, sand_wave=sand_wave, wood_dark=wood_dark, wood_light=wood_light, sky_blue=sky_blue, sky_sunset=sky_sunset, night_moon=night_moon, galaxy=galaxy, bokeh_gold=bokeh_gold, bokeh_pink=bokeh_pink, bokeh_blue=bokeh_blue, bokeh_xmas=bokeh_xmas, candles=candles, pool=pool, sea=sea, marble_white=marble_white, marble_black=marble_black, slate=slate, concrete=concrete, brick=brick, snow=snow, glass_rain=glass_rain, silk_red=silk_red, silk_gold=silk_gold, silk_white=silk_white, kraft=kraft, chalkboard=chalkboard, leaves_green=leaves_green, leaves_autumn=leaves_autumn, petals_rose=petals_rose, petals_sakura=petals_sakura, grass=grass, fireworks=fireworks, lacquer=lacquer, girih_emerald=girih_emerald, girih_navy=girih_navy, splash_blue=splash_blue, thai_gold=thai_gold)
 if __name__ == "__main__":
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)
     for n in sys.argv[2:] or ALL: save(out, n, ALL[n]()); print(n, os.path.getsize(f"{out}/{n}.webp") // 1024, "KB", flush=True)

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-31",
  "baseURL": "https://duylehong.github.io/onet-game/textart-fonts/",
  "fonts": [
   {
@@ -130,6 +130,61 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "alkalami",
+   "family": "Alkalami",
+   "postscriptName": "Alkalami-Regular",
+   "file": "fonts/alkalami/alkalami.ttf",
+   "bytes": 145540,
+   "sha256": "4410dfc591b918dd4360b0252b079855a8a00250de363c8c0163b29ddfc56434",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/alkalami/OFL.txt",
+   "copyright": "Copyright (c) SIL International, 2015-2023",
+   "fontVersion": "Version 3.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/alkalami",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "alyamama",
+   "family": "Alyamama",
+   "postscriptName": "Alyamama-Light",
+   "file": "fonts/alyamama/alyamama.ttf",
+   "bytes": 220572,
+   "sha256": "f09eb4ad2eaf1b0a7c990cb9b3b7658414405804d74775269fdddc25efdb1883",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic",
+    "greek"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/alyamama/OFL.txt",
+   "copyright": "Copyright 2025 The Alyamama Project Authors (https://github.com/Mestaratype/AlYamama)",
+   "fontVersion": "Version 1.213",
+   "source": "https://github.com/google/fonts/tree/main/ofl/alyamama",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "amaticsc",
    "family": "Amatic SC",
    "postscriptName": "AmaticSC-Regular",
@@ -257,6 +312,37 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "anuphan",
+   "family": "Anuphan",
+   "postscriptName": "Anuphan-Regular",
+   "file": "fonts/anuphan/anuphan.ttf",
+   "bytes": 231712,
+   "sha256": "7ec47ebcaa9d6459d974691cbb42fae52e1449478a607b071bfaf3ccdb433ce4",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/anuphan/OFL.txt",
+   "copyright": "Copyright 2019 The Anuphan Project Authors (https://github.com/cadsondemak/Anuphan)",
+   "fontVersion": "Version 3.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/anuphan",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "archivoblack",
    "family": "Archivo Black",
    "postscriptName": "ArchivoBlack-Regular",
@@ -306,6 +392,70 @@
    "copyright": "Copyright 2015-2021 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10.",
    "fontVersion": "Version 1.003",
    "source": "https://github.com/google/fonts/tree/main/ofl/arefruqaa",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "athiti",
+   "family": "Athiti",
+   "postscriptName": "Athiti-Regular",
+   "file": "fonts/athiti/athiti.ttf",
+   "bytes": 186712,
+   "sha256": "666f5474258cbffd537b494e2d6a441ee849778e2175a4e222d4d625c6efe0e5",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/athiti/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.033",
+   "source": "https://github.com/google/fonts/tree/main/ofl/athiti",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "badeendisplay",
+   "family": "Badeen Display",
+   "postscriptName": "BadeenDisplay-Regular",
+   "file": "fonts/badeendisplay/badeendisplay.ttf",
+   "bytes": 78908,
+   "sha256": "274805b3ee44f9b45a99bdcecf25cd44944c0a81f6cf8086b5cf30d00e860537",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/badeendisplay/OFL.txt",
+   "copyright": "Copyright 2024 The Badeen Project Authors (https://github.com/haniadnansd/Badeen-Display)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.8.4.7-5d5b)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/badeendisplay",
    "preview": "فن الخط العربي"
   },
   {
@@ -363,6 +513,39 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "baijamjuree",
+   "family": "Bai Jamjuree",
+   "postscriptName": "BaiJamjuree-Regular",
+   "file": "fonts/baijamjuree/baijamjuree.ttf",
+   "bytes": 82112,
+   "sha256": "72b5a30cb78966823eb326c09b9004b0d03b4bddcdfcfd1b8cdbffb6c414547d",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/baijamjuree/OFL.txt",
+   "copyright": "Copyright 2018 Bai Jamjuree (https://github.com/cadsondemak/Bai-Jamjuree)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/baijamjuree",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "baloo2",
    "family": "Baloo 2",
    "postscriptName": "Baloo2-Regular",
@@ -394,6 +577,39 @@
    "fontVersion": "Version 1.700",
    "source": "https://github.com/google/fonts/tree/main/ofl/baloo2",
    "preview": "कला अक्षर नमस्ते"
+  },
+  {
+   "id": "baloobhaijaan2",
+   "family": "Baloo Bhaijaan 2",
+   "postscriptName": "BalooBhaijaan2-Regular",
+   "file": "fonts/baloobhaijaan2/baloobhaijaan2.ttf",
+   "bytes": 285508,
+   "sha256": "3e9f07fbc796c0ddcb3e6e0aa26f9c86741d9f5b7f5cb72f4ed3c06e55a19336",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/baloobhaijaan2/OFL.txt",
+   "copyright": "Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+   "fontVersion": "Version 1.701",
+   "source": "https://github.com/google/fonts/tree/main/ofl/baloobhaijaan2",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "bangers",
@@ -454,6 +670,39 @@
    "fontVersion": "Version 2.000",
    "source": "https://github.com/google/fonts/tree/main/ofl/bebasneue",
    "preview": "Text Art"
+  },
+  {
+   "id": "beiruti",
+   "family": "Beiruti",
+   "postscriptName": "Beiruti-Regular",
+   "file": "fonts/beiruti/beiruti.ttf",
+   "bytes": 678740,
+   "sha256": "c31f26b93e90ac916757de63c060370c5382457f85d50f64f930b96e5477f222",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/beiruti/OFL.txt",
+   "copyright": "Copyright 2024 The Beiruti Project Authors (https://github.com/googlefonts/beiruti)",
+   "fontVersion": "Version 1.41",
+   "source": "https://github.com/google/fonts/tree/main/ofl/beiruti",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "bellefair",
@@ -518,6 +767,39 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "bizudpgothicbold",
+   "family": "BIZ UDPGothic Bold",
+   "postscriptName": "BIZUDPGothic-Bold",
+   "file": "fonts/bizudpgothicbold/bizudpgothicbold.ttf",
+   "bytes": 4640596,
+   "sha256": "30eba52fc837e8b62c97d4b82e6706583149fb7294e3712dd71a655eaea80a90",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "japanese",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ja"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/bizudpgothicbold/OFL.txt",
+   "copyright": "Copyright 2022 The BIZ UDGothic Project Authors (https://github.com/googlefonts/morisawa-biz-ud-gothic)",
+   "fontVersion": "Version 1.051",
+   "source": "https://github.com/google/fonts/tree/main/ofl/bizudpgothic",
+   "preview": "アート文字 あい 書道"
+  },
+  {
    "id": "blackhansans",
    "family": "Black Han Sans",
    "postscriptName": "BlackHanSans-Regular",
@@ -539,6 +821,68 @@
    "fontVersion": "Version 1.001",
    "source": "https://github.com/google/fonts/tree/main/ofl/blackhansans",
    "preview": "예쁜 글씨 사랑"
+  },
+  {
+   "id": "blaka",
+   "family": "Blaka",
+   "postscriptName": "Blaka-Regular",
+   "file": "fonts/blaka/blaka.ttf",
+   "bytes": 58104,
+   "sha256": "5cd0ff67dcfbc371c6450afffe10f6e7027ffada0c31f436beb8865e57b781a3",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/blaka/OFL.txt",
+   "copyright": "Copyright 2019 The Blaka Project Authors (https://github.com/Gue3bara/Blaka)",
+   "fontVersion": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/blaka",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "blakahollow",
+   "family": "Blaka Hollow",
+   "postscriptName": "BlakaHollow-Regular",
+   "file": "fonts/blakahollow/blakahollow.ttf",
+   "bytes": 73852,
+   "sha256": "59cb30824e6023d454b4b44038cf44cdc9a4ad67f9795171c646c98ceb2bd542",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/blakahollow/OFL.txt",
+   "copyright": "Copyright 2019 The Blaka Project Authors (https://github.com/Gue3bara/Blaka)",
+   "fontVersion": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/blakahollow",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "bungee",
@@ -823,6 +1167,39 @@
    "preview": "ศิลปะตัวอักษร"
   },
   {
+   "id": "chakrapetchbold",
+   "family": "Chakra Petch Bold",
+   "postscriptName": "ChakraPetch-Bold",
+   "file": "fonts/chakrapetchbold/chakrapetchbold.ttf",
+   "bytes": 78384,
+   "sha256": "65fbf76d95651697275e19db4d717c0e95a789ddd3476478b05292104db278a0",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/chakrapetchbold/OFL.txt",
+   "copyright": "Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/chakrapetch",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "changa",
    "family": "Changa",
    "postscriptName": "Changa-Regular",
@@ -887,6 +1264,39 @@
    "preview": "ศิลปะตัวอักษร"
   },
   {
+   "id": "charmbold",
+   "family": "Charm Bold",
+   "postscriptName": "Charm-Bold",
+   "file": "fonts/charmbold/charmbold.ttf",
+   "bytes": 139104,
+   "sha256": "6e1fa92fda7ab74fcce8ed5d7a9de10a0fb43d777590e8ef9f6931da6e932481",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/charmbold/OFL.txt",
+   "copyright": "Copyright 2018 The Charm Project Authors (https://github.com/cadsondemak/charm)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/charm",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "charmonman",
    "family": "Charmonman",
    "postscriptName": "Charmonman-Regular",
@@ -914,6 +1324,39 @@
    "category": "calligraphy",
    "license": "OFL-1.1",
    "licenseFile": "fonts/charmonman/OFL.txt",
+   "copyright": "Copyright 2018 The Charmonman Project Authors (https://github.com/cadsondemak/Charmonman)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/charmonman",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "charmonmanbold",
+   "family": "Charmonman Bold",
+   "postscriptName": "Charmonman-Bold",
+   "file": "fonts/charmonmanbold/charmonmanbold.ttf",
+   "bytes": 117384,
+   "sha256": "8bf4f82298997010662de35cec504c0504456e51d3d9a9a6b4f3788e4b04abee",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/charmonmanbold/OFL.txt",
    "copyright": "Copyright 2018 The Charmonman Project Authors (https://github.com/cadsondemak/Charmonman)",
    "fontVersion": "Version 1.000; ttfautohint (v1.6)",
    "source": "https://github.com/google/fonts/tree/main/ofl/charmonman",
@@ -1501,6 +1944,37 @@
    "preview": "אמנות האותיות"
   },
   {
+   "id": "fustat",
+   "family": "Fustat",
+   "postscriptName": "Fustat-Regular",
+   "file": "fonts/fustat/fustat.ttf",
+   "bytes": 172620,
+   "sha256": "ba09d90e6180e79334aadd42ea1ed0e97a405fadcd34412c1d02a6b8f679d402",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/fustat/OFL.txt",
+   "copyright": "Copyright 2022 The Fustat Project Authors (https://github.com/Kief-Type-Foundry/Fustat)",
+   "fontVersion": "Version 1.010",
+   "source": "https://github.com/google/fonts/tree/main/ofl/fustat",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "gaegu",
    "family": "Gaegu",
    "postscriptName": "Gaegu-Regular",
@@ -1555,6 +2029,76 @@
    "fontVersion": "Version 1.0 ",
    "source": "https://github.com/google/fonts/tree/main/ofl/gfsdidot",
    "preview": "Chữ Nghệ Thuật"
+  },
+  {
+   "id": "googlesans",
+   "family": "Google Sans",
+   "postscriptName": "GoogleSans-Regular",
+   "file": "fonts/googlesans/googlesans.ttf",
+   "bytes": 4974940,
+   "sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai",
+    "devanagari",
+    "arabic",
+    "hebrew",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/googlesans/OFL.txt",
+   "copyright": "Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)",
+   "fontVersion": "Version 14.000;[08f2ac800]",
+   "source": "https://github.com/google/fonts/tree/main/ofl/googlesans",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "googlesansthailoopless",
+   "family": "Google Sans Thai Loopless",
+   "postscriptName": "GoogleSansThaiLoopless-Regular",
+   "file": "fonts/googlesansthailoopless/googlesansthailoopless.ttf",
+   "bytes": 222180,
+   "sha256": "09f70cbb3847c1904194bb2bd74a6542e725438f6aa3b0b7aa598f7e67194ae9",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/googlesansthailoopless/OFL.txt",
+   "copyright": "Copyright 2026 The Google Sans Project Authors (https://github.com/googlefonts/googlesans-thai-loopless)",
+   "fontVersion": "Version 2.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless",
+   "preview": "ศิลปะตัวอักษร"
   },
   {
    "id": "gotu",
@@ -1645,6 +2189,29 @@
    "preview": "예쁜 글씨 사랑"
   },
   {
+   "id": "gulzar",
+   "family": "Gulzar",
+   "postscriptName": "Gulzar-Regular",
+   "file": "fonts/gulzar/gulzar.ttf",
+   "bytes": 963496,
+   "sha256": "246337973ac64e8b70fe611405dcf32a395a8885c4497dc45dbc4975d3ac0831",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/gulzar/OFL.txt",
+   "copyright": "Copyright 2021 The Gulzar Project Authors (http://github.com/googlefonts/gulzar/)",
+   "fontVersion": "Version 1.000;[7b34f74]; ttfautohint (v1.8.4)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/gulzar",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "hachimarupop",
    "family": "Hachi Maru Pop",
    "postscriptName": "HachiMaruPop-Regular",
@@ -1667,6 +2234,29 @@
    "fontVersion": "Version 1.300",
    "source": "https://github.com/google/fonts/tree/main/ofl/hachimarupop",
    "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "harmattan",
+   "family": "Harmattan",
+   "postscriptName": "Harmattan-Regular",
+   "file": "fonts/harmattan/harmattan.ttf",
+   "bytes": 573500,
+   "sha256": "5fbaafc51ad21663729b168afaff5f28d3e3087f1fc736ada32d7cd99674c0e0",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/harmattan/OFL.txt",
+   "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team;\n\nCopyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com),\nwith the Reserved Font Name \"Fouta\".\n\nCopyright (c) 2004-2025, SIL Global (https://www.sil.org),\nwith Reserved Font Names 'Andika' and 'SIL'.\n\nCopyright (c) 2014-2025, SIL Global (https://www.sil.org/).\nwith Reserved Font Names \"Harmattan\" and \"SIL\".",
+   "fontVersion": "Version 4.400",
+   "source": "https://github.com/google/fonts/tree/main/ofl/harmattan",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "heebo",
@@ -1698,6 +2288,40 @@
    "fontVersion": "Version 3.100",
    "source": "https://github.com/google/fonts/tree/main/ofl/heebo",
    "preview": "אמנות האותיות"
+  },
+  {
+   "id": "hinamincho",
+   "family": "Hina Mincho",
+   "postscriptName": "HinaMincho-Regular",
+   "file": "fonts/hinamincho/hinamincho.ttf",
+   "bytes": 6451924,
+   "sha256": "8395fafa0c2721b4b5c274031e1336fea0f703d908b175ee21f8ba2f1ad566a0",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/hinamincho/OFL.txt",
+   "copyright": "Copyright 2020 The Hina Mincho Project Authors (https://github.com/satsuyako/Hina-Mincho)",
+   "fontVersion": "Version 1.100",
+   "source": "https://github.com/google/fonts/tree/main/ofl/hinamincho",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "hind",
@@ -1753,6 +2377,76 @@
    "fontVersion": "Version 1.012",
    "source": "https://github.com/google/fonts/tree/main/ofl/iansui",
    "preview": "藝術字設計 愛"
+  },
+  {
+   "id": "ibmplexsansjpbold",
+   "family": "IBM Plex Sans JP Bold",
+   "postscriptName": "IBMPlexSansJP-Bold",
+   "file": "fonts/ibmplexsansjpbold/ibmplexsansjpbold.ttf",
+   "bytes": 2391376,
+   "sha256": "bd8a98b9b55c9ea3f0fa1ed094c15981788cc9a41b0357f4453014fd1d44da19",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/ibmplexsansjpbold/OFL.txt",
+   "copyright": "Copyright 2018 IBM Corp. All rights reserved.",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsansjp",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "ibmplexsansthai",
+   "family": "IBM Plex Sans Thai",
+   "postscriptName": "IBMPlexSansThai-Regular",
+   "file": "fonts/ibmplexsansthai/ibmplexsansthai.ttf",
+   "bytes": 116004,
+   "sha256": "eee061d1bac39be40f9bb94498898cd1894f5d3d9a2f0ee6cbd48a6bd03d052b",
+   "scripts": [
+    "latin",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/ibmplexsansthai/OFL.txt",
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "fontVersion": "Version 1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsansthai",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "ibmplexsansthailooped",
+   "family": "IBM Plex Sans Thai Looped",
+   "postscriptName": "IBMPlexSansThaiLooped-Regular",
+   "file": "fonts/ibmplexsansthailooped/ibmplexsansthailooped.ttf",
+   "bytes": 125080,
+   "sha256": "6d7910d13a7a9e33872d5501fd81a71f84ee532f729bfb72c6ffa94d1f13009e",
+   "scripts": [
+    "latin",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/ibmplexsansthailooped/OFL.txt",
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "fontVersion": "Version 1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsansthailooped",
+   "preview": "ศิลปะตัวอักษร"
   },
   {
    "id": "indieflower",
@@ -1819,6 +2513,29 @@
    "preview": "ศิลปะตัวอักษร"
   },
   {
+   "id": "jomhuria",
+   "family": "Jomhuria",
+   "postscriptName": "Jomhuria-Regular",
+   "file": "fonts/jomhuria/jomhuria.ttf",
+   "bytes": 172276,
+   "sha256": "17b4b0453acdaafb940a8be8acccc968713e223e5d03942347f6562ca3b1dec3",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/jomhuria/OFL.txt",
+   "copyright": "Copyright 2015 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015 Lasse Fister (lasse@graphicore.de). Copyright 2015 Sorkin Type Co (www.sorkintype.com). Copyright 2010-2015 Khaled Hosny (khaledhosny@eglug.org).",
+   "fontVersion": "Version 1.0010",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jomhuria",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "jua",
    "family": "Jua",
    "postscriptName": "Jua-Regular",
@@ -1840,6 +2557,168 @@
    "fontVersion": "Version 1.001",
    "source": "https://github.com/google/fonts/tree/main/ofl/jua",
    "preview": "예쁜 글씨 사랑"
+  },
+  {
+   "id": "k2d",
+   "family": "K2D",
+   "postscriptName": "K2D-Regular",
+   "file": "fonts/k2d/k2d.ttf",
+   "bytes": 96144,
+   "sha256": "bfab1193b93b9200455119c968f0ccac24b68d2408d26a8123a4c3c01fb11821",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/k2d/OFL.txt",
+   "copyright": "Copyright 2018 The K2D Project Authors (https://github.com/cadsondemak/K2D)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/k2d",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "k2dextrabold",
+   "family": "K2D ExtraBold",
+   "postscriptName": "K2D-ExtraBold",
+   "file": "fonts/k2dextrabold/k2dextrabold.ttf",
+   "bytes": 96764,
+   "sha256": "46aa84ed5ffa8f7c1e156ddff85441ebbc1913b8aa3349bf3cd722e7b97df761",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/k2dextrabold/OFL.txt",
+   "copyright": "Copyright 2018 The K2D Project Authors (https://github.com/cadsondemak/K2D)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/k2d",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "kaiseidecolbold",
+   "family": "Kaisei Decol Bold",
+   "postscriptName": "KaiseiDecol-Bold",
+   "file": "fonts/kaiseidecolbold/kaiseidecolbold.ttf",
+   "bytes": 4286896,
+   "sha256": "0e3a6da5145fdbba32cfb1c806812d95457506e1698f5d61e8f834fb847f0d6f",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kaiseidecolbold/OFL.txt",
+   "copyright": "Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)",
+   "fontVersion": "Version 5.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kaiseidecol",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "kaiseiharunoumi",
+   "family": "Kaisei HarunoUmi",
+   "postscriptName": "KaiseiHarunoUmi-Regular",
+   "file": "fonts/kaiseiharunoumi/kaiseiharunoumi.ttf",
+   "bytes": 4571780,
+   "sha256": "176e2dac3ffb1659dd85c90666a3ee19d2bb4fce8a8a2315fe630625ac5ab6a7",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kaiseiharunoumi/OFL.txt",
+   "copyright": "Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)",
+   "fontVersion": "Version 5.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kaiseiharunoumi",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "kaiseioptibold",
+   "family": "Kaisei Opti Bold",
+   "postscriptName": "KaiseiOpti-Bold",
+   "file": "fonts/kaiseioptibold/kaiseioptibold.ttf",
+   "bytes": 4287516,
+   "sha256": "48e0a6e35903eeaea2b9559ac62cbe83dac701b2c9355c7cff8927722c965acc",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kaiseioptibold/OFL.txt",
+   "copyright": "Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)",
+   "fontVersion": "Version 5.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kaiseiopti",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "kaiseitokuminextrabold",
+   "family": "Kaisei Tokumin ExtraBold",
+   "postscriptName": "KaiseiTokumin-ExtraBold",
+   "file": "fonts/kaiseitokuminextrabold/kaiseitokuminextrabold.ttf",
+   "bytes": 4564000,
+   "sha256": "bf44bb3e23cc703bfb19111833f78e651998d0a2b1863eff9e88cecb38a8bc53",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kaiseitokuminextrabold/OFL.txt",
+   "copyright": "Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)",
+   "fontVersion": "Version 5.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kaiseitokumin",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "kalam",
@@ -1906,6 +2785,39 @@
    "preview": "ศิลปะตัวอักษร"
   },
   {
+   "id": "kanitblack",
+   "family": "Kanit Black",
+   "postscriptName": "Kanit-Black",
+   "file": "fonts/kanitblack/kanitblack.ttf",
+   "bytes": 176856,
+   "sha256": "5d290c2cc9926764bd782aa6abc47a8f55bd64641d0afb56e115ee522698ee7e",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kanitblack/OFL.txt",
+   "copyright": "Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit)",
+   "fontVersion": "Version 2.000; ttfautohint (v1.8.3)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kanit",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "karantina",
    "family": "Karantina",
    "postscriptName": "Karantina-Regular",
@@ -1927,6 +2839,37 @@
    "fontVersion": "Version 1.000; ttfautohint (v1.8.3)",
    "source": "https://github.com/google/fonts/tree/main/ofl/karantina",
    "preview": "אמנות האותיות"
+  },
+  {
+   "id": "katibeh",
+   "family": "Katibeh",
+   "postscriptName": "Katibeh-Regular",
+   "file": "fonts/katibeh/katibeh.ttf",
+   "bytes": 189124,
+   "sha256": "334eeadb58eb442734fe7dea87412cbbd8c3fd00294252723aadf19a850cf11f",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/katibeh/OFL.txt",
+   "copyright": "Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar).",
+   "fontVersion": "Version 1.0010g",
+   "source": "https://github.com/google/fonts/tree/main/ofl/katibeh",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "kaushanscript",
@@ -1989,6 +2932,54 @@
    "preview": "कला अक्षर नमस्ते"
   },
   {
+   "id": "kiwimarumedium",
+   "family": "Kiwi Maru Medium",
+   "postscriptName": "KiwiMaru-Medium",
+   "file": "fonts/kiwimarumedium/kiwimarumedium.ttf",
+   "bytes": 5123612,
+   "sha256": "b2659f300a7d48c3f29eb273ffc5e1b26cc416ac8c37ff6bb2f3e43c2f4d235a",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kiwimarumedium/OFL.txt",
+   "copyright": "Copyright 2020 The Kiwi Maru Project Authors (https://github.com/Kiwi-KawagotoKajiru/Kiwi-Maru)",
+   "fontVersion": "Version 1.100",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kiwimaru",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "kleeonesemibold",
+   "family": "Klee One SemiBold",
+   "postscriptName": "KleeOne-SemiBold",
+   "file": "fonts/kleeonesemibold/kleeonesemibold.ttf",
+   "bytes": 8905128,
+   "sha256": "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "handwriting",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kleeonesemibold/OFL.txt",
+   "copyright": "Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)",
+   "fontVersion": "Version 1.100",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kleeone",
+   "preview": "アート文字 あい 書道"
+  },
+  {
    "id": "kodchasan",
    "family": "Kodchasan",
    "postscriptName": "Kodchasan-Regular",
@@ -2020,6 +3011,105 @@
    "fontVersion": "Version 1.000; ttfautohint (v1.6)",
    "source": "https://github.com/google/fonts/tree/main/ofl/kodchasan",
    "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "koho",
+   "family": "KoHo",
+   "postscriptName": "KoHo-Regular",
+   "file": "fonts/koho/koho.ttf",
+   "bytes": 96176,
+   "sha256": "d9dfeb7f627c7ce3ed9437c8130504daf2644ece5f54a27b9f7930dbdd45ad30",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/koho/OFL.txt",
+   "copyright": "Copyright 2018 The KoHo Project Authors (https://github.com/cadsondemak/Koho)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/koho",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "krub",
+   "family": "Krub",
+   "postscriptName": "Krub-Regular",
+   "file": "fonts/krub/krub.ttf",
+   "bytes": 89912,
+   "sha256": "24e5c4084ee9e878d54e70bfe5fceccf3ae46fd4aae73a794c04df4091f5e69d",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/krub/OFL.txt",
+   "copyright": "Copyright 2018 The Krub Project Authors (https://github.com/cadsondemak/Krub)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/krub",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "kufam",
+   "family": "Kufam",
+   "postscriptName": "Kufam-Regular",
+   "file": "fonts/kufam/kufam.ttf",
+   "bytes": 428544,
+   "sha256": "f17a89b518c833de289598d0662bb9a07d09cc7d75b7079a15f1305f624bbcda",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/kufam/OFL.txt",
+   "copyright": "Copyright 2019 The Kufam Project Authors (https://github.com/originaltype/kufam)",
+   "fontVersion": "Version 1.301; ttfautohint (v1.8.3)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/kufam",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "kurale",
@@ -2087,6 +3177,29 @@
    "preview": "فن الخط العربي"
   },
   {
+   "id": "lateef",
+   "family": "Lateef",
+   "postscriptName": "Lateef-Regular",
+   "file": "fonts/lateef/lateef.ttf",
+   "bytes": 241092,
+   "sha256": "fcbd9e0227a4d7238880defa5fd74c012d69351150709e559a8577446145c2fc",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/lateef/OFL.txt",
+   "copyright": "Copyright (c) 1994-2025 SIL Global.",
+   "fontVersion": "Version 4.400",
+   "source": "https://github.com/google/fonts/tree/main/ofl/lateef",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "lemonada",
    "family": "Lemonada",
    "postscriptName": "Lemonada-Regular",
@@ -2118,6 +3231,38 @@
    "fontVersion": "Version 4.005",
    "source": "https://github.com/google/fonts/tree/main/ofl/lemonada",
    "preview": "فن الخط العربي"
+  },
+  {
+   "id": "lineseedjpextrabold",
+   "family": "LINE Seed JP ExtraBold",
+   "postscriptName": "LINESeedJP-ExtraBold",
+   "file": "fonts/lineseedjpextrabold/lineseedjpextrabold.ttf",
+   "bytes": 3594196,
+   "sha256": "649849e9e6881be25ac7bf5b02e9ea8d98e1dbfdffc5416784319731969e48ab",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/lineseedjpextrabold/OFL.txt",
+   "copyright": "© LY Corporation",
+   "fontVersion": "Version 1.016",
+   "source": "https://github.com/google/fonts/tree/main/ofl/lineseedjp",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "liujianmaocao",
@@ -2289,6 +3434,70 @@
    "preview": "藝術字設計 愛"
   },
   {
+   "id": "mada",
+   "family": "Mada",
+   "postscriptName": "Mada-Regular",
+   "file": "fonts/mada/mada.ttf",
+   "bytes": 181408,
+   "sha256": "bf4d193ee78cea2fd8bdc9e64e5cb7e8a19ff76ab74f97a9a4a0e80f8f4cefde",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/mada/OFL.txt",
+   "copyright": "Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\".",
+   "fontVersion": "Version 1.5",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mada",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "maitree",
+   "family": "Maitree",
+   "postscriptName": "Maitree-Regular",
+   "file": "fonts/maitree/maitree.ttf",
+   "bytes": 194476,
+   "sha256": "0b175f9b468961d37faf21bfbf27207c5aeda9f2b029841bccaf2747c2c269be",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/maitree/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/maitree",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "mali",
    "family": "Mali",
    "postscriptName": "Mali-Regular",
@@ -2322,6 +3531,103 @@
    "preview": "ศิลปะตัวอักษร"
   },
   {
+   "id": "malibold",
+   "family": "Mali Bold",
+   "postscriptName": "Mali-Bold",
+   "file": "fonts/malibold/malibold.ttf",
+   "bytes": 112176,
+   "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "handwriting",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/malibold/OFL.txt",
+   "copyright": "Copyright 2018 The Mali Project Authors (https://github.com/cadsondemak/Mali)",
+   "fontVersion": "Version 1.000; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mali",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "marhey",
+   "family": "Marhey",
+   "postscriptName": "Marhey-Light",
+   "file": "fonts/marhey/marhey.ttf",
+   "bytes": 198704,
+   "sha256": "19c30686157ec965797fae8c8feb7bb142b082217227562d1a809c067df447e9",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/marhey/OFL.txt",
+   "copyright": "Copyright 2022 The Marhey Project Authors (https://github.com/namelatype/Marhey)",
+   "fontVersion": "Version 1.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/marhey",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "markazitext",
+   "family": "Markazi Text",
+   "postscriptName": "MarkaziText-Regular",
+   "file": "fonts/markazitext/markazitext.ttf",
+   "bytes": 296896,
+   "sha256": "424b7331681160ff2a4b209bfc356ea9564d429a7daea43ee4dc28de8ff4f9fe",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/markazitext/OFL.txt",
+   "copyright": "Copyright 2017 The Markazi Text Project Authors (https://github.com/BornaIz/markazitext)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/markazitext",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "mashanzheng",
    "family": "Ma Shan Zheng",
    "postscriptName": "MaShanZheng-Regular",
@@ -2343,6 +3649,37 @@
    "fontVersion": "Version 2.003",
    "source": "https://github.com/google/fonts/tree/main/ofl/mashanzheng",
    "preview": "艺术字设计 爱"
+  },
+  {
+   "id": "mirza",
+   "family": "Mirza",
+   "postscriptName": "Mirza-Regular",
+   "file": "fonts/mirza/mirza.ttf",
+   "bytes": 177820,
+   "sha256": "5b1ac6cb285ca3492e313a53d5252b9784bf7607f2835a2d44cb3cbad0168539",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/mirza/OFL.txt",
+   "copyright": "Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar).",
+   "fontVersion": "Version 1.0010g",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mirza",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "mitr",
@@ -2376,6 +3713,62 @@
    "fontVersion": "Version 1.003",
    "source": "https://github.com/google/fonts/tree/main/ofl/mitr",
    "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "mitrbold",
+   "family": "Mitr Bold",
+   "postscriptName": "Mitr-Bold",
+   "file": "fonts/mitrbold/mitrbold.ttf",
+   "bytes": 224432,
+   "sha256": "92349c05cd6a35549d0fb3e9b0d7d73059717e212cbda182ee28e5917150bc34",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/mitrbold/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mitr",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "mochiypopone",
+   "family": "Mochiy Pop One",
+   "postscriptName": "MochiyPopOne-Regular",
+   "file": "fonts/mochiypopone/mochiypopone.ttf",
+   "bytes": 5163948,
+   "sha256": "9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/mochiypopone/OFL.txt",
+   "copyright": "Copyright 2020 The MochiyPop Project Authors (https://github.com/fontdasu/Mochiypop)",
+   "fontVersion": "Version 2.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mochiypopone",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "modak",
@@ -2470,6 +3863,42 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "mplus1pblack",
+   "family": "M PLUS 1p Black",
+   "postscriptName": "MPLUS1p-Black",
+   "file": "fonts/mplus1pblack/mplus1pblack.ttf",
+   "bytes": 1774332,
+   "sha256": "815821a62ce085e453af318ca004768e336329d5a7d6f7bed272e97e7862d43e",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "japanese",
+    "hebrew",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/mplus1pblack/OFL.txt",
+   "copyright": "Copyright 2016 The M+ Project Authors.",
+   "fontVersion": "Version 1.062",
+   "source": "https://github.com/google/fonts/tree/main/ofl/mplus1p",
+   "preview": "アート文字 あい 書道"
+  },
+  {
    "id": "nanumbrushscript",
    "family": "Nanum Brush Script",
    "postscriptName": "NanumBrush",
@@ -2514,6 +3943,283 @@
    "fontVersion": "Version 1.10",
    "source": "https://github.com/google/fonts/tree/main/ofl/nanumpenscript",
    "preview": "예쁜 글씨 사랑"
+  },
+  {
+   "id": "newtegomin",
+   "family": "New Tegomin",
+   "postscriptName": "NewTegomin-Regular",
+   "file": "fonts/newtegomin/newtegomin.ttf",
+   "bytes": 7450688,
+   "sha256": "bcae8775f0f9b88e12e40434918c56817e96e3a291e2a6595a34fb38fe3e58fb",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "handwriting",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/newtegomin/OFL.txt",
+   "copyright": "Copyright 2020 The New Tegomin Project Authors (https://github.com/nagamaki008/NewTegomin)",
+   "fontVersion": "Version 1.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/newtegomin",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "niramit",
+   "family": "Niramit",
+   "postscriptName": "Niramit-Regular",
+   "file": "fonts/niramit/niramit.ttf",
+   "bytes": 97776,
+   "sha256": "04148fad64b055f6a062604c983be26409bfd3e4e1390279288a4eb839909ce0",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/niramit/OFL.txt",
+   "copyright": "Copyright 2018 The Niramit Project Authors (https://github.com/cadsondemak/Niramit)",
+   "fontVersion": "Version 1.001; ttfautohint (v1.6)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/niramit",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "notokufiarabic",
+   "family": "Noto Kufi Arabic",
+   "postscriptName": "NotoKufiArabic-Regular",
+   "file": "fonts/notokufiarabic/notokufiarabic.ttf",
+   "bytes": 434204,
+   "sha256": "494f6b61469d7a02a2d63f0fc4930bb007388d8cfe551de5eb98354e100889f3",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notokufiarabic/OFL.txt",
+   "copyright": "Copyright 2019-2022 Google LLC. All Rights Reserved.",
+   "fontVersion": "Version 2.109",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notokufiarabic",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "notonaskharabic",
+   "family": "Noto Naskh Arabic",
+   "postscriptName": "NotoNaskhArabic-Regular",
+   "file": "fonts/notonaskharabic/notonaskharabic.ttf",
+   "bytes": 307592,
+   "sha256": "67b5a525a661b607971fbd3f96a81b89d3a768e74534fca84f18ac97e6fab72f",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notonaskharabic/OFL.txt",
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)",
+   "fontVersion": "Version 2.021",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notonaskharabic",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "notonastaliqurdu",
+   "family": "Noto Nastaliq Urdu",
+   "postscriptName": "NotoNastaliqUrdu-Regular",
+   "file": "fonts/notonastaliqurdu/notonastaliqurdu.ttf",
+   "bytes": 690304,
+   "sha256": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notonastaliqurdu/OFL.txt",
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nastaliq)",
+   "fontVersion": "Version 3.009",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notonastaliqurdu",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "notosansthai",
+   "family": "Noto Sans Thai",
+   "postscriptName": "NotoSansThai-Regular",
+   "file": "fonts/notosansthai/notosansthai.ttf",
+   "bytes": 218652,
+   "sha256": "5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notosansthai/OFL.txt",
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+   "fontVersion": "Version 2.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosansthai",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "notosansthailooped",
+   "family": "Noto Sans Thai Looped",
+   "postscriptName": "NotoSansThaiLooped-Regular",
+   "file": "fonts/notosansthailooped/notosansthailooped.ttf",
+   "bytes": 218660,
+   "sha256": "a6d220ea215bc2c4bfcd5c5efc4103e20302443f87f6dca7a9ce733a11f2cfbd",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notosansthailooped/OFL.txt",
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+   "fontVersion": "Version 2.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosansthailooped",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "notoserifthai",
+   "family": "Noto Serif Thai",
+   "postscriptName": "NotoSerifThai-Regular",
+   "file": "fonts/notoserifthai/notoserifthai.ttf",
+   "bytes": 292188,
+   "sha256": "34a7ad11647c845303aabdde639059806c56b84719e5d2ceb28eb038711bdf53",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/notoserifthai/OFL.txt",
+   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+   "fontVersion": "Version 2.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notoserifthai",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "oi",
+   "family": "Oi",
+   "postscriptName": "Oi-Regular",
+   "file": "fonts/oi/oi.ttf",
+   "bytes": 554780,
+   "sha256": "a406eece17ef2416ffefd6f57e4d5272ab2fa226c001ccf6aee7838231175203",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/oi/OFL.txt",
+   "copyright": "Copyright 2019 The Oi Project Authors (github.com/kosbarts/Oi)",
+   "fontVersion": "Version 4.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/oi",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "orbit",
@@ -2630,6 +4336,39 @@
    "fontVersion": "Version 3.001",
    "source": "https://github.com/google/fonts/tree/main/ofl/pacifico",
    "preview": "Chữ Nghệ Thuật"
+  },
+  {
+   "id": "parastoo",
+   "family": "Parastoo",
+   "postscriptName": "Parastoo-Regular",
+   "file": "fonts/parastoo/parastoo.ttf",
+   "bytes": 170292,
+   "sha256": "f29efde7fbdc1ec5d2e2d009371103c6a06ec4f85ed1703306b5fa11d261a8e4",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "ar"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/parastoo/OFL.txt",
+   "copyright": "Copyright 2016 The Parastoo Project Authors (https://github.com/googlefonts/parastoo-font)",
+   "fontVersion": "Version 3.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/parastoo",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "patrickhand",
@@ -2792,6 +4531,68 @@
    "preview": "Chữ Nghệ Thuật"
   },
   {
+   "id": "playpensansarabic",
+   "family": "Playpen Sans Arabic",
+   "postscriptName": "PlaypenSansArabic-Regular",
+   "file": "fonts/playpensansarabic/playpensansarabic.ttf",
+   "bytes": 758132,
+   "sha256": "31122f11b6aa8a36a283f95797663a575afffbe2d52b69e496f3a2440942a226",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "handwriting",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/playpensansarabic/OFL.txt",
+   "copyright": "Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)",
+   "fontVersion": "Version 2.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/playpensansarabic",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "playpensansthai",
+   "family": "Playpen Sans Thai",
+   "postscriptName": "PlaypenSansThai-Regular",
+   "file": "fonts/playpensansthai/playpensansthai.ttf",
+   "bytes": 754920,
+   "sha256": "14ac51adb087ad8d0395e4b6c0a976d33421ecbc5fe3e3506415505da95f47ef",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "th"
+   ],
+   "category": "handwriting",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/playpensansthai/OFL.txt",
+   "copyright": "Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)",
+   "fontVersion": "Version 2.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/playpensansthai",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "playwritevn",
    "family": "Playwrite VN",
    "postscriptName": "PlaywriteVN-Regular",
@@ -2942,6 +4743,39 @@
    "preview": "Τέχνη Γραμμάτων"
   },
   {
+   "id": "pridi",
+   "family": "Pridi",
+   "postscriptName": "Pridi-Regular",
+   "file": "fonts/pridi/pridi.ttf",
+   "bytes": 222368,
+   "sha256": "cc5a2ea9660d78fc64c909c29582ab8bd7195128f81bed825d7cee985369a4da",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/pridi/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/pridi",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "prompt",
    "family": "Prompt",
    "postscriptName": "Prompt-Regular",
@@ -2973,6 +4807,62 @@
    "fontVersion": "Version 1.001",
    "source": "https://github.com/google/fonts/tree/main/ofl/prompt",
    "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "promptblack",
+   "family": "Prompt Black",
+   "postscriptName": "Prompt-Black",
+   "file": "fonts/promptblack/promptblack.ttf",
+   "bytes": 176388,
+   "sha256": "4fbb63f90ce9ea4214461942b521b13f6d2f7194a67de848363d829c3fdf3e66",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/promptblack/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/prompt",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "qahiri",
+   "family": "Qahiri",
+   "postscriptName": "Qahiri-Regular",
+   "file": "fonts/qahiri/qahiri.ttf",
+   "bytes": 40728,
+   "sha256": "9c4d8cfba7b663dad7eeeeb52a625749f3e1f5ec472a0a6333e1684a2f43dbdf",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/qahiri/OFL.txt",
+   "copyright": "Copyright 2021 The Qahiri Project Authors (github.com/aliftype/qahiri).",
+   "fontVersion": "Version 4.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/qahiri",
+   "preview": "فن الخط العربي"
   },
   {
    "id": "rajdhani",
@@ -3226,6 +5116,29 @@
    "preview": "אמנות האותיות"
   },
   {
+   "id": "ruwudu",
+   "family": "Ruwudu",
+   "postscriptName": "Ruwudu-Regular",
+   "file": "fonts/ruwudu/ruwudu.ttf",
+   "bytes": 121440,
+   "sha256": "ed5b134e7f389eecfdabc6bbbf9605177fa8b5b9984c8b24edbec908623d2c3b",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/ruwudu/OFL.txt",
+   "copyright": "Copyright (c) SIL International, 2015-2023",
+   "fontVersion": "Version 3.000",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ruwudu",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "rye",
    "family": "Rye",
    "postscriptName": "Rye-Regular",
@@ -3371,6 +5284,60 @@
    "preview": "कला अक्षर नमस्ते"
   },
   {
+   "id": "sawarabimincho",
+   "family": "Sawarabi Mincho",
+   "postscriptName": "SawarabiMincho-Regular",
+   "file": "fonts/sawarabimincho/sawarabimincho.ttf",
+   "bytes": 3662996,
+   "sha256": "1f27e6b0c2543a311c31d2ba3e895e50028069bd24b5e0d20a5b6e0a0b03e9c4",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "japanese"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/sawarabimincho/OFL.txt",
+   "copyright": "Copyright 2024 The Sawarabi Mincho Project Authors (https://github.com/googlefonts/sawarabi-mincho)",
+   "fontVersion": "Version 1.082; ttfautohint (v1.8.4.7-5d5b)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/sawarabimincho",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "scheherazadenew",
+   "family": "Scheherazade New",
+   "postscriptName": "ScheherazadeNew-Regular",
+   "file": "fonts/scheherazadenew/scheherazadenew.ttf",
+   "bytes": 331504,
+   "sha256": "794bac8dc9e83d1d620bc471ea694f5f31d0965ce8006490a79dfc51a2d283b3",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/scheherazadenew/OFL.txt",
+   "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.",
+   "fontVersion": "Version 4.500",
+   "source": "https://github.com/google/fonts/tree/main/ofl/scheherazadenew",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "secularone",
    "family": "Secular One",
    "postscriptName": "SecularOne-Regular",
@@ -3460,6 +5427,52 @@
    "fontVersion": "Version 001.000",
    "source": "https://github.com/google/fonts/tree/main/ofl/shadowsintolight",
    "preview": "Text Art"
+  },
+  {
+   "id": "shipporiantique",
+   "family": "Shippori Antique",
+   "postscriptName": "ShipporiAntique-Regular",
+   "file": "fonts/shipporiantique/shipporiantique.ttf",
+   "bytes": 7404988,
+   "sha256": "b88fd5138c77c1359406051786d45c88ab34e2040c6dfa385f00a4e17edaab52",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/shipporiantique/OFL.txt",
+   "copyright": "Copyright 2020 The Shippori Antique Project Authors (https://github.com/fontdasu/ShipporiAntique)",
+   "fontVersion": "Version 2.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/shipporiantique",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "shipporiminchoextrabold",
+   "family": "Shippori Mincho ExtraBold",
+   "postscriptName": "ShipporiMincho-ExtraBold",
+   "file": "fonts/shipporiminchoextrabold/shipporiminchoextrabold.ttf",
+   "bytes": 8563208,
+   "sha256": "bdb787644b4b347e9a7efdd576f0d16ee4528cc9b5c86d23e06fa1a14ae0444c",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/shipporiminchoextrabold/OFL.txt",
+   "copyright": "Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)",
+   "fontVersion": "Version 3.110; ttfautohint (v1.8.3)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/shipporimincho",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "sigmar",
@@ -3692,6 +5705,62 @@
    "preview": "אמנות האותיות"
   },
   {
+   "id": "tajawalblack",
+   "family": "Tajawal Black",
+   "postscriptName": "Tajawal-Black",
+   "file": "fonts/tajawalblack/tajawalblack.ttf",
+   "bytes": 59028,
+   "sha256": "da582a579d3200869535dc994d2349608a8582042f8776b3679b157015db287c",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/tajawalblack/OFL.txt",
+   "copyright": "(c) 2017 by Boutros International. All rights reserved.",
+   "fontVersion": "Version 1.700",
+   "source": "https://github.com/google/fonts/tree/main/ofl/tajawal",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "taviraj",
+   "family": "Taviraj",
+   "postscriptName": "Taviraj-Regular",
+   "file": "fonts/taviraj/taviraj.ttf",
+   "bytes": 220824,
+   "sha256": "077e6299711fddca973f9d43455949018459c2d29c6e790666d41017ee1a27d5",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/taviraj/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/taviraj",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "thasadith",
    "family": "Thasadith",
    "postscriptName": "Thasadith-Regular",
@@ -3801,6 +5870,72 @@
    "preview": "アート文字 あい 書道"
   },
   {
+   "id": "trirong",
+   "family": "Trirong",
+   "postscriptName": "Trirong-Regular",
+   "file": "fonts/trirong/trirong.ttf",
+   "bytes": 197960,
+   "sha256": "3cd19b35a24df5fcf12c1f917324cf821d5aa582f7ea36fb0d2a91ba5e8ccd05",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/trirong/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/trirong",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
+   "id": "trirongblack",
+   "family": "Trirong Black",
+   "postscriptName": "Trirong-Black",
+   "file": "fonts/trirongblack/trirongblack.ttf",
+   "bytes": 204788,
+   "sha256": "56bead49f2bb6975660de599a4a4920a26cd2a3272c52004fa63145eea7e9210",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "vietnamese",
+    "thai"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "vi",
+    "th"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/trirongblack/OFL.txt",
+   "copyright": "Copyright (c) 2015, Cadson Demak (info@cadsondemak.com)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/trirong",
+   "preview": "ศิลปะตัวอักษร"
+  },
+  {
    "id": "varelaround",
    "family": "Varela Round",
    "postscriptName": "VarelaRound-Regular",
@@ -3834,6 +5969,60 @@
    "preview": "אמנות האותיות"
   },
   {
+   "id": "vazirmatn",
+   "family": "Vazirmatn",
+   "postscriptName": "Vazirmatn-Regular",
+   "file": "fonts/vazirmatn/vazirmatn.ttf",
+   "bytes": 241328,
+   "sha256": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+   "scripts": [
+    "latin",
+    "latin-ext",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "id",
+    "ms",
+    "tr",
+    "ar"
+   ],
+   "category": "sans",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/vazirmatn/OFL.txt",
+   "copyright": "Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)",
+   "fontVersion": "Version 33.003",
+   "source": "https://github.com/google/fonts/tree/main/ofl/vazirmatn",
+   "preview": "فن الخط العربي"
+  },
+  {
+   "id": "vibes",
+   "family": "Vibes",
+   "postscriptName": "Vibes-Regular",
+   "file": "fonts/vibes/vibes.ttf",
+   "bytes": 78412,
+   "sha256": "297d9c8499e7383ac7675932741625ab12d9bb3abd1c31d2659b385d965a7ab7",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/vibes/OFL.txt",
+   "copyright": "Copyright 2019 The Vibes Project Authors (https://github.com/bluemix/vibes-typeface)",
+   "fontVersion": "Version 1.100",
+   "source": "https://github.com/google/fonts/tree/main/ofl/vibes",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "vt323",
    "family": "VT323",
    "postscriptName": "VT323-Regular",
@@ -3863,6 +6052,30 @@
    "fontVersion": "Version 2.000",
    "source": "https://github.com/google/fonts/tree/main/ofl/vt323",
    "preview": "Chữ Nghệ Thuật"
+  },
+  {
+   "id": "wdxllubrifontjpn",
+   "family": "WDXL Lubrifont JP N",
+   "postscriptName": "WDXLLubrifontJPN-Regular",
+   "file": "fonts/wdxllubrifontjpn/wdxllubrifontjpn.ttf",
+   "bytes": 10344400,
+   "sha256": "f7a95e761a2d2c2ee6a90f8536e42ea9e50bae8840695f01704986e2bce34869",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/wdxllubrifontjpn/OFL.txt",
+   "copyright": "Copyright 2025 The WDXL Lubrifont Project Authors (https://github.com/NightFurySL2001/WD-XL-font)",
+   "fontVersion": "Version 2.001;hotconv 1.1.1;makeotfexe 2.6.0",
+   "source": "https://github.com/google/fonts/tree/main/ofl/wdxllubrifontjpn",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "yatraone",
@@ -3985,6 +6198,54 @@
    "preview": "アート文字 あい 書道"
   },
   {
+   "id": "yujiboku",
+   "family": "Yuji Boku",
+   "postscriptName": "YujiBoku-Regular",
+   "file": "fonts/yujiboku/yujiboku.ttf",
+   "bytes": 8525588,
+   "sha256": "94fda16384f3bdac24376a000c57e99abfa314961bd89ef27badfb7410322003",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/yujiboku/OFL.txt",
+   "copyright": "Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)",
+   "fontVersion": "Version 3.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/yujiboku",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "yujimai",
+   "family": "Yuji Mai",
+   "postscriptName": "YujiMai-Regular",
+   "file": "fonts/yujimai/yujimai.ttf",
+   "bytes": 8496292,
+   "sha256": "05d83b65204a5de6fc34c222057fc082f8c6e2e44c05a0d28f4189b3e54c54c2",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "calligraphy",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/yujimai/OFL.txt",
+   "copyright": "Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)",
+   "fontVersion": "Version 3.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/yujimai",
+   "preview": "アート文字 あい 書道"
+  },
+  {
    "id": "yujisyuku",
    "family": "Yuji Syuku",
    "postscriptName": "YujiSyuku-Regular",
@@ -4032,6 +6293,29 @@
    "preview": "アート文字 あい 書道"
   },
   {
+   "id": "zainblack",
+   "family": "Zain Black",
+   "postscriptName": "Zain-Black",
+   "file": "fonts/zainblack/zainblack.ttf",
+   "bytes": 193168,
+   "sha256": "fb9146db13654b0e75003e8db55508167782d70bb64d85c0b4a0e689f016939f",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "languages": [
+    "en",
+    "ar"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zainblack/OFL.txt",
+   "copyright": "Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain)",
+   "fontVersion": "Version 2.000; ttfautohint (v1.8.4)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zain",
+   "preview": "فن الخط العربي"
+  },
+  {
    "id": "zcoolkuaile",
    "family": "ZCOOL KuaiLe",
    "postscriptName": "ZCOOLKuaiLe-Regular",
@@ -4076,6 +6360,104 @@
    "fontVersion": "Version 1.000",
    "source": "https://github.com/google/fonts/tree/main/ofl/zcoolxiaowei",
    "preview": "艺术字设计 爱"
+  },
+  {
+   "id": "zenantique",
+   "family": "Zen Antique",
+   "postscriptName": "ZenAntique-Regular",
+   "file": "fonts/zenantique/zenantique.ttf",
+   "bytes": 5507920,
+   "sha256": "8c5cf7a136837ee705d06bbc133ea18ac06b7dd284f38aace91f5de36725c315",
+   "scripts": [
+    "latin",
+    "japanese",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenantique/OFL.txt",
+   "copyright": "Copyright 2021 The Zen Antique Project Authors (https://github.com/googlefonts/zen-antique)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenantique",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "zenantiquesoft",
+   "family": "Zen Antique Soft",
+   "postscriptName": "ZenAntiqueSoft-Regular",
+   "file": "fonts/zenantiquesoft/zenantiquesoft.ttf",
+   "bytes": 7095608,
+   "sha256": "ab566917267087f4ee3ee9662ce09ff13070e42c704e1e84b6de4c75457da1a5",
+   "scripts": [
+    "latin",
+    "japanese",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenantiquesoft/OFL.txt",
+   "copyright": "Copyright 2021 The Zen Antique Project Authors (https://github.com/googlefonts/zen-antique)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenantiquesoft",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "zenkakugothicantiqueblack",
+   "family": "Zen Kaku Gothic Antique Black",
+   "postscriptName": "ZenKakuGothicAntique-Black",
+   "file": "fonts/zenkakugothicantiqueblack/zenkakugothicantiqueblack.ttf",
+   "bytes": 2308740,
+   "sha256": "a7283b2e53d78ed1368f3b73c54410d3fbeb9f0e2e9da93b6c2c67a1e7c2900a",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenkakugothicantiqueblack/OFL.txt",
+   "copyright": "Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)",
+   "fontVersion": "Version 1.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenkakugothicantique",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "zenkakugothicnewblack",
+   "family": "Zen Kaku Gothic New Black",
+   "postscriptName": "ZenKakuGothicNew-Black",
+   "file": "fonts/zenkakugothicnewblack/zenkakugothicnewblack.ttf",
+   "bytes": 2300600,
+   "sha256": "795819a979184981842994d8f4eb9e14ce443d687bd5e731d6ca67ded8f92261",
+   "scripts": [
+    "latin",
+    "japanese",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenkakugothicnewblack/OFL.txt",
+   "copyright": "Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)",
+   "fontVersion": "Version 1.002",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenkakugothicnew",
+   "preview": "アート文字 あい 書道"
   },
   {
    "id": "zenkurenaido",
@@ -4127,6 +6509,56 @@
    "copyright": "Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)",
    "fontVersion": "Version 1.002",
    "source": "https://github.com/google/fonts/tree/main/ofl/zenmarugothic",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "zenmarugothicblack",
+   "family": "Zen Maru Gothic Black",
+   "postscriptName": "ZenMaruGothic-Black",
+   "file": "fonts/zenmarugothicblack/zenmarugothicblack.ttf",
+   "bytes": 3710324,
+   "sha256": "6bd74fe76cd39ee0ec18775c3661d845343fb3f6f8fa09a3076638417baf741f",
+   "scripts": [
+    "latin",
+    "japanese",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "display",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenmarugothicblack/OFL.txt",
+   "copyright": "Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)",
+   "fontVersion": "Version 1.001",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenmarugothic",
+   "preview": "アート文字 あい 書道"
+  },
+  {
+   "id": "zenoldminchoblack",
+   "family": "Zen Old Mincho Black",
+   "postscriptName": "ZenOldMincho-Black",
+   "file": "fonts/zenoldminchoblack/zenoldminchoblack.ttf",
+   "bytes": 5416348,
+   "sha256": "84a80d8bca79d7d9478935045b216ed003ad40fdea5fd9116d524eb26e872cdc",
+   "scripts": [
+    "latin",
+    "japanese",
+    "greek",
+    "cyrillic"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "category": "serif",
+   "license": "OFL-1.1",
+   "licenseFile": "fonts/zenoldminchoblack/OFL.txt",
+   "copyright": "Copyright 2021 The Zen Old Mincho Project Authors (https://github.com/googlefonts/zen-oldmincho)",
+   "fontVersion": "Version 1.500",
+   "source": "https://github.com/google/fonts/tree/main/ofl/zenoldmincho",
    "preview": "アート文字 あい 書道"
   },
   {

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Draws the transparent pictures of the occasion templates (goat, lanterns, cakes ...) from shapes written here.
-Nothing is copied from elsewhere. Usage: make_art.py OUT_DIR"""
+Nothing is copied from elsewhere. Usage: make_art.py OUT_DIR [name ...]"""
 import sys, os, io, math, random, resvg_py
 from PIL import Image
 def lg(i, *c, v=True): return f'<linearGradient id="{i}" x1="0" y1="0" x2="{0 if v else 1}" y2="{1 if v else 0}">' + "".join(f'<stop offset="{k/(len(c)-1)}" stop-color="{x}"/>' for k, x in enumerate(c)) + "</linearGradient>"
@@ -157,10 +157,111 @@ def plaque():
     d = RED + GOLD; return 900, 420, d, R(20, 22, 868, 386, 60, "#000", 'opacity=".2"') + R(10, 10, 868, 386, 60, "url(#re)") + R(28, 28, 832, 350, 46, "none", 'stroke="url(#au)" stroke-width="8"') + "".join(C(x, y, 11, "url(#au)") for x in (74, 814) for y in (74, 332))
 def card():
     return 900, 640, "", R(18, 22, 868, 606, 44, "#000", 'opacity=".16"') + R(10, 10, 868, 606, 44, "#FFFFFF", 'opacity=".9"') + R(34, 34, 820, 558, 30, "none", 'stroke="#D9B25F" stroke-width="3"')
+def star8(x, y, r, f, e="", k=.765): return P("M" + "L".join(f"{x+(r if i%2==0 else r*k)*math.cos(math.radians(i*22.5-90)):.1f} {y+(r if i%2==0 else r*k)*math.sin(math.radians(i*22.5-90)):.1f}" for i in range(16)) + "Z", f, e)
+def eidgarland():
+    d = lg("au", "#FFF1B8", "#F0C255", "#B07C1B") + rg("g", "#FFF8D8", "#FFC24D", "#E8852A", x=.5, y=.5, r=.6)
+    def moon(x, y, r): return P(f"M{x+r*.35:.1f} {y-r:.1f}A{r} {r} 0 1 0 {x+r*.95:.1f} {y+r*.45:.1f}A{r*.82:.1f} {r*.82:.1f} 0 1 1 {x+r*.35:.1f} {y-r:.1f}Z", "url(#au)")
+    def lamp(x, y, s): return G(f"translate({x} {y}) scale({s})", P("M0 -46Q-28 -26 -34 -6H34Q28 -26 0 -46Z", "url(#au)"), R(-40, -8, 80, 9, 4, "url(#au)"), P("M-34 1H34L44 74H-44Z", "url(#g)"), L("M-34 1L-44 74M34 1L44 74M0 1V74", "#8E5F12", 5), star(0, 38, 15, 7, 4, "#8E5F12"), R(-50, 73, 100, 10, 4, "url(#au)"), P("M-36 83H36L24 100H-24Z", "url(#au)"))
+    o = L("M0 14Q160 74 320 30T640 14", "url(#au)", 5)
+    for x, y, h, k in [(40,24,120,"s"),(112,44,60,"l"),(190,50,150,"m"),(262,42,70,"s"),(320,30,110,"l"),(388,20,60,"s"),(452,16,150,"m"),(528,14,70,"l"),(600,14,140,"s")]:
+        o += L(f"M{x} {y}V{y+h}", "#D9A136", 3)
+        o += star(x, y+h+22, 26, 11, 5, "url(#au)") if k == "s" else moon(x, y+h+34, 36) if k == "m" else lamp(x, y+h+40, .82)
+    return 640, 270, d, o
+def dates():
+    d = lg("b", "#2E7D8A", "#17525F", "#0C323C") + rg("p", "#B8693A", "#7A3517", "#43180A") + GOLD; o = E(300, 380, 190, 18, "#000", 'opacity=".14"'); r = random.Random(4)
+    pts = [(300,104),(238,136),(362,136),(300,160),(176,178),(424,178),(236,192),(366,194),(300,214),(130,214),(470,214),(190,222),(414,222)]
+    for x, y in pts:
+        a = r.randint(-40, 40); o += G(f"translate({x} {y}) rotate({a})", E(0, 0, 50, 28, "url(#p)"), L("M-34 -8Q0 -20 34 -8M-30 6Q0 0 30 6", "#5A230C", 3, 'opacity=".6"'), E(-14, -13, 15, 5, "#F3BE8F", 'opacity=".6"'), E(48, 0, 7, 8, "#E2B36B"))
+    o += P("M60 226H540Q520 352 380 366H220Q80 352 60 226Z", "url(#b)") + R(48, 214, 504, 22, 11, "url(#au)") + R(214, 362, 172, 16, 8, "url(#au)")
+    for i in range(9): o += star8(112+i*47, 286, 19, "url(#au)") + star8(112+i*47, 286, 9, "#17525F")
+    return 600, 400, d, o
+def ketupat():
+    d = lg("k", "#B9DC63", "#6BA83A") + lg("q", "#8CC34A", "#3F7F2B") + GOLD; o = ""
+    def one(x, y, s, rot):
+        g = P("M0 -120L120 0L0 120L-120 0Z", "#2F6A22"); n = 5; c = 240/n/2**.5*1.0
+        for i in range(n):
+            for j in range(n): g += R(round(-84.8+i*33.94+1.4, 1), round(-84.8+j*33.94+1.4, 1), 31, 31, 5, "url(#k)" if (i+j) % 2 else "url(#q)", 'transform="rotate(45)"')
+        for i in range(n):
+            for j in range(n):
+                a, b = -84.8+i*33.94+17, -84.8+j*33.94+17; g += L(f"M{a-9:.1f} {b}H{a+9:.1f}" if (i+j) % 2 else f"M{a} {b-9:.1f}V{b+9:.1f}", "#F4FFD0", 2.4, 'transform="rotate(45)" opacity=".7"')
+        tail = "".join(L(f"M{dx} 116Q{dx*3} 170 {dx*5+ex} 226", c, 15) for dx, ex, c in [(-6,-14,"#6BA83A"),(6,14,"#8CC34A"),(0,0,"#4E8F2F")])
+        return G(f"translate({x} {y}) rotate({rot}) scale({s})", tail, L("M0 -116C-34 -160 -16 -204 0 -236C16 -204 34 -160 0 -116Z", "#6BA83A", 11), g)
+    return 560, 560, d, one(205, 270, 1.02, 12) + one(375, 330, .92, -14)
+def arch():
+    d = lg("au", "#FFF1B8", "#F0C255", "#B07C1B") + lg("n", "#143E54", "#0B2536"); p = lambda m: f"M{m} {860-m}V{360}C{m} 230 {150+m*.4:.0f} 190 {230+m*.3:.0f} 130C{270+m*.1:.0f} 100 292 70 300 {20+m*1.3:.0f}C308 70 {330-m*.1:.0f} 100 {370-m*.3:.0f} 130C{450-m*.4:.0f} 190 {600-m} 230 {600-m} 360V{860-m}Z"
+    o = P(p(10), "url(#au)") + P(p(26), "url(#n)") + L(p(42), "url(#au)", 4) + "".join(star8(x, y, 26, "url(#au)") + star8(x, y, 13, "#0B2536") for x, y in [(78, 782), (522, 782)])
+    return 600, 870, d, o
+def medallion():
+    d = lg("au", "#FFF1B8", "#F0C255", "#B07C1B") + rg("n", "#176B53", "#0E4938", "#082E24", x=.5, y=.5, r=.6)
+    o = "".join(G(f"translate(320 320) rotate({i*45})", P("M0 -314C-30 -286 -34 -262 0 -236C34 -262 30 -286 0 -314Z", "url(#au)"), C(0, -274, 9, "#0E4938")) for i in range(8))
+    return 640, 640, d, o + star8(320, 320, 282, "url(#au)", k=.84) + star8(320, 320, 262, "url(#n)", k=.84) + star8(320, 320, 246, "none", 'stroke="url(#au)" stroke-width="4"', k=.84)
+def drop(x, y, r, rot=0, f="url(#wt)"): return G(f"translate({x} {y}) rotate({rot}) scale({r/20})", P("M0 -30C14 -8 20 2 20 12A20 20 0 0 1 -20 12C-20 2 -14 -8 0 -30Z", f), E(-7, 10, 4, 8, "#FFF", 'opacity=".8" transform="rotate(14 -7 10)"'))
+WATER = lg("wt", "#C9F2FF", "#5CC8F2", "#1E8FD5")
+def splash():
+    r = random.Random(5); n = 13; pts = []; wide = [r.uniform(15, 36) for _ in range(n*2)]
+    for i in range(n*2):
+        a = math.radians(i*180/n - 90 + r.uniform(-5, 5)); R0 = r.uniform(232, 286) if i % 2 == 0 else r.uniform(196, 214); pts.append((320+R0*math.cos(a), 320+R0*math.sin(a)*.94, a))
+    def blob(k, f, e=""):
+        q = [(320+(x-320)*k, 320+(y-320)*k, a) for x, y, a in pts]; s = f"M{q[-1][0]:.1f} {q[-1][1]:.1f}"
+        for i in range(0, len(q), 2):
+            (x0, y0, a0), (x, y, a), (x1, y1, a1) = q[i-1], q[i], q[(i+1) % len(q)]; w = wide[i]*k; dx, dy = -math.sin(a)*w, math.cos(a)*w
+            s += f"Q{(x0*.8+x*.2-dx*.2):.1f} {(y0*.8+y*.2-dy*.2):.1f} {x-dx:.1f} {y-dy:.1f}A{w:.1f} {w:.1f} 0 0 1 {x+dx:.1f} {y+dy:.1f}Q{(x1*.8+x*.2+dx*.2):.1f} {(y1*.8+y*.2+dy*.2):.1f} {x1:.1f} {y1:.1f}"
+        return P(s + "Z", f, e)
+    o = blob(1, "#1E8FD5") + blob(.95, "url(#wt)") + blob(.8, "#EAFBFF", 'opacity=".75"') + blob(.72, "#FFFFFF")
+    for i in range(16): a = math.radians(i*22.5+r.randint(-6, 6)); q = r.uniform(296, 310); o += drop(round(320+q*math.cos(a)), round(320+q*math.sin(a)), r.randint(7, 13), round(math.degrees(a)+90))
+    return 640, 640, WATER, o
+def jasmine(x, y, s, rot=0): return G(f"translate({x} {y}) rotate({rot}) scale({s})", *[G(f"rotate({i*60})", P("M0 0C-16 -10 -15 -34 0 -42C15 -34 16 -10 0 0Z", "#FFFFFF", 'stroke="#DDE6D2" stroke-width="2"')) for i in range(6)], C(0, 0, 8, "#FFE27A"))
+def rosebud(x, y, s): return G(f"translate({x} {y}) scale({s})", C(0, 0, 30, "#D81B43"), P("M-24 -10Q0 -34 24 -10Q0 8 -24 -10Z", "#F0506E"), L("M-14 -4Q0 10 14 -4M-20 8Q0 26 20 8", "#8E0F2B", 4))
+def malai():
+    d = GOLD; o = ""
+    for i in range(30): a = math.radians(i*12); o += jasmine(round(300+190*math.cos(a), 1), round(220+176*math.sin(a), 1), .92, i*37)
+    for i in range(30): a = math.radians(i*12+6); o += C(round(300+190*math.cos(a), 1), round(220+176*math.sin(a), 1), 9, "#7CB342" if i % 3 else "#E53965")
+    for i in (0, 6, 12, 18, 24): a = math.radians(i*12-90+72); o += rosebud(round(300+190*math.cos(a), 1), round(220+176*math.sin(a), 1), 1.05)
+    o += rosebud(300, 396, 1.6)
+    for x, n in ((226, 3), (300, 4), (374, 3)):
+        o += L(f"M300 410Q{x} 420 {x} 450V{450+n*42}", "#4E8F2F", 5) + "".join(jasmine(x, 452+k*42, .62, k*20) for k in range(n)) + rosebud(x, 456+n*42, .85) + P(f"M{x-13} {474+n*42}H{x+13}L{x+20} {520+n*42}H{x-20}Z", "url(#au)")
+    return 600, 720, d, o
+def bowl():
+    d = WATER + lg("si", "#FFFFFF", "#C9D3DC", "#7D8C9A") + lg("s2", "#EEF3F7", "#A9B7C3") ; o = E(300, 470, 170, 20, "#000", 'opacity=".14"')
+    o += P("M210 400H390L430 462H170Z", "url(#si)") + E(300, 462, 130, 14, "#8A99A6") + P("M40 190Q60 400 300 410Q540 400 560 190Z", "url(#si)") + E(300, 190, 262, 62, "url(#s2)") + E(300, 194, 238, 50, "url(#wt)") + E(250, 184, 120, 16, "#FFF", 'opacity=".45"')
+    for i in range(9): x = 96+i*51; y = 292+(1-((x-300)/262)**2)*36; o += G(f"translate({x} {y:.0f})", P("M0 -40C22 -22 24 8 0 30C-24 8 -22 -22 0 -40Z", "none", 'stroke="#6E7F8D" stroke-width="4"'), P("M0 -20C10 -10 10 4 0 14C-10 4 -10 -10 0 -20Z", "#8494A2"))
+    o += "".join(jasmine(x, y, .8, a) for x, y, a in [(180,186,0),(262,214,20),(372,190,40),(438,204,10)]) + "".join(P(f"M{x} {y}c16 -18 40 -14 46 4c-14 14 -36 12 -46 -4z", "#EC407A") for x, y in [(206,206),(312,186),(400,220),(140,200)])
+    return 600, 500, d, o + drop(120, 96, 15, -14) + drop(300, 70, 20) + drop(470, 100, 14, 14) + drop(214, 118, 10, -8) + drop(392, 120, 11, 8)
+def watergun():
+    d = WATER + lg("a", "#FF8A3D", "#F4511E") + lg("b", "#FFE45C", "#FBC02D") + lg("t", "#7FE3F5", "#1FA8DD"); o = R(196, 60, 230, 104, 44, "url(#t)", 'stroke="#0F7FB5" stroke-width="6"') + E(276, 90, 60, 12, "#FFF", 'opacity=".55"') + R(296, 34, 44, 34, 8, "#E53935")
+    o += P("M120 160H470Q506 160 512 196L520 262H300L286 300H250L240 262H120Q96 262 96 236V186Q96 160 120 160Z", "url(#a)") + P("M392 250H520L560 420Q562 440 540 440H466Q448 440 444 424Z", "url(#b)") + L("M330 262Q326 318 372 318H412", "#D84315", 16) + P("M352 262Q340 290 356 304", "none", 'stroke="#FFE45C" stroke-width="12"') + R(44, 184, 60, 52, 12, "url(#b)") + R(22, 196, 28, 28, 8, "#E53935")
+    o += R(140, 196, 200, 26, 13, "#FFE45C") + star(420, 206, 26, 11, 5, "#FFF") + "".join(L(f"M{470+i*4} {300+i*32}H{520+i*8}", "#F57F17", 8) for i in range(4))
+    return 600, 460, d, o
+def chedi():
+    d = lg("s", "#F9E2B0", "#E3B672", "#B98343") + GOLD; r = random.Random(7); o = E(300, 566, 270, 26, "#C99755", 'opacity=".6"')
+    for y, w, h in [(470,250,96),(386,196,90),(308,146,84),(240,100,74)]: o += P(f"M{300-w} {y+h}Q{300-w*.94:.0f} {y+8} {300-w*.72:.0f} {y}H{300+w*.72:.0f}Q{300+w*.94:.0f} {y+8} {300+w} {y+h}Z", "url(#s)") + L(f"M{300-w*.9:.0f} {y+h-12}H{300+w*.9:.0f}", "#A87235", 5, 'opacity=".5"')
+    o += P("M240 246Q262 150 300 84Q338 150 360 246Z", "url(#s)") + "".join(C(r.randint(130, 470), r.randint(400, 556), r.uniform(1.5, 3.5), "#9C6A30", 'opacity=".6"') for _ in range(90))
+    for x, y, c, h in [(300,90,"#E53935",80),(186,392,"#1E88E5",130),(414,392,"#43A047",130),(236,316,"#FDD835",110),(364,316,"#EC407A",110),(120,480,"#FB8C00",130),(480,480,"#8E24AA",130)]: o += L(f"M{x} {y}V{y-h}", "#8D5A2B", 6) + P(f"M{x} {y-h}L{x+62} {y-h+20}L{x} {y-h+42}Z", c)
+    return 600, 600, d, o + "".join(jasmine(x, y, .5, x) for x, y in [(230,556),(300,566),(370,556),(160,548),(440,548)])
+def elephant():
+    d = WATER + rg("e", "#C9D8E6", "#93AABF", "#6F89A1") + GOLD + RED; o = E(330, 588, 210, 18, "#000", 'opacity=".13"')
+    for x in (236, 420): o += R(x-36, 450, 74, 132, 26, "#7E97AD") + "".join(E(x-18+i*18, 574, 8, 9, "#F4EBDD") for i in range(3))
+    o += E(350, 410, 178, 142, "url(#e)") + L("M524 380Q572 400 560 470", "#7E97AD", 13) + C(560, 476, 11, "#6B8299")
+    for x in (270, 390): o += R(x-38, 462, 78, 122, 28, "url(#e)") + "".join(E(x-19+i*19, 576, 9, 10, "#FFF6E6") for i in range(3))
+    o += P("M296 282Q400 250 470 300L486 430Q400 470 306 432Z", "url(#re)") + L("M296 282Q400 250 470 300L486 430Q400 470 306 432Z", "url(#au)", 10) + star8(392, 356, 42, "url(#au)") + star8(392, 356, 22, "#C4161C")
+    o += E(306, 280, 74, 96, "#7F98AE", 'transform="rotate(-14 306 280)"') + E(308, 284, 50, 70, "#F3B9B4", 'transform="rotate(-14 308 284)"') + C(212, 278, 108, "url(#e)")
+    o += L("M140 316C84 330 74 262 96 214C110 184 104 160 92 140", "#93AABF", 46) + L("M140 316C84 330 74 262 96 214C110 184 104 160 92 140", "#A9BED0", 26) + E(90, 128, 27, 15, "#7E97AD", 'transform="rotate(-24 90 128)"')
+    o += P("M196 366Q190 412 150 418Q160 384 158 358Z", "#FFF9EC") + C(196, 262, 15, "#2A3540") + C(201, 257, 5, "#FFF") + C(238, 312, 20, "#F7A8A8", 'opacity=".75"') + L("M178 330Q200 352 226 336", "#5C748B", 7) + P("M150 196Q212 150 276 196L258 226Q212 196 168 226Z", "url(#re)") + L("M150 196Q212 150 276 196", "url(#au)", 9) + star8(212, 192, 20, "url(#au)")
+    o += "".join(L(q, "url(#wt)", w) for q, w in [("M86 112C70 60 30 50 14 84", 13), ("M88 108C84 40 60 20 34 22", 11), ("M92 106C104 44 130 24 156 30", 11), ("M96 112C122 72 156 70 172 96", 12)]) + drop(20, 116, 11) + drop(48, 72, 8) + drop(178, 126, 11) + drop(138, 62, 8) + drop(94, 26, 11) + drop(60, 44, 7)
+    return 600, 610, d, o
+def kanok():
+    """A corner in the manner of Thai flame ornaments."""
+    d = lg("au", "#FFF1B8", "#F0C255", "#B07C1B"); o = ""
+    def flame(x, y, s, rot): return G(f"translate({x} {y}) rotate({rot}) scale({s})", P("M0 0C-46 -20 -56 -78 -14 -112C-26 -78 -4 -66 6 -82C14 -100 6 -126 24 -160C30 -120 60 -96 48 -52C42 -24 24 -6 0 0Z", "url(#au)"), P("M4 -14C-22 -28 -26 -58 -10 -78C-8 -54 16 -48 22 -74C36 -56 32 -24 4 -14Z", "#8E1016"))
+    o += L("M24 620V60Q24 24 60 24H620", "url(#au)", 9) + L("M46 560V84Q46 46 84 46H560", "url(#au)", 4)
+    for i, s in enumerate([1.0, .86, .72, .58, .46]): o += flame(150+i*88, 58, s, 158) + G("matrix(0 1 1 0 0 0)", flame(150+i*88, 58, s, 158))
+    return 640, 640, d, o + star8(66, 66, 40, "url(#au)") + star8(66, 66, 20, "#8E1016")
 ART = dict(scroll=scroll, diamond=diamond, plaque=plaque, card=card, goat=goat, lantern=lantern, envelope=envelope, coin=coin, peach=lambda: branch("#FFA9C2", "#D7406B", "#7DB05A", 3), apricot=lambda: branch("#FFD23F", "#D98E04", "#86B84F", 7), banhchung=banhchung, firecracker=firecracker, pouch=pouch, crescent=crescent, mosque=mosque, fanous=fanous, diya=diya, rangoli=rangoli, garland=garland, tree=tree, santahat=santahat, gift=gift(), gift_blue=gift("#3D7BE0", "#FFFFFF"), snowflake=snowflake, holly=holly, bell=bell, cake=cake, balloons=balloons, bunting=bunting, bouquet=bouquet, rosecorner=rosecorner, loveletter=loveletter, rings=rings, arrowheart=arrowheart, corner_gold=corner_gold, flowerframe=flowerframe)
+ART.update({f.__name__: f for f in (eidgarland, dates, ketupat, arch, medallion, splash, malai, bowl, watergun, chedi, elephant, kanok)})
 if __name__ == "__main__":
     os.makedirs(sys.argv[1], exist_ok=True); tot = 0
     for n, f in ART.items():
+        if sys.argv[2:] and n not in sys.argv[2:]: continue
         t = f(); w, h, d, b = t if len(t) == 4 else (t[0], t[1], "", t[2]); k = 640/max(w, h)
         svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}"><defs>{d}</defs>{b}</svg>'
         im = Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=svg, zoom=2)))).convert("RGBA").resize((round(w*k), round(h*k)), Image.LANCZOS)
