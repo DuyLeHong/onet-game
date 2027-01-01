@@ -1,0 +1,2 @@
+#koreksi-jadwal 1
+# region|date|PRAYER|time, see koreksi-jadwal.md in the app's repository
